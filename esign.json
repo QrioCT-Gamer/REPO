@@ -1,7 +1,7 @@
 {
   "name": "ShrubLibrary — Unified Repository",
   "identifier": "com.qrioctgamer.shrublibrary.unified",
-  "subtitle": "Unified sideloading repository — 32,589 app builds",
+  "subtitle": "Unified sideloading repository — 32,620 app builds",
   "website": "https://shrublibrary.pages.dev/",
   "sourceURL": "https://qrioct-gamer.github.io/REPO/esign.json",
   "apps": [
@@ -19538,13 +19538,13 @@
       "name": "AnimeFlow",
       "bundleIdentifier": "com.ligg.animeflow",
       "developerName": "openAnimeFlow",
-      "version": "2.7.0",
-      "versionDate": "2026-11-22T04:50:04Z",
-      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.0/AnimeFlow-ios-2.7.0.ipa",
+      "version": "2.7.1",
+      "versionDate": "2026-11-29T12:08:42Z",
+      "downloadURL": "https://github.com/openAnimeFlow/AnimeFlow/releases/download/v2.7.1/AnimeFlow-ios-2.7.1.ipa",
       "localizedDescription": "AnimeFlow 是一个跨平台动漫视频播放应用，支持 Android、iOS、Windows、macOS 与 Linux。内置多数据源与自定义 XPath 爬虫配置，支持基于 Anime4K 的实时视频 4K 超分辨率，对接 Bangumi 同步收藏与追番数据，并支持多平台弹幕源与丰富的弹幕设置。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/icon.webp",
       "tintColor": "#124EB3",
-      "size": 29735422,
+      "size": 29762308,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/AnimeFlow/images/detail.webp",
@@ -22796,13 +22796,13 @@
       "name": "ARMSX2",
       "bundleIdentifier": "com.armsx2.ios",
       "developerName": "ARMSX2",
-      "version": "2.6.1-nightly.20261128.1811",
-      "versionDate": "2026-11-28T18:40:59Z",
-      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261128/ARMSX2-nightly-20261128-c727c2d13c-iOS-arm64.ipa",
+      "version": "2.6.1-nightly.20261129.1658",
+      "versionDate": "2026-11-29T17:28:06Z",
+      "downloadURL": "https://github.com/ARMSX2/ARMSX2/releases/download/nightly-20261129/ARMSX2-nightly-20261129-c727c2d13c-iOS-arm64.ipa",
       "localizedDescription": "A free and open-source PlayStation 2 (PS2) emulator based on PCSX2, with native ARM64 JIT recompilers. Play PS2 games on your phone, PC, or gaming handheld.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/icon.webp",
       "tintColor": "#3CAEFF",
-      "size": 41401943,
+      "size": 41401946,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/game.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ARMSX2/images/list.webp",
@@ -24805,6 +24805,27 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "AudioEditor (Hacked)",
+      "bundleIdentifier": "com.hemin.mp3editor",
+      "developerName": "NabzClan",
+      "version": "5.82",
+      "versionDate": "2026-11-29T10:21:27-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/254/app_258_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: in app purchase\n\nAbout AudioEditor\n\nAudio Editor is an easy-to-use music mp3 cut-and-mix tool that allows you to easily mix and play music and create cool ringtones.\n\n\r\nWhethever you are a professional musician or music amateur, you can play easily.\n\n\r\n---- Features ----\n\r\n• Professional music clips: supporting music clips, mergers, mixing and other advanced features, easy to play ringtones and music!\n\r\n• Add audio effects: choose from the variety of audio effects like, normalizer, EQ, tempo and more\n\r\n• Simple music stitching: song editing and splicing as a whole,connect the favorite songs!\n\r\n• Unique music mixing: free to cut the two songs, mixed together to play, feel different music effects!\n\r\n• Powerful import and export methods: supporting Wi-Fi import and export, direct import from other applications, direct use of the album's video and mobile music library\n\r\n• The denoise function supports automatic noise denoise and manual denoise. You can manually select the range of noise samples for more precise noise reduction, or you can select the noise reduction model for automatic noise denoise.\n\r\n• Audio toolbox. Currently supported features include enhanced vocals, vocal removal, noise cancellation, automatic gain, accompaniment removal, bass boost, karaoke, etc. \n\r\n• A variety of settings ringtones: supporting computer settings ringtones, and also can set the ringtones by phone directly\n\n\r\n---- Contact us ----\n\r\nIf you have any questions, please email us. We will take your feedback seriously and try our best to meet your requirements. Thank you!\n\n\r\n==========================\n\r\nAudio Editor Pro Unlimited Subscription\n\r\n ==========================\n\n\r\n- Join Audio Editor Pro Unlimited use all features for free, including higher quality sound quality, unlimited time mixing modes, richer import and export modes, and ads are automatically removed.\n\n\r\n- Audio Editor Pro Unlimited subscription is billed monthly or annually at the rate correspnding to the selected plan. In addition, a one-time payment will be offered if needed, which is not one of the subscription plan.\n\n\r\n- Payment will be charged to Itunes Account at confirmation of purchase.\n\n\r\n- Subscriptions automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period.\n\n\r\n- Account will be charged for renewal within 24-hours prior to the end of the current period, and identify the cost of the renewal.\n\n\r\n- Subscriptions may be managed by the user and auto-renewal may be turned off by going to the user's Account Settings after purchase.\n\n\r\n- Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication, where applicable.\n\n\r\n- Terms of use : https://vl2d7p74tu.feishu.cn/docx/Ma7xdszymo8gpDxBJbGcV0YCnab\n\n\r\n- Privacy policy: https://vl2d7p74tu.feishu.cn/docx/HcHHdXlnvoV6sOxKl4ccErZYnr4\n\n\r\nFeel free to contact us: globalfadeback@163.com\n\r\nYour problems or suggestions are important to us!",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965686_5650.webp",
+      "tintColor": "#2ecc71",
+      "size": 109422427,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959656867614126.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656865942017.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656869815561.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656867938777.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656862309918.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656868414666.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656866820538.webp"
       ]
     },
     {
@@ -31354,6 +31375,17 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
       ]
+    },
+    {
+      "name": "Bazaart",
+      "bundleIdentifier": "co.bazaart.app",
+      "developerName": "",
+      "version": "27.1.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Bazaart_27.1.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.bazaart.app.png",
+      "size": 116317904
     },
     {
       "name": "Bazaart - Ai Photo Editor",
@@ -45611,6 +45643,27 @@
       ]
     },
     {
+      "name": "BrainTest2 (Hacked)",
+      "bundleIdentifier": "com.unicostudio.braintest2",
+      "developerName": "NabzClan",
+      "version": "1.24.05",
+      "versionDate": "2026-11-29T10:25:38-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/262/app_266_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: In-App Purchases Unlocked\n\nAbout BrainTest2\n\nWith over a zillion downloads, Brain Test: Tricky Puzzles redefined brain games. Now get more of the same exciting riddles and funny tests with Brain Test 2! If you like tricky games, riddles or brain games, then Brain Test 2 with tricky tests is a great exercise for your brain. If you enjoy tricky test challenges and solving brain puzzles, this game is the perfect exercise for your mind as it challenges players with a variety of intriguing riddles, puzzle games, and brain teasers. Brain Test 2 is one of the fun offline brain games from the makers of Brain Test: Tricky Puzzles, Brain Test 3: Tricky Quests, Brain Test 4: Tricky Stories and Who Is? Brain Teaser & Riddles.\n\nBrain Test is an addictive free tricky brain puzzle game with a series of tricky brain teasers for a relaxing brain out. These offline mind games, brain games, IQ tests, thinking games and puzzle games are perfect for those who love brain exercises! Enjoy brain games for adults and brain teasers.\n\nGet ready to be bamboozled with all-new mind-twisting puzzles, including scenarios that require you to brain out and face brain test challenges. In this new brain game, puzzles have stories with colorful characters. Defeat the Lion King with Tom the Cat, cultivate your farm with Emily, or hunt monsters with Joe in these engaging brain test games. It is an easy to play, but hard to master game as there are various layers of difficulty with the tricky puzzle system. There are hundreds of story based mind games, IQ puzzles and quiz games. Brain Test 2 is a funny and tricky addition to the offline puzzle games of the world.\n\nBrain Test 2 is an addictive free tricky puzzle game with a series of tricky brain teasers. Different riddles tests will challenge your mind. This new puzzle game may break common sense and test your brain with outside the box solutions. You can enjoy this funny free IQ game by yourself or with your friends as you can try to pass the levels together. Get ready to take the quiz! Are you ready for a brain wash with funny riddles? Brain games and iq games are for improving the brain. You can start playing this tricky and exciting brain teaser puzzle game right now to enjoy it completely offline.\n\nThis free brain game is one of the best puzzle games for adults. It serves as an excellent brain training tool. The game's mix of challenging riddles, brain teasers, mind games, and IQ games makes it a delightful brain exercise.\n\nIf you are a fan of the word game genre, word search game, puzzle, sudoku or any other quiz games, Brain Test is a good choice for you! Play hundreds of amazing jigsaw puzzles for your brain out of classic brain games. Find out if this game is an easy game!\n\nFEATURES\n\n● Tricky & Mind-blowing Brain Teasers: You will be tricked!\n\n● Unexpected game answers to the great number of quizzes.\n\n● A great trivia game to play solo or with friends!\n\n● Download this funny game for free.\n\n● Lots of fun and brain-pushing games.\n\n● Great exercise for the brain.\n\n● Simple and highly addictive gameplay.\n\n● Great time filler.\n\n● Play offline.\n\n● Sequel to the popular Brain Test: Tricky Puzzles.\n\n● Logic games, Brain Go, brain quiz and IQ games.\n\n● Improve your brain out of any clas...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965937_3747.webp",
+      "tintColor": "#2ecc71",
+      "size": 136037645,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959659371464786.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659376819504.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659377262351.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659379795538.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659371939495.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659375219667.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659374597386.webp"
+      ]
+    },
+    {
       "name": "BrainTest3",
       "bundleIdentifier": "com.unicostudio.braintest3",
       "developerName": "",
@@ -45892,6 +45945,27 @@
       ]
     },
     {
+      "name": "BrainTest4 (Hacked)",
+      "bundleIdentifier": "com.unicostudio.braintest4",
+      "developerName": "NabzClan",
+      "version": "1.31.0",
+      "versionDate": "2026-11-29T10:26:11-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/263/app_267_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: In-App Purchases Unlocked\n\nAbout BrainTest4\n\nBrain Test 4 brings a cast of new characters, new customization mechanics, and the most importantly all-new brain teasers. We are going 'back-to-basics' to refresh the original Brain Test: Tricky Puzzles formula with a huge dose of trickiness. Brain Test is an addictive free tricky puzzle game with a series of tricky brain teasers for a relaxing brain out. These offline mind games, brain games, IQ tests and puzzle games are perfect for those who love a good brain workout.\n\nDifferent riddles and tricky tests will challenge your mind, making it a great choice for brain teaser game enthusiasts by playing brain training games for a relaxing brain out. Brain Test 4 is one of the fun offline brain games from the makers of Brain Test: Tricky Puzzles, Brain Test 2: Tricky Stories and Brain Test 3: Tricky Quests and Who Is? Brain Teaser & Riddles.\n\n \n\nBrain Test 4 is catered for the Brain Test veterans who are looking for challenging tricky puzzles to solve. If you're a fan of free brain games that really make you think, this is the game for you. Nothing is as it seems and everything is there to trick your brain. But the game provides a robust hint system to help you along the way. Get ready for a challenging, but enjoyable and accessible experience. Each level is a brain teaser games arena, inviting you to brain it on with a series of brain puzzles. Find out if this game is an easy game!\n\nWith their colorful cast of members such as Tricky Lily and Astrodog, Brain Test 4's Tricky Club awaits you to solve the trickiest puzzles of all time. It's a fun and engaging way to test your IQ and brain puzzle-solving skills. Time to sharpen your wits and expand your mind! Brain teaser games like these are perfect for mental exercise, and you can play the best games offline. This game is a new game and an offline game. Also one of the best games in the world.\n\nYou can enjoy yourself with your friends with this addictive and funny free IQ game. Think out of the box, crack the puzzles and get ready to take the quiz! You will enjoy this funny tricky test. Brain games and iq games are for improving the brain. You can play the best games offline. When you need to brain out for a while, this game is just for you!\n\nBrain Test enthusiasts! Brain Test 5 is on the way! Keep following us!\n\nFEATURES\n\n● Tricky & Mind-blowing brain teasers.\n\n● Surprising riddles to learn if you find this offline game as an easy game.\n\n● Unexpected solutions for puzzles.\n\n● Tricky Club system with unlockable characters.\n\n● Character and Environment customization options.\n\n● Fan-favorite Brain Test art style with animated characters.\n\n● Dozens of levels and constant new level updates.\n\n● Humorous dialogues and exciting stories.\n\n● Clean, light-hearted gameplay.\n\n● Can be played with one hand.\n\n● Can be played offline and without internet.\n\n● One of the best free games. Brain games for adults, puzzle games and new games. \n\n● Free mind games, smart games.\n\n● Completely free to download and free to play.\n\n● Play without the internet. Free offline game.\n\nCanceling a trial or a subscription:\n\n• If you want to cancel a subscription during its free trial, you have to cancel it through your account in the Store. This mu...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965970_1463.webp",
+      "tintColor": "#2ecc71",
+      "size": 162732960,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959659706917741.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659701502876.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659706925404.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659709660020.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659701570166.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659709811015.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659705846914.webp"
+      ]
+    },
+    {
       "name": "Breeze",
       "bundleIdentifier": "com.basenji.mood",
       "developerName": "",
@@ -45959,13 +46033,13 @@
       "name": "BrewLog",
       "bundleIdentifier": "com.brewlog.app",
       "developerName": "proelio57",
-      "version": "2.17.2",
-      "versionDate": "2026-11-25T16:59:07Z",
-      "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.17.2/BrewLog.ipa",
+      "version": "2.18.0",
+      "versionDate": "2026-11-29T12:02:59Z",
+      "downloadURL": "https://github.com/proelio57/BrewLog/releases/download/v2.18.0/BrewLog.ipa",
       "localizedDescription": "Features:\n\n• Setup assistant on first launch: one simple question per screen with big tappable tiles: brewer (pour-over or espresso machine like Cafelat Robot, Flair 58, Decent DE1, La Marzocco, Gaggia) → connect the espresso machine (GaggiMate, Decent DE1 or La Marzocco; only if you picked one) → filter papers (the ones that fit your brewer come first; skipped for espresso only) → grinder + your usual setting → beans → scale. The Gear tab lists espresso machines apart from pour-over brewers. Every step can be skipped. \"Skip, just use the scale\" goes straight to Quick weigh. Run it again any time from Gear → Setup assistant. If you skipped it, the Brew tab shows a small reminder card.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.brewlog.app.png",
       "tintColor": "#b96e3e",
-      "size": 13040957,
+      "size": 13062700,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/proelio57/BrewLog@main/docs/screenshots/welcome.png",
         "https://cdn.jsdelivr.net/gh/proelio57/BrewLog@main/docs/screenshots/setup-brewer.png",
@@ -46354,12 +46428,12 @@
       "bundleIdentifier": "com.brownbear.app",
       "developerName": "DudeAint",
       "version": "0.1.0",
-      "versionDate": "2026-11-28T16:00:05Z",
+      "versionDate": "2026-11-29T16:02:50Z",
       "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
       "localizedDescription": "The first iOS browser to bring ScriptCat-class power to userscripts — background execution, @crontab scheduling, and a sandboxed GM API — and run real Chrome Web Store extensions, all wrapped in a Chromium-inspired interface.\n\niOS has never had a true power userscript runtime. Safari extensions like Userscripts and Stay brought Greasemonkey-style injection to mobile, and Gear Browser proved a dedicated userscript browser can ship on the App Store. But none of them deliver the one thing ScriptCat gives desktop users:\n\nScripts that keep working in the background — on a schedule — without a tab open.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.brownbear.app.png",
       "tintColor": "#3b82f6",
-      "size": 7484767
+      "size": 7484763
     },
     {
       "name": "Browser",
@@ -54511,6 +54585,27 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "Calory (Hacked)",
+      "bundleIdentifier": "com.funnmedia.calory",
+      "developerName": "NabzClan",
+      "version": "4.8.2",
+      "versionDate": "2026-11-29T10:23:15-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/257/app_261_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout Calory\n\nSIMPLE, EASY & FAST CALORIE COUNTING\n\nCalory is your ultimate calorie counter and a quick way to count, track & tally your calories during the day.\n\nWHY COUNT CALORIES?\n\nEveryone has a personalized number of calories they should eat every day based on factors including their weight, height, activity levels, and weight loss/maintenance/gain goals. It’s hard to track calorie intake, though, not least because it’s easy to forget everything you eat during a busy day. Recording your calories as you eat gives you a clearer picture of the calories you are consuming. It also enhances your awareness of food values and nutrient levels, all of which helps you make healthier choices when eating.\n\nHOW CALORY WORKS\n\nBased on your weight, height and activity level, Calory will calculate a suggested daily calorie goal for you. The daily goal will also factor in if you want to maintain, lose or gain weight.\n\nAfter you know your daily energy requirements, your challenge is to eat the right number of calories. Calory, meanwhile, will remind you throughout the day to record your calorie intake. Even better, there is no registration or sign up required! All the information you enter into Calory is stored on your iCloud, protecting your privacy.\n\nGREAT CALORY FEATURES\n\n※ Fasting Tracker\n\n※ Quick Value Add: Instantly add calories you have consumed\n\n※ Create custom plates based on your preferences\n\n※ Daily Calorie Intake Calculator: Advised daily intake tailored to your needs\n\n※ Journal View: Alternative home screen to see all of your data at a glance\n\n※ Today Widget: Quickly log favorite plates\n\n※ Siri Shortcuts: Let Siri log your food\n\n※ Apple Watch app: Quick calorie counting on your wrist\n\n※ Apple Health integration: Read/write dietary data to Apple Health\n\n※ Keep track of your weight: Read/write weight from Apple Health\n\n※ Daily history snapshot where you can review your logged meals\n\n※ Weekly, monthly, and yearly progress charts: A fantastic overview that also helps you make comparisons\n\n※ Custom Reminders / Notifications to keep you on track\n\n※ Dark Mode!\n\n※ Multiple theme colors to choose from so you can customize Calory\n\n※ Ability to change the App Icon\n\n※ NO registration or sign up required! All information is stored and kept on your iCloud\n\n※ AI Food Scanning\n\n※ Macro Tracking: Track macronutrient goals\n\n※ Water Tracker: Track your daily water intake needs\n\n※ Create Custom Foods\n\n※ Recipes\n\n※ Barcode food UPC scanning\n\nREMEMBER:\n\n¤ Stay hydrated\n\n¤ Eat whole foods rich in healthy nutrients\n\n¤ Avoid processed foods\n\n¤ Be more active and move!\n\n-------------------------\n\nAuto-renewing Premium Subscription is available (price varies by territory, includes free trial) located on the Upgrade page. Payments will be charged to your iTunes Account after confirmation. Subscription automatically renewed unless auto-renew is turned off at least 24 hours before the end of the subscription period. Account will be charged for renewal within 24 hours prior to the end of the current period. Subscriptions may be managed in your iTunes Account’s Settings after purchasing. Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965795_5883.webp",
+      "tintColor": "#2ecc71",
+      "size": 330483655,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959657954459028.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657955783730.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657954183830.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657958776307.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657955871050.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657956407984.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657956134332.webp"
       ]
     },
     {
@@ -69417,13 +69512,13 @@
       "name": "Coda",
       "bundleIdentifier": "wow.caicai.coda",
       "developerName": "Wow-CaiCai",
-      "version": "0.1.3",
-      "versionDate": "2026-11-27T06:37:17Z",
-      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.3/Coda-iOS-0.1.3.ipa",
+      "version": "0.1.4",
+      "versionDate": "2026-11-29T19:36:07Z",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
       "localizedDescription": "面向 Mac、iPhone 与 iPad 的原生 SwiftUI 音乐客户端，在同一界面搜索、收藏、播放网易云音乐、QQ 音乐、酷狗音乐、汽水音乐与波点音乐。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/icon.webp",
       "tintColor": "#EC4949",
-      "size": 8828035,
+      "size": 8940737,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Coda/images/search.webp",
@@ -78007,13 +78102,13 @@
       "name": "Cyberworld",
       "bundleIdentifier": "io.github.saschb2b.cyberworldendless",
       "developerName": "saschb2b",
-      "version": "0.24.1",
-      "versionDate": "2026-11-25T16:28:49Z",
-      "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.1/cyberworld-endless.ipa",
+      "version": "0.24.2",
+      "versionDate": "2026-11-29T18:13:19Z",
+      "downloadURL": "https://github.com/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless/releases/download/v0.24.2/cyberworld-endless.ipa",
       "localizedDescription": "· Player's guide · Project page · Discussions ·.\n\n· itch.io.\n\nYou need your own ROM: Mega Man Battle Network 6: Cybeast Gregar (USA), unmodified. Battle Network 5: Team Colonel (USA) and Battle Network 4: Red Sun (USA) beside it are optional: their areas and viruses join the runs, BN4's tournament too, and online the two fill the NetPass (NetBattles, trades, the week's DeepNet). No download and no page contains Capcom data; without the ROM there is no game. What the game checks.\n\n·.\n\n· Host a Net Square · For developers · Buy me a coffee.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.saschb2b.cyberworldendless.png",
       "tintColor": "#207a76",
-      "size": 2826644,
+      "size": 2828406,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless@main/docs/clips/trailer-play.png",
         "https://cdn.jsdelivr.net/gh/saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless@main/docs/screenshots/portmaster.png"
@@ -82063,6 +82158,24 @@
       ]
     },
     {
+      "name": "Deliriuum",
+      "bundleIdentifier": "com.deliriuum.app",
+      "developerName": "Deliriuum",
+      "version": "1.0.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Deliriuum_v1.0.3_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Deliriuum is a free privacy protection app developed & published by the Alliance for Digital Freedoms (ALN), a French non-profit organization governed by the 1901 law",
+      "iconURL": "https://delvek.net/img/deliriuum.png",
+      "tintColor": "0,255,0",
+      "size": 17498000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/deliriuum1.png",
+        "https://delvek.net/img/!/deliriuum2.png",
+        "https://delvek.net/img/!/deliriuum3.png",
+        "https://delvek.net/img/!/deliriuum4.png"
+      ]
+    },
+    {
       "name": "Delta",
       "bundleIdentifier": "co.delta.de",
       "developerName": "Distributor: uxp",
@@ -83567,6 +83680,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.detail.duo.png",
       "size": 221898988
+    },
+    {
+      "name": "Detail",
+      "bundleIdentifier": "co.detail.duo",
+      "developerName": "",
+      "version": "6.1.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Detail_6.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/co.detail.duo.png",
+      "size": 221904191
     },
     {
       "name": "Detail (Hacked)",
@@ -90557,13 +90681,13 @@
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "version": "2.0.0",
-      "versionDate": "2026-11-29T04:05:31Z",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.0/DouDuo-2.0.0-unsigned.ipa",
+      "version": "2.0.4",
+      "versionDate": "2026-11-29T19:19:27Z",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.4/DouDuo-2.0.4-unsigned.ipa",
       "localizedDescription": "DouDuo：开源免费的第三方抖音客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/icon.webp",
       "tintColor": "#FE2C55",
-      "size": 24707836,
+      "size": 21959206,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/DouDuo/images/home.webp"
       ]
@@ -92037,6 +92161,25 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "DrawIt (Hacked)",
+      "bundleIdentifier": "com.kwalee.drawit",
+      "developerName": "NabzClan",
+      "version": "2.1.4",
+      "versionDate": "2026-11-29T10:20:09-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/251/app_255_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout DrawIt\n\nPut your creative flair to the ultimate test.\n\nPut your creativity to the ultimate test. Get ready for a quick-thinking drawing challenge where your skills are tested against the clock!\n\nIn Draw It, every second counts. Race the timer, guess the word, and collect points as you draw quick, to outsmart the clock. With simple controls and a wide variety of words to unlock, this super exciting, fast-paced drawing game is the perfect pick for fans of art, doodle, and quick play.\n\nWhether you're jumping in for fun or aiming for a high score, there's always something new to take on. Race the clock in dynamic rounds, or just enjoy quick sketching and doodling as a creative break. It’s the perfect way to bring your ideas to life, stay quick and keep your reflexes sharp.\n\nBe bold, be quick - don’t hesitate! Can you keep up with the pace and prove your skills under pressure?\n\nDraw It Features:\n\nSimple gameplay - perfect for anyone who loves art games.\n\nFast-paced draw challenge - see how quickly you can draw before the time runs out.\n\nA wide variety of word packs to unlock - from everyday objects to tricky ideas.\n\nGreat for fans of drawing, sketching, or doodling, who love to create and win.\n\nThink you're quick enough for the challenge? Jump in now and let your inner artist and creativity shine, one sketch at a time.\n\nSUBSCRIBE TO DRAW IT\n\n \n\nSubscribe to Draw it for all of the following benefits:\n\n* VIP Wordpacks\n\n* Free Coins Everyday\n\n* The Remove Ads product, which removes non-optional adverts from the game\n\n \n\nSUBSCRIPTIONS INFORMATION:\n\n \n\nDraw it VIP Membership access offers two membership options:\n\n1) A weekly subscription costing $5.49 per week after a 3 day FREE trial period.\n\n2) A monthly subscription costing $14.49 per month.\n\nAfter buying this subscription, you will unlock VIP wordpacks, free coins every day and remove non-optional ads. This is an auto-renewable subscription. The payment is charged to your account after confirmation. The subscription is renewed unless you unsubscribe 24 hours before the period ends. Your account will also be charged for renewal\n\nThe prices notes are for United States customers. Pricing in other countries may change and actual charges may be converted to local currency.\n\nEnd of trial and subscription renewal:\n\n- The payment is charged to your iTunes account after a confirmation of purchase\n\n- The subscription is renewed unless you unsubscribe 24 hours before the end of the current period\n\n- The account will be charged for renewal 24 hours before the end of the current period at the standard cost of the weekly subscription\n\n- The user may manage the subscription and auto-renewal by accessing the user's account settings after purchase in the store\n\n- No cancellation of the current subscription is permitted during the active subscription period\n\n- Any unused portion of the free trial period will be forfeited when the subscription is purchased\n\nCancelling a trial or subscription:\n\n- In order to cancel a subscription during the free trial period you need to cancel it through your account in the Store. This must be done at least 24 hours before the end of the free trial period to avoid being charged.\n\nMachine Learning Code, models a...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965608_8100.webp",
+      "tintColor": "#2ecc71",
+      "size": 154775133,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959656098428391.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656099460658.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656095634042.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656092195766.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656091144203.webp"
       ]
     },
     {
@@ -97701,13 +97844,13 @@
       "name": "Edge",
       "bundleIdentifier": "com.example.openstrapEdge",
       "developerName": "OpenStrap",
-      "version": "0.12.2",
-      "versionDate": "2026-11-16T20:59:30Z",
-      "downloadURL": "https://github.com/OpenStrap/edge/releases/download/v0.12.2/openstrap-edge-v0.12.2-unsigned.ipa",
+      "version": "0.13.0",
+      "versionDate": "2026-11-29T14:54:11Z",
+      "downloadURL": "https://github.com/OpenStrap/edge/releases/download/v0.13.0/openstrap-edge-v0.13.0-unsigned.ipa",
       "localizedDescription": "WHOOP users: do not reconnect to the official WHOOP app.\n\nIf you use OpenStrap or another open-source app, or plan to switch to one later, do not connect your band to the WHOOP app again. It can install firmware updates automatically. Uninstall or disable the WHOOP app to prevent it from updating your band.\n\nA health app for your wearables. No subscription, no fees, private by default.\n\nAs featured in Hackaday and Adafruit.\n\nDevices:\n\nSupported: WHOOP 4.0, 5.0, MG, subject to the firmware restrictions below.\n\nBeing built: Oura Ring, Garmin, Pebble, Colmi, Ultrahuman, Mi Band and more.\n\nWHOOP firmware compatibility:\n\nResearch checked on November 9, 2026. These are community observations, not a complete list of affected firmware versions.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.example.openstrapEdge.png",
       "tintColor": "#0778c5",
-      "size": 22504223,
+      "size": 23550638,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/OpenStrap/edge@main/screenshots/today.png",
         "https://cdn.jsdelivr.net/gh/OpenStrap/edge@main/screenshots/health.png",
@@ -107750,13 +107893,13 @@
       "name": "eSound",
       "bundleIdentifier": "com.appstore.esound",
       "developerName": "Spicy Sparks",
-      "version": "5.3.2",
-      "versionDate": "2026-11-09T16:02:46+00:00",
-      "downloadURL": "https://altstore.esound.app/downloads/package/16/manifest.json",
+      "version": "5.3.4",
+      "versionDate": "2026-11-29T18:33:29+00:00",
+      "downloadURL": "https://altstore.esound.app/downloads/package/17/manifest.json",
       "localizedDescription": "eSound is a fast and intuitive music player that lets you listen to your favorite tracks using YouTube as a source, with advanced library management and discovery features.",
       "iconURL": "https://esound.app/images/altstore/esound/esound-icon.png?v=4",
       "tintColor": "#006AC9",
-      "size": 166890496,
+      "size": 176758784,
       "screenshotURLs": [
         "https://esound.app/images/altstore/esound/screenshots/screenshot1.png",
         "https://esound.app/images/altstore/esound/screenshots/screenshot2.png",
@@ -127742,6 +127885,24 @@
       ]
     },
     {
+      "name": "FlexIPTV (Hacked)",
+      "bundleIdentifier": "com.funlabsoft.iptv",
+      "developerName": "NabzClan",
+      "version": "2.15",
+      "versionDate": "2026-11-29T10:26:46-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/265/app_269_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout FlexIPTV\n\nFlex IPTV allows you to view live and non-live TV/stream technology-based IPTV.\n\nFeatures:\n\n• Remote and Local playlists, auto-update playlists from external sources.\n\n• Powerful Player supports all popular stream formats, subtitles/audio track switch, video equalizer.\n\n• Auto-reconnect for unstable sources.\n\n• History of watched channels.\n\n• Favorite channels, simple add and manage.\n\n• XMLTV EPG support.\n\n• Record live streams.\n\nDisclaimer:\n\n- Flex IPTV does not supply or include any media or content except \"Big Buck Bunny\" movie, which has been licensed under Creative Commons Attribution 3.0 (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org.\n\n- Users must provide their own content.\n\n- We are not responsible for misuse of copyright or third party contents using our software and please check your contents are legal and you have rights to use or record",
+      "iconURL": "https://appstore.sidelix.vip/images/1795966006_2923.webp",
+      "tintColor": "#2ecc71",
+      "size": 22406987,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959660067477537.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660061413765.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660062520581.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660063518161.webp"
+      ]
+    },
+    {
       "name": "Flight Tracker +",
       "bundleIdentifier": "com.iaftt.flightplusfree",
       "developerName": "Impala Studios",
@@ -131905,6 +132066,27 @@
       ]
     },
     {
+      "name": "FLStudioMobile (Hacked)",
+      "bundleIdentifier": "com.imageline.FLStudioMobileHD",
+      "developerName": "NabzClan",
+      "version": "4.10.1",
+      "versionDate": "2026-11-29T10:23:49-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/258/app_262_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: In-App Purchases Unlocked\n\nAbout FLStudioMobile\n\nCreate and save complete multi-track music projects on your iPad, iPhone or Mac. Record, sequence, edit, mix and render complete songs.\n\nFEATURE HIGHLIGHTS\n\n* Audio recording, track-length stem/wav import\n\n* Browse sample and presets with preview\n\n* Effects modules (see Included Content)\n\n* Full-screen MacBook and iMac Trackpad and Mouse support.\n\n* High quality synthesizers, sampler, drum kits & sliced-loop beats\n\n* Instrument modules (see Included Content)\n\n* Load projects in the FL STUDIO** FREE Plugin version of this App\n\n* MIDI controller support (class compliant). Automation support.\n\n* MIDI file import and Export (Single-track or Multi-track)\n\n* Mixer: Per-track mute, solo, effect bus, pan and volume adjustment\n\n* Piano roll. Edit notes or capture recorded performances.\n\n* Save and load WAV, MP3, AAC*, FLAC, MIDI\n\n* Share your songs via Wi-Fi or Cloud to other Mobile 3 installations\n\n* Step sequencer\n\n* User interface configurable with all screen resolutions and sizes.\n\n* Virtual piano-keyboard & Drumpads\n\n* IAA App support (In/Out), Audiobus support (In/Out)\n\n* Audio recording (external and internal sources)\n\n* Share your songs via Sync to other Mobile 3 devices / installations\n\n* Load your projects in the FL STUDIO* FREE 'Plugin' Version of this App#\n\nIN APP PURCHASES & INCLUDED CONTENT\n\nFL Studio Mobile includes in-app purchases for the DirectWave sample player. You can install your own samples and don’t need to buy content.\n\nAll Instrument modules are included: Drum Sampler, DirectWave Sample Player, GMS (Groove Machine Synth), Transistor Bass, MiniSynth & SuperSaw.\n\nAll Effect modules are included: Analyzer (visual), Auto Ducker, Auto-Pitch (pitch correction), Chorus, Compressor, Limiter, Distortion, Parametric Equalizer, Graphic Equalizer, Flanger, Reverb, Tuner (Guitar/Vocal/Inst), High-Pass/Low-Pass/Band-Pass/Formant (Vox) Filters, Delays, Phaser and Stereoizer.\n\nIncluded Drum Samples: Cymbals, Hats, Kicks, Snares, Toms, Percussion, Risers, SFX\n\nIncluded DirectWave Instruments: Guitars, Keyboards, Orchestral, Synth, Bass, Synth Keyboards, Synth Leads, Synth Pads, Sliced, Drums, Drum Kits and Effects.\n\nIncluded MiniSynth Presets: Bass, Keys, Leads, Pads, SFX, Synths\n\nIncluded SuperSaw Presets: Arps, Bass, Bells, SFX, Leads, Pads, Sequences, Synths\n\nWANT TO TRY BEFORE YOU BUY?\n\nInstall FL STUDIO 20 for macOS / Windows and you can use the FL Studio Mobile Plugin. This is identical to the App, as a plugin inside FL Studio. Get it here: http://www.image-line.com/downloads/flstudiodownload.html\n\nMANUAL / TRAINING / VIDEOS\n\nhttp://support.image-line.com/redirect/flstudiomobile_help\n\nhttp://support.image-line.com/redirect/flstudiomobile_videos\n\nSUPPORT\n\nPlease help us to help you! In the App, tap 'Help > Users & Support Forums' to register FL Studio Mobile to your Image-Line account and gain access to the forum. You can then report bugs, make feature requests and access free downloadable content: http://support.image-line.com/redirect/flmobile_forum",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965829_1711.webp",
+      "tintColor": "#2ecc71",
+      "size": 374152523,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959658296880185.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658299212417.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658293176674.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658295239292.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658299420729.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658294095362.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658294624076.webp"
+      ]
+    },
+    {
       "name": "Fltr",
       "bundleIdentifier": "com.feelty",
       "developerName": "",
@@ -133317,6 +133499,17 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
       ]
+    },
+    {
+      "name": "Fonts",
+      "bundleIdentifier": "fontskeyboard.fonts",
+      "developerName": "",
+      "version": "8.4.57",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Fonts_8.4.57_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/fontskeyboard.fonts.png",
+      "size": 67845636
     },
     {
       "name": "Foodie",
@@ -136334,6 +136527,24 @@
         "https://delvek.net/img/!/fugu1.png",
         "https://delvek.net/img/!/fugu2.png",
         "https://delvek.net/img/!/fugu3.png"
+      ]
+    },
+    {
+      "name": "Fuites Infos",
+      "bundleIdentifier": "com.christopheboutry.fuitesinfos",
+      "developerName": "FuitesInfos",
+      "version": "1.1.1",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://st76471.ispot.cc/ipa/FuitesInfos_v1.1.1%2BPREMiUM.ipa",
+      "localizedDescription": "•Premium Unlocked •This app helps you track data leaks affecting France from your iPhone/iPad •This app lets you quickly identify if a service you use has been targeted, what personal data might be involved & what level of risk you may be exposed to",
+      "iconURL": "https://delvek.net/img/fuitesinfos.png",
+      "tintColor": "0,255,0",
+      "size": 16741000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/fuitesinfos1.png",
+        "https://delvek.net/img/!/fuitesinfos2.png",
+        "https://delvek.net/img/!/fuitesinfos3.png",
+        "https://delvek.net/img/!/fuitesinfos4.png"
       ]
     },
     {
@@ -139632,16 +139843,31 @@
       "name": "Ghost Remote",
       "bundleIdentifier": "wiki.qaq.GhostRemote",
       "developerName": "OwnGoal Studio",
-      "version": "1.6.42",
-      "versionDate": "2026-11-29T06:10:30Z",
-      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.42/GhostRemote-1.6.42.ipa",
+      "version": "1.6.43-456",
+      "versionDate": "2026-11-29T15:20:34Z",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
       "localizedDescription": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
       "tintColor": "#009051",
-      "size": 7316184,
+      "size": 7328410,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/main.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/images/settings.webp"
+      ]
+    },
+    {
+      "name": "Ghost Remote",
+      "bundleIdentifier": "wiki.qaq.GhostRemote",
+      "developerName": "owngoal-dev",
+      "version": "1.6.43",
+      "versionDate": "2026-11-29T15:20:34Z",
+      "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.6.43-456/GhostRemote-1.6.43-456.ipa",
+      "localizedDescription": "iGhostVT:\n\nA real terminal on iPhone, iPad, and Mac, drawn by the same engine as Ghostty on the desktop. Start a command, leave the app, and come back — the shell is still running.\n\nMac:\n\nUnzip the archive, drag iGhostVT.app into Applications, then open it from there. The app uses a background helper to run your sessions. If approval is requested, follow the app’s prompt to enable it in System Settings.\n\nGhost Remote is iGhostVT's remote access on its own, for an iPhone or iPad without custom firmware: it opens terminals on your devices running iGhostVT and runs none of its own. Add this source to AltStore or SideStore:\n\nhttps://owngoal-dev.github.io/iGhostVT/altstore.json\n\nFeatures:\n\n• Ghostty’s engine: GPU-drawn terminal, the Ghostty theme catalog, and extra keys on the software keyboard.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/wiki.qaq.GhostRemote.png",
+      "tintColor": "#94a4dc",
+      "size": 7328410,
+      "screenshotURLs": [
+        "https://cdn.jsdelivr.net/gh/owngoal-dev/iGhostVT@main/Documents/screenshots.png"
       ]
     },
     {
@@ -144929,13 +145155,13 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "version": "1.1.0",
-      "versionDate": "2026-11-29T03:59:05Z",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.0/GuoDuo-1.1.0-unsigned.ipa",
+      "version": "1.1.1",
+      "versionDate": "2026-11-29T11:04:30Z",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.1/GuoDuo-1.1.1-unsigned.ipa",
       "localizedDescription": "GuoDuo：开源免费的红果短剧客户端（非官方），原生 SwiftUI，适配 iPhone Duo 折叠屏、iPad 与普通 iPhone。安装包为未签名 IPA，需要用自己的证书签名。仅供个人学习交流。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
       "tintColor": "#EE3B45",
-      "size": 5847328,
+      "size": 5873716,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/images/play.webp",
@@ -146489,24 +146715,24 @@
       "bundleIdentifier": "com.handtracker.mouse",
       "developerName": "alexandermulholland92",
       "version": "1.1.0",
-      "versionDate": "2026-11-29T01:16:24Z",
+      "versionDate": "2026-11-29T14:13:34Z",
       "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandMouse-1.1.0-ios-unsigned.ipa",
       "localizedDescription": "Hand Tracker:\n\nReal-time tracking of both hands from a webcam (MediaPipe Hands, 21 landmarks per hand), with a live 3D view, gesture and finger-curl readouts, motion capture export in 8 formats, video recording, and a video converter that opens nearly any video format and exports 36 formats. Runs as a Windows or Linux desktop app, an Android app, or in a browser.\n\nRun it:\n\nWindows app: double-click dist/HandTracker-1.1.0-portable.exe. Nothing to install; it works offline.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.handtracker.mouse.png",
       "tintColor": "#37803b",
-      "size": 14817787
+      "size": 14818633
     },
     {
       "name": "Hand Tracker",
       "bundleIdentifier": "com.handtracker.app",
       "developerName": "alexandermulholland92",
       "version": "1.1.0",
-      "versionDate": "2026-11-29T01:16:24Z",
+      "versionDate": "2026-11-29T14:13:34Z",
       "downloadURL": "https://github.com/alexandermulholland92/hand-tracker/releases/download/latest-build/HandTracker-1.1.0-ios-unsigned.ipa",
       "localizedDescription": "Hand Tracker:\n\nReal-time tracking of both hands from a webcam (MediaPipe Hands, 21 landmarks per hand), with a live 3D view, gesture and finger-curl readouts, motion capture export in 8 formats, video recording, and a video converter that opens nearly any video format and exports 36 formats. Runs as a Windows or Linux desktop app, an Android app, or in a browser.\n\nRun it:\n\nWindows app: double-click dist/HandTracker-1.1.0-portable.exe. Nothing to install; it works offline.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.handtracker.app.png",
       "tintColor": "#37803b",
-      "size": 48138703
+      "size": 48154877
     },
     {
       "name": "Handy 3D Designs for Bambu Lab",
@@ -150070,12 +150296,12 @@
       "bundleIdentifier": "com.example.HermesEnabler",
       "developerName": "pookjw",
       "version": "1.0",
-      "versionDate": "2026-11-19T02:24:27Z",
-      "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.3/HermesEnabler.ipa",
+      "versionDate": "2026-11-29T07:34:30Z",
+      "downloadURL": "https://github.com/pookjw/HermesEnabler/releases/download/1.6.4/HermesEnabler.ipa",
       "localizedDescription": "Enable Hermès and Ultra watch faces on any Apple Watch, along with display, sensor, and Siri tweaks backed by MobileGestalt changes and automatic backups. Requires watchOS 27.0 through 27.3 beta 1 and a paid Apple Developer account.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/icon.webp",
       "tintColor": "#70C0F0",
-      "size": 964226,
+      "size": 964401,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/HermesEnabler/images/watch.webp"
       ]
@@ -163158,6 +163384,27 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "Impulse (Hacked)",
+      "bundleIdentifier": "gen.tech.impulse",
+      "developerName": "NabzClan",
+      "version": "1.48.2",
+      "versionDate": "2026-11-29T10:20:37-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/252/app_256_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout Impulse\n\n100+ million downloads \n\n4.7 worldwide rating \n\nApp of the Day in 50+ countries\n\nTrain your brain. Discover yourself. Become sharper.\n\nImpulse is more than a brain training app — it's a complete toolkit for understanding how your mind works and building it into its strongest version.\n\nStruggle to stay focused? Forget things easily? Feel like your brain could do more? That’s where Impulse comes in.\n\nTRAIN WHAT YOUR BRAIN NEEDS MOST\n\nImpulse builds a personalized daily training plan tailored to the brain areas you need most:\n\n- Memory & Processing speed\n\n- Attention & focus\n\n- Mental math\n\n- Problem-solving \n\nOur science-inspired games are challenging enough to keep you progressing and simple enough to enjoy every day — at any age or skill level.\n\nDISCOVER YOUR COGNITIVE PROFILE\n\nGo deeper with a library of self-discovery tests that reveal how your mind truly works:\n\n- IQ tests & Cognitive strengths\n\n- Personality type and archetype insights\n\n- Emotional intelligence and self-awareness tests\n\nEach test comes with personalized recommendations so you know exactly which areas to focus on and how to grow.\n\nTRACK YOUR GROWTH\n\n- See your performance trends over time\n\n- Get actionable insights — not just scores\n\n- Stay motivated with streaks and progress reports\n\nWHY IMPULSE\n\nMost brain apps just give you games. Impulse also gives you deeper understanding of yourself. \n\nTrain smarter and stay sharp for life.\n\nJoin 100 million people worldwide who've made Impulse part of their daily routine.\n\nImpulse offers a 3-day free trial with full access to all games - no ads, no interruptions. If you choose to subscribe, the fee will be shown in the app before you complete the payment. Payment will be charged to your iTunes Account at confirmation of purchase. Subscription automatically renews unless auto-renewal is turned off at least 24 hours before the end of the current period. You may manage your subscription and turn off auto-renewal at any time in your iTunes Account Settings.\n\nTerms of Service: https://brainimpulse.me/app/tos.html\n\nPrivacy Policy: https://brainimpulse.me/app/privacy_policy.html\n\nContact: support@brainimpulse.me",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965637_3347.webp",
+      "tintColor": "#2ecc71",
+      "size": 126691686,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959656377642808.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656372556688.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656379008463.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656379683689.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656372088326.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656376023909.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656372969890.webp"
       ]
     },
     {
@@ -179297,12 +179544,12 @@
       "bundleIdentifier": "moe.itoapp.ito",
       "developerName": "AtiinLabs",
       "version": "1.6.0",
-      "versionDate": "2026-11-29T06:06:57Z",
-      "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-275/Ito-1.6.0-dev.275-unsigned.ipa",
-      "localizedDescription": "Features:\n\n• Native manga and novel readers, plus video playback.\n• One library with local history and backups.\n• AniList discovery and progress tracking with AniList, MyAnimeList or MangaBaka.\n• Extensible .ito source plugins with search and source settings.\n\nBuild from source:\n\nRequires Xcode 26.2 or later. Supports iOS and iPadOS 15.4+.\n\nLet Swift packages resolve, select your signing team and device, then run with ⌘R.",
+      "versionDate": "2026-11-29T16:43:43Z",
+      "downloadURL": "https://github.com/AtiinLabs/Ito/releases/download/dev-281/Ito-1.6.0-dev.281-unsigned.ipa",
+      "localizedDescription": "Features:\n\n• Native manga and novel readers, plus video playback.\n• One library with local history and backups.\n• AniList discovery and progress tracking with AniList, MyAnimeList or MangaBaka.\n• Extensible .ito source plugins with search and source settings.\n\nBuild from source:\n\nRequires Xcode 27.1 or later. Supports iOS and iPadOS 15.4+.\n\nLet Swift packages resolve, select your signing team and device, then run with ⌘R.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/moe.itoapp.ito.png",
       "tintColor": "#64bd9e",
-      "size": 15578295,
+      "size": 15253192,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/AtiinLabs/Ito@main/assets/screenshots/library.png",
         "https://cdn.jsdelivr.net/gh/AtiinLabs/Ito@main/assets/screenshots/details.png",
@@ -181708,13 +181955,13 @@
       "name": "i短剧",
       "bundleIdentifier": "com.local.STV",
       "developerName": "my-name-is-alan",
-      "version": "1.6b47",
-      "versionDate": "2026-11-28T17:17:08Z",
-      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b47/STV-1.6b47-unsigned.ipa",
+      "version": "1.6b49",
+      "versionDate": "2026-11-29T15:15:12Z",
+      "downloadURL": "https://github.com/my-name-is-alan/iDuanJu/releases/download/v1.6b49/STV-1.6b49-unsigned.ipa",
       "localizedDescription": "i短剧是一款面向 iOS / iPadOS（16.0+）的跨端播放与阅读框架。App 本身不内置任何片源、书源、漫画源或频道，支持通过插件、TVBox 配置、本地小说与 Telegram 频道导入内容，提供视频播放、漫画阅读、小说听书等功能。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/icon.webp",
       "tintColor": "#F05060",
-      "size": 57771555,
+      "size": 58139607,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/01-home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/iDuanJu/images/02-channels.webp",
@@ -182530,6 +182777,17 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
       ]
+    },
+    {
+      "name": "JSCodePad",
+      "bundleIdentifier": "com.markodevcic.js-code-pad",
+      "developerName": "",
+      "version": "1.11.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/JSCodePad_1.11.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+      "size": 59235777
     },
     {
       "name": "JSitor - JS, HTML & CSS Editor",
@@ -186664,6 +186922,27 @@
       ]
     },
     {
+      "name": "koala (Hacked)",
+      "bundleIdentifier": "com.elf-audio.koala",
+      "developerName": "NabzClan",
+      "version": "1.4156",
+      "versionDate": "2026-11-29T10:27:01-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/266/app_270_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout koala\n\nKoala is the ultimate pocket-sized sampler. Record anything with your phone's mic or load your own sounds. Use Koala to create beats with those samples, add effects and create a track!\n\nKoala's super intuitive interface helps you make a track in a flash - there is no brake pedal. You can also resample the output of the app back into the input, through the effects, so the sonic possibilities are endless.\n\nKoala's design focuses totally on making the music-making process instant, keeping you in the flow and keeping it fun, not getting bogged down by pages of parameters and micro-editing.\n\n\"Been putting that $4 koala sampler to good use lately. Undeniably great tool that puts some of these expensive beat boxes to shame. A must cop.\"\n\n-- flying lotus, twitter\n\n* Record up to 64 different samples with your mic\n\n* Transform your voice or any other sound with 16 superb built-in fx\n\n* Load your own samples\n\n* Choose from one of 250 built-in sounds\n\n* Resample the output of the app back into a new sample\n\n* Export loops or entire tracks as professional quality WAV files\n\n* Direct export to Ableton Live Set\n\n* Copy/paste or merge sequences just by dragging them\n\n* Create beats with the high-resolution sequencer\n\n* Import samples from the Files app or even from videos\n\n* Keyboard mode lets you play chromatically or one of 9 scales\n\n* Quantize, add swing to get the right feel\n\n* Normal/One-shot/Loop/Reverse playback of samples\n\n* 6 Choke groups\n\n* Attack, release and tone adjustable on each sample\n\n* Mute/Solo controls and note repeat\n\n* Add any (or all) of the 16 effects to the entire mix\n\n* AUv3 compatible - use in GarageBand, Logic, Cubasis etc etc\n\n* MIDI controllable - play your samples on a keyboard, map the effects to knobs\n\n* Jam with others over WiFi with Ableton Link\n\n* Free copy of Ableton Live Lite included\n\n* AudioShare compatible\n\n* Use AI to separate samples into individual instruments (drums, bass, vocals and other)\n\n* Set your own background image and choose from a growing list of background visual FX\n\n8 Built-in Microphone FX:\n\n* More Bass\n\n* More Treble\n\n* Fuzz\n\n* Robot\n\n* Reverb\n\n* Octave up\n\n* Octave down\n\n* Synthesizer\n\n16 Built-in DJ Mix FX:\n\n* Bit-crusher\n\n* Pitch-shift\n\n* Comb filter\n\n* Ring modulator\n\n* Reverb\n\n* Stutter\n\n* Gate\n\n* Resonant High/Low Pass Filters\n\n* Cutter\n\n* Reverse\n\n* Dub\n\n* Tempo Delay\n\n* Talkbox\n\n* VibroFlange\n\n* Dirty\n\n* Compressor\n\nFeatures included in SAMURAI In-App Purchase\n\n* Pro-quality Timestretch (5 modes: Modern, Retro, Beats, Re-pitch and Cyclic)\n\n* Piano roll editor\n\n* Auto-chop (auto, equal, and lazy chop)\n\n* 3 Band EQ\n\n* Pocket operator sync out\n\n* Quokka Synth - powerhouse polyphonic synthesizer\n\n* MIDI Out - control external MIDI hardware with Koala's sequencer\n\n* Chopper - multimodal sample chopping instrument\n\nFeatures included in MIXER In-App Purchase\n\n* Mix your beats professionally with a 4 channel mixer + main bus\n\n* Route any sample to any channel\n\n* Mute/solo, faders and accurate metering on every channel\n\n* 5 effect slots per channel\n\n* 29 high-quality effects - compressors, filters, phasers and more, with new effects to come\n\n* Host AUv3 plugins - both audio effects and instruments",
+      "iconURL": "https://appstore.sidelix.vip/images/1795966021_8955.webp",
+      "tintColor": "#2ecc71",
+      "size": 44366526,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959660219907969.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660218280916.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660212499470.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660219429792.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660217540931.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660218723668.webp",
+        "https://appstore.sidelix.vip/screenshots/17959660212989338.webp"
+      ]
+    },
+    {
       "name": "Kodi",
       "bundleIdentifier": "org.xbmc.kodi-ios",
       "developerName": "Kodi Team",
@@ -190415,12 +190694,12 @@
       "bundleIdentifier": "com.leccheck.app",
       "developerName": "Emanuel4100",
       "version": "2.0.0",
-      "versionDate": "2026-11-18T22:56:03Z",
-      "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.0.0-beta.22/LecCheck-2.0.0-beta.22-ios.ipa",
-      "localizedDescription": "LecCheck:\n\nMark every lecture, practice and lab you attend, and see your semester at a glance. Fast, offline-first, and synced live between your phone and computer — for free.\n\nAndroid · iPhone · Linux · Windows (experimental).\n\nLecCheck 2 is a from-scratch rebuild of LecCheck v1. v1 saved the whole app as one JSON blob and rebuilt every screen on each tap; v2 keeps a local SQLite database on every device, redraws only what changed, and syncs individual fields in the background — so it is instant, works offline, and never loses edits.\n\nFeatures:\n\n• Today — what's on now or next with a live countdown, one-tap Attended / Missed / Watched, and a \"needs marking\" queue (swipe right = attended, left = missed, with undo).",
+      "versionDate": "2026-11-29T17:12:01Z",
+      "downloadURL": "https://github.com/Emanuel4100/LecCheck2/releases/download/v2.0.0-beta.23/LecCheck-2.0.0-beta.23-ios.ipa",
+      "localizedDescription": "LecCheck:\n\nMark every lecture, practice and lab you attend, and see your semester at a glance. Fast, offline-first, and synced live between your phone and computer — for free.\n\nAndroid · iPhone · Linux · Windows (experimental).\n\nWebsite and downloads.\n\nLecCheck 2 is a from-scratch rebuild of LecCheck v1. v1 saved the whole app as one JSON blob and rebuilt every screen on each tap; v2 keeps a local SQLite database on every device, redraws only what changed, and syncs individual fields in the background — so it is instant, works offline, and never loses edits.\n\nFeatures:\n\n• Today — what's on now or next with a live countdown, one-tap Attended / Missed / Watched, and a \"needs marking\" queue (swipe right = attended, left = missed, with undo).",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.leccheck.app.png",
       "tintColor": "#5367d1",
-      "size": 11763678,
+      "size": 11761228,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/Emanuel4100/LecCheck2@main/app/test_screenshots/goldens/en_light_today.png",
         "https://cdn.jsdelivr.net/gh/Emanuel4100/LecCheck2@main/app/test_screenshots/goldens/en_light_week.png",
@@ -194962,13 +195241,13 @@
       "name": "LiLite",
       "bundleIdentifier": "com.liuliuya.PiliNative",
       "developerName": "liuliuya2333",
-      "version": "1.0.49",
-      "versionDate": "2026-11-29T06:00:22Z",
-      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.49/LiLite-1.0.49-unsigned.ipa",
+      "version": "1.0.50",
+      "versionDate": "2026-11-29T10:12:39Z",
+      "downloadURL": "https://github.com/liuliuya2333/LiLite/releases/download/v1.0.50/LiLite-1.0.50-unsigned.ipa",
       "localizedDescription": "使用 SwiftUI / UIKit 从头编写的原生第三方哔哩哔哩客户端，支持 mpv / AVPlayer 双内核、弹幕、画中画与离线缓存，适配 iOS 26 Liquid Glass。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/icon.webp",
       "tintColor": "#14C8F5",
-      "size": 29023476,
+      "size": 29162122,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/LiLite/images/play.webp",
@@ -213745,6 +214024,26 @@
       ]
     },
     {
+      "name": "MergeCooking (Hacked)",
+      "bundleIdentifier": "com.merge.cooking.theme.restaurant.food",
+      "developerName": "NabzClan",
+      "version": "1.40.0",
+      "versionDate": "2026-11-29T10:22:11-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/255/app_259_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout MergeCooking\n\nDo you know you can enjoy the food around the world without traveling?\n\nDo you know you can master the secret of cooking with just a few simple steps?\n\nTie your apron and put your chef hat on!\n\nIn Merge Cooking, you can cook anything!\n\n- Welcome, Chef!\n\nYour assistant Lea is waiting for you to start the adventure of opening restaurants and serving customers around the world. Merge Cooking not only allows you to cook as a star chef and master the world cuisine but also helps you realize your designer dream and renovate Michelin star restaurants!\n\n- Start a food tour!\n\nENJOY Eggs Benedict in New York, DRINK Tom Yam Gong in Bangkok, ROLL Sushi in Tokyo, DINE on Escargot in Paris… Merge Cooking takes you on a world tour, city by city! You will unlock a world-famous dish every day and discover more exciting and challenging recipes to hone your cooking skills.\n\nVarious local cuisines – Taco, Kebab, Ramen and more.\n\nNumerous restaurant themes – fast food, BBQ, seafood and more.\n\n- Play with ingredients!\n\nMERGE ingredients with the simple steps – tap, drag & merge! Quality delicacy requires nothing but basic ingredients! \n\nCOOK with the help of machines – seven pieces of equipment that bring you extra fun! Simulate real-life cooking and prepare the food in a fun way! Frying pan, juice blender, oven and cocktail shaker… everything you need to prepare a decent meal will be on standby. Say goodbye to overcooked pies and charred steaks!\n\n- Eat outside the box!\n\nMozzarella, pecan, coconut, lobster, champagne… Find everything you need to become a world-famous chef. Merge them to serve hungry customers! Discover more as you play! Unlock special souvenirs as you travel. How about sending a postcard from Hollywood?\n\n- Every flavor tells a story!\n\nNothing makes people more connected than good food. Get familiar with the American restaurant owner who's also a football coach and the French restaurant manager who's elegant but picky. Greet customers from all walks of life. Learn their stories and write more of your own!\n\nIn Merge Cooking you’ll:\n\n- MERGE fruits, vegetables, cheese and UNCOVER other numerous ingredients.\n\n- COOK exotic and fantastic dishes and TRAVEL to different countries.\n\n- SIMULATE real-life cooking with different cooking equipment.\n\n- RENOVATE restaurants with fresh new designs.\n\n- UPGRADE culinary skills and MASTER global recipes.\n\n- RELAX by enjoying great delicacy. No time pressure!\n\n- CLAIM amazing rewards and gifts.\n\n- ENGAGE yourself and ENJOY extra fun!\n\nMerge Cooking, cook anything!\n\nHave questions or need support?\n\nContact us via email at support@happibits.zohodesk.com.",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965731_9944.webp",
+      "tintColor": "#2ecc71",
+      "size": 317798305,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959657312422831.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657315745705.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657312097094.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657315604369.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657315703676.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657314720599.webp"
+      ]
+    },
+    {
       "name": "Mergedragons.",
       "bundleIdentifier": "com.gramgames.mergedragons",
       "developerName": "",
@@ -223611,13 +223910,13 @@
       "name": "Mona - HRT journal",
       "bundleIdentifier": "com.deliacheminot.mona",
       "developerName": "Délia Cheminot",
-      "version": "1.25.3",
-      "versionDate": "2026-11-22T17:36:38Z",
-      "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.25.3/mona-1.25.3.ipa",
+      "version": "1.26.0",
+      "versionDate": "2026-11-29T15:47:48Z",
+      "downloadURL": "https://github.com/mona-hrt/mona/releases/download/v1.26.0/mona-1.26.0.ipa",
       "localizedDescription": "Take control of your hormonal health with Mona, the fully local, open-source app designed to help you track, understand, and manage your hormone journey.\n\nWhy Mona is different:\n- Completely private: All your data stays on your device. Nothing is sent to servers.\n- Open source: The app is fully open source, allowing maximum transparency and contributions from the community.\n- Free for life: No subscriptions, no premium features. Mona is free for everyone.\n\nMedication reminders:\n- Add your medication regimens\n- Get detailed info for each upcoming dose (quantity, date, side, missed doses)\n- Receive notifications so you never miss a dose\n\nManage your medication stock efficiently:\n- Keep track of each medication in stock\n- Quantities are automatically updated with each intake\n\nHormone level graphs: \n- For users on estradiol monotherapy, visualize simulated hormone levels over time",
       "iconURL": "https://i.imgur.com/Xb9A1Lh.png",
       "tintColor": "#4d0473",
-      "size": 11956975,
+      "size": 11957537,
       "screenshotURLs": [
         "https://i.imgur.com/dSOQssK.png",
         "https://i.imgur.com/vuSqW2l.png",
@@ -227278,6 +227577,17 @@
       ]
     },
     {
+      "name": "Moovit",
+      "bundleIdentifier": "com.tranzmate.tranzmate1",
+      "developerName": "",
+      "version": "5.206.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/Moovit_5.206.0_Premium_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Premium",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.tranzmate.tranzmate1.png",
+      "size": 152113359
+    },
+    {
       "name": "MoovitPlus",
       "bundleIdentifier": "com.tranzmate.tranzmate1",
       "developerName": "IAppsBestLibrary",
@@ -228825,13 +229135,13 @@
       "name": "MoviePilot",
       "bundleIdentifier": "org.moviepilot.app",
       "developerName": "jxxghp",
-      "version": "2.0.14",
-      "versionDate": "2026-11-29T05:18:21Z",
-      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.14/MoviePilot-2.0.14-ios-unsigned.ipa",
+      "version": "2.0.16",
+      "versionDate": "2026-11-29T15:01:52Z",
+      "downloadURL": "https://github.com/jxxghp/MoviePilot-App/releases/download/v2.0.16/MoviePilot-2.0.16-ios-unsigned.ipa",
       "localizedDescription": "MoviePilot 的 iOS 客户端，使用系统原生导航、搜索与快捷面板，业务页面、弹窗和插件界面复用 MoviePilot-Frontend，支持 iOS 26+ 的 Liquid Glass、侧滑返回、卡片长按菜单与前后台恢复。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/icon.webp",
       "tintColor": "#8844F6",
-      "size": 52202591,
+      "size": 52233186,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MoviePilot-App/images/recommend.webp",
@@ -235370,13 +235680,13 @@
       "name": "Nectar",
       "bundleIdentifier": "com.kyrielie.nectar",
       "developerName": "kyrielie",
-      "version": "0.2.5",
-      "versionDate": "2026-11-28T19:25:17Z",
-      "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.2.5/Nectar-unsigned.ipa",
+      "version": "0.2.6",
+      "versionDate": "2026-11-29T08:24:48Z",
+      "downloadURL": "https://github.com/kyrielie/nectar/releases/download/v0.2.6/Nectar-unsigned.ipa",
       "localizedDescription": "🍎 Nectar:\n\n**An iOS feed reader for Archive of Our Own and Ambrosia. An unofficial AO3 reading application. **.\n\nQuick Install:\n\n• [x] This app will always be free and open source. (If you don't trust me, you can look at the code and build the application yourself.).\n• [x] This app does it's best to respect AO3's TOS, servers, and policies.\n• [x] Nectar logs you in using the Safari browser. Your login details stay on your phone.\n• [x] Your reading history stays private on your phone.\n\nBackground:\n\nI have extended the functionality of Nectar to be able to update the metadata and text from AO3 for my local library. Now you can load any work search link and start reading.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.kyrielie.nectar.png",
       "tintColor": "#e0a05c",
-      "size": 7346713
+      "size": 7367801
     },
     {
       "name": "Neechan X",
@@ -245115,13 +245425,13 @@
       "name": "NusaNX",
       "bundleIdentifier": "com.nusanx.studio",
       "developerName": "optimalabsistem",
-      "version": "NusaNX-0.3",
-      "versionDate": "2026-11-28T11:43:42Z",
-      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3/NusaNX.0.3.ipa",
+      "version": "NusaNX-0.3.1",
+      "versionDate": "2026-11-29T11:54:38Z",
+      "downloadURL": "https://github.com/optimalabsistem/NusaNX/releases/download/NusaNX-0.3.1/NusaNX-0.3.1.ipa",
       "localizedDescription": "Transforms legal Nintendo Switch game containers (.nsp/.xci) into standalone native iOS/iPadOS apps directly on-device — ARM64 game code runs natively while Switch NVN/OpenGL shaders are translated to Apple Metal. Requires an M1 iPad or A17 Pro iPhone with iOS/iPadOS 26 or newer.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/icon.webp",
       "tintColor": "#00C2FF",
-      "size": 11544337,
+      "size": 11600073,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NusaNX/images/main.webp"
       ]
@@ -246682,13 +246992,13 @@
       "name": "Offdesk Dev",
       "bundleIdentifier": "dev.offdesk.ios",
       "developerName": "zalify",
-      "version": "0.35.1",
-      "versionDate": "2026-11-27T07:45:10Z",
-      "downloadURL": "https://github.com/zalify/offdesk/releases/download/v0.35.1/offdesk-0.35.1.ipa",
+      "version": "0.36.0",
+      "versionDate": "2026-11-29T15:20:47Z",
+      "downloadURL": "https://github.com/zalify/offdesk/releases/download/v0.36.0/offdesk-0.36.0.ipa",
       "localizedDescription": "Offdesk – vibe code from your phone on the terminal you left at home.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.offdesk.ios.png",
       "tintColor": "#95af2a",
-      "size": 11162188
+      "size": 11178871
     },
     {
       "name": "Office Design 3D",
@@ -249164,6 +249474,27 @@
       ]
     },
     {
+      "name": "OldRoll (Hacked)",
+      "bundleIdentifier": "com.zijayrate.analogcam",
+      "developerName": "NabzClan",
+      "version": "8.5.3",
+      "versionDate": "2026-11-29T10:21:05-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/253/app_257_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: In-App Purchases Unlocked\n\nAbout OldRoll\n\nOldRoll is a film analog camera app mimicking the most realistic experience of using an actual disposable or a film camera.\n\n\r\nWe have curated for you a wide array of classic vintage cameras loved by photographers and shutterbugs throughout the decades: from Instant camera, Fisheye to Super 8mm video cam - each reproduced to its finest details including the color, hue, grain, texture - and sometimes a few light leaks here and there for you to explore.\n\n\r\nDownload OldRoll and it’s just one shot away from 90s!\n\n\r\n#Excellent Analog Cameras\n\n\r\n• Classic M: Soft, timeless tones inspired by classic rangefinder film cameras.\n\r\n• INS P: Instant-photo tones and timeless frames for shared moments.\n\r\n• TOY F is a disposable camera from David and Emma specially created for you. Its warm color is suitable for shooting gourmet food. Take our pocket camera to get instant free prints!\n\r\n• ROL 3.5: Rich color with a lo-fi vintage film look.\n\r\n• 120 V brings you the charm of retro film.\n\r\n• TOY K: Warm tones and classic grain inspired by disposable film cameras.\n\r\n• Quatre camera is coming soon, it will bring you the best film story photo collage, helps you create photos grids with ease.\n\r\n• We will also provide half-frame camera, fish eye camera, Kira camera with sparkle glitter effect and shining stars and double-exposure cameras, as well as random photo frames soon or later, to let you feel the charm of retro cameras\n\r\n \n\r\n#Outstanding features\n\n\r\n• It’s not a photo editor or a video editor, you don't need to edit or retouch the photo.\n\r\n• Photos with square film frame and retro glitch effect are convenient to share to Instagram\n\r\n• Post office function allows you to send photos straightly to recipient’s home screen. Come and share every moment with your friends.\n\r\n• Share your photos with friends on your favorite social platforms.\n\r\n• Flash helps you create d3d blockbusters in low-light situations\n\r\n• Custom fun date stamp watermark, you can also freely modify the timestamp on the photo.\n\r\n• Flip the lens to take a retro photo and experience the art of selfie!\n\r\n• Most trendy effects: vhs, grain, cinema, film3d, prequel and sequel feeling, light leaks, 1888 or 1998 style and many more.\n\r\n• Retro texture & rare vision different from digital cameras.\n\r\n• The photo shooting timer free your hands to pose.\n\r\n• Excellent photo mirror effect allow you to rotate and flip the photos.\n\r\n• Photo collage camera with indie kid effect and glitter here for you.\n\n\r\nWe will also bring you 8mm, 16mm, 35mm video shooting, camcorder, glitch and 3d photos camera soon or later, let’s look forward to the video filters and effects for vcr live and photo!\n\r\nCome on! Become a super video star! This will be your most chic camera in your iphone!\n\n\r\n*Subscription Info:\n\n\r\nSubscribe for unlimited access to all features and content offered for purchase within the app.\n\r\nSubscription options: $2.99 per month, $9.99 per year\n\n\r\nPayment will be charged to iTunes Account at confirmation of purchase. Subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period. Account will be charged for renewal within 24-hours prior to the end of the current period, and identify the cost of the renewal. Su...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965665_6077.webp",
+      "tintColor": "#2ecc71",
+      "size": 194310406,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959656653472263.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656651545469.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656659730818.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656658510333.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656656752098.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656656319251.webp",
+        "https://appstore.sidelix.vip/screenshots/17959656656861321.webp"
+      ]
+    },
+    {
       "name": "OldRoll VIP – OldRoll++",
       "bundleIdentifier": "me.ipalibrary.oldrollvipoldroll",
       "developerName": "zijie zhang",
@@ -250273,12 +250604,12 @@
       "bundleIdentifier": "com.aigch.OpenParsec",
       "developerName": "NearFrame",
       "version": "2.0.0",
-      "versionDate": "2026-11-28T07:51:23Z",
+      "versionDate": "2026-11-29T08:06:31Z",
       "downloadURL": "https://github.com/NearFrame/OpenParsec/releases/download/nightly/OpenParsec.ipa",
       "localizedDescription": "OpenParsec is a simple, open-source Parsec client for iOS/iPadOS written in Swift using the SwiftUI framework and the Parsec SDK. This project is not affiliated with Parsec.\n\nDownloads:\n\nThe .ipa works with AltStore, SideStore, LiveContainer and TrollStore. LiveContainer does not check sources for new builds. For updates, tap install in the source and replace the existing app to get the newest build.\n\nOpenParsec is built against iOS 14 and later.\n\nOpenParsec will never support App Store distribution as it bundles the Parsec SDK, which can't be redistributed under App Store policies.\n\nTouch Control:\n\nTouch modes can be set in Settings or the stream menu. Touchpad moves the cursor like a laptop trackpad, Direct clicks where the finger lands.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.aigch.OpenParsec.png",
       "tintColor": "#972cff",
-      "size": 4456275
+      "size": 4465346
     },
     {
       "name": "openQ4",
@@ -262873,6 +263204,27 @@
       ]
     },
     {
+      "name": "PhoneDiagnostics (Hacked)",
+      "bundleIdentifier": "com.diagnostics.ios",
+      "developerName": "NabzClan",
+      "version": "4.1.7",
+      "versionDate": "2026-11-29T10:19:01-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/249/app_253_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout PhoneDiagnostics\n\nPhone diagnostics helps the end user to easily test and check the functionalities of mobile devices before buying, sending to repair shop, or after repair.\n\nIt helps to find the repair shop near you.\n\nThis app can also be used by QC in repair shop or refurbish factory. \n\nMost of the refurbish/repair factory is using manual QC process. The QC staff tends to skip/miss the test items and some items need several steps to perform one test case. With this app you can improve the quality and productivity of QC process significantly.\n\nContact us for factory version where all steps running automatically, ads are removed and the result is uploaded to factory shop floor control system. You will have real time data for analysis and improve the production.\n\nIt helps to facilitate the trade-in, enable the another life for the mobile device.",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965541_6428.webp",
+      "tintColor": "#2ecc71",
+      "size": 15247612,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959655418819550.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655414500826.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655418706020.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655412854927.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655412320339.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655419329414.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655413061052.webp"
+      ]
+    },
+    {
       "name": "Phonto Full – Phonto++",
       "bundleIdentifier": "me.ipalibrary.phontofullphonto",
       "developerName": "youthhr",
@@ -265169,6 +265521,25 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "Photomyne (Hacked)",
+      "bundleIdentifier": "com.photomyne.photomyneapplite",
+      "developerName": "NabzClan",
+      "version": "34.0",
+      "versionDate": "2026-11-29T10:22:35-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/256/app_260_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout Photomyne\n\nBring your family memories back to life with the fastest and easiest way to scan printed photos, slides, negatives, and treasured keepsakes into a digital library spanning generations.\n\nPowered by cutting-edge AI technology, Photomyne transforms old photos into beautiful digital memories while making scanning, restoring, and organizing effortless.\n\nDownload for free and enjoy a free trial to experience the complete Photomyne Membership before deciding if it's right for you.\n\nSCAN FASTER - PHOTOMYNE DOES THE REST\n\n• Scan multiple printed photos in a single shot\n\n• Digitize entire photo albums in minutes\n\n• Scan photos, slides, negatives, scrapbook pages, kids' artwork, documents, and more\n\n• Automatic edge detection, cropping, rotation, and color correction\n\n• Capture scans with a tap or Voice Control\n\nORGANIZE YOUR MEMORIES\n\n• Create beautiful digital albums\n\n• Add names, dates, locations, and stories\n\n• Add audio recording\n\n• Scan the back of your photos and keep it attached\n\n• Easily search for photos and rediscover your memories\n\nRESTORE & BRING MEMORIES BACK TO LIFE\n\nPreserve your original scan while creating beautifully enhanced versions using Photomyne's editing tools. For more advanced restorations, optional AI-powered tools are available.\n\n• Sharpen blurry faces in photos\n\n• Colorize black & white photos\n\n• Auto restore faded colors\n\n• Manually edit with color filters\n\n• Remove scratches, tears, glare, shadows, and reflections using optional AI restoration tools (available with AI credits)\n\nAI-POWERED MAGIC\n\nIn addition to its core features, Photomyne hosts handpicked external AI tools from trusted platforms to further restore and enhance your memories. These *optional* features include powerful AI enhancements like photo damage repair, subtle motion animations, and more. These advanced AI features use external AI technology and are available separately using AI credits, so you can enjoy even more photo-enhancing magic, all in one place.\n\nSAVE, BACK UP & SHARE\n\nAccess your memories anytime, anywhere with a Photomyne Membership.\n\n• Automatically back up your photos to the secure Photomyne Cloud\n\n• Access your memories from your iPhone, iPad, computer, and the web\n\n• Keep your entire library synced across your devices\n\n• Save photos to your device or computer in high resolution and print quality\n\n• Share individual photos, albums, or entire collections with family and friends using simple web links\n\nOPTIONAL IN-APP UPGRADE\n\nA Photomyne Membership includes all premium Photomyne features, including:\n\n• Unlimited scanning\n\n• Unlimited saving and sharing\n\n• Automatic cloud backup to the secure Photomyne Cloud \n\n• Access your memories from all your devices and on the web\n\n• Keep your library synced across all your devices\n\n• Premium editing tools\n\n• Access to optional AI-powered restoration tools (AI credits required)\n\nMemberships are available as monthly, yearly, and one-time plans.\n\nPayment is charged to your Apple ID account at confirmation of purchase. If a free trial is offered, you can cancel *at least 24 hours before it ends to avoid being charged*. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current billing period. You...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965754_7839.webp",
+      "tintColor": "#2ecc71",
+      "size": 194275011,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959657555169508.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657555999582.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657559445592.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657553534807.webp",
+        "https://appstore.sidelix.vip/screenshots/17959657559352107.webp"
       ]
     },
     {
@@ -291657,13 +292028,13 @@
       "name": "Proton Stream",
       "bundleIdentifier": "io.narl.protonstream",
       "developerName": "narrrl",
-      "version": "2.5.1",
-      "versionDate": "2026-11-25T03:49:14Z",
-      "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.5.1/proton-stream-2.5.1-ios.ipa",
+      "version": "2.6.0",
+      "versionDate": "2026-11-29T12:31:42Z",
+      "downloadURL": "https://github.com/narrrl/proton-stream/releases/download/v2.6.0/proton-stream-2.6.0-ios.ipa",
       "localizedDescription": "Proton Stream:\n\nYour Proton Drive, streaming. A Netflix-style library for the videos in your Proton Drive and the share links people send you, on Linux, Windows, Android, Android TV and iOS.\n\nproton-stream.narl.io.\n\nThis is an unofficial, community-built client. It is not affiliated with, endorsed by, or supported by Proton AG. \"Proton\" and \"Proton Drive\" are trademarks of Proton AG, used here only to describe what the software talks to. It provides no content: it plays what you keep in Proton Drive or what is shared with you.\n\nFeatures:\n\nLibrary.\n\n• Public share links or your own Drive. Paste a share link, with its password if it has one, or sign in and pick folders of your Drive. Any number of them merge into one library.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.narl.protonstream.png",
       "tintColor": "#7c61b7",
-      "size": 27818328,
+      "size": 27931428,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/narrrl/proton-stream@main/images/android-home.png",
         "https://cdn.jsdelivr.net/gh/narrrl/proton-stream@main/images/android-library.png",
@@ -301829,13 +302200,13 @@
       "name": "Reloc",
       "bundleIdentifier": "dev.reloc.ios",
       "developerName": "Reukix",
-      "version": "1.0.6",
-      "versionDate": "2026-11-28T17:54:27Z",
-      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.6/Reloc.ipa",
+      "version": "1.0.7",
+      "versionDate": "2026-11-29T08:58:46Z",
+      "downloadURL": "https://github.com/Reukix/Reloc/releases/download/v1.0.7/Reloc.ipa",
       "localizedDescription": "通过本机回环连接系统的 com.apple.carkit.service 服务，以 iAP2 / MFi-v3 / NMEA 外设身份向系统下发实时坐标。需要外部代理提供指向 10.7.0.1 的本机回环，并先导入配对文件；仅支持 iPhone（iOS 17.0+）。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/icon.webp",
       "tintColor": "#FD7A65",
-      "size": 4452977,
+      "size": 4749498,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/images/location.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Reloc/images/pair.webp"
@@ -307128,13 +307499,13 @@
       "name": "Reynard",
       "bundleIdentifier": "com.minh-ton.Reynard",
       "developerName": "minh-ton",
-      "version": "0.23.1",
-      "versionDate": "2026-11-28T09:07:45Z",
-      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.1/Reynard.ipa",
+      "version": "0.23.3",
+      "versionDate": "2026-11-29T13:40:49Z",
+      "downloadURL": "https://github.com/minh-ton/reynard-browser/releases/download/0.23.3/Reynard.ipa",
       "localizedDescription": "Reynard Browser:\n\nReynard is a Gecko-based web browser for iOS 13+.\n\nUnlike other browsers on iOS that are forced to use Apple's WebKit engine (including Safari and all third-party browsers), Reynard uses Gecko. This is the same engine that powers the Firefox browser on desktop and Android devices.\n\nBesides providing an alternative, up-to-date browser engine[^1], Reynard supports Firefox add-ons, including more capable ad-blocking extensions, along with privacy features such as Enhanced Tracking Protection and DNS over HTTPS.\n\nDevelopment:\n\nIf you’ve come across this repository and find it interesting, I’d love to get help or collaborate on it. I’m learning as I go here and don’t have much prior experience with iOS app development or with Gecko itself, so any contributions, feedback, or pointers would be greatly appreciated.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.minh-ton.Reynard.png",
       "tintColor": "#fc6e5d",
-      "size": 115485870,
+      "size": 115468532,
       "screenshotURLs": [
         "https://github.com/user-attachments/assets/62568ad7-c84c-4623-a560-f679c2a47755",
         "https://github.com/user-attachments/assets/4c43cda8-5451-4876-9556-2529a36e0e62",
@@ -325642,13 +326013,13 @@
       "name": "Simple Live",
       "bundleIdentifier": "com.xycz.simple-live",
       "developerName": "June6699",
-      "version": "1.13.3",
-      "versionDate": "2026-11-08T13:17:59Z",
-      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.3/ios_no_sign.ipa",
+      "version": "1.13.4",
+      "versionDate": "2026-11-29T09:34:13Z",
+      "downloadURL": "https://github.com/June6699/dart_simple_live/releases/download/v1.13.4/ios_no_sign.ipa",
       "localizedDescription": "简简单单的看直播（Simple Live）是一款使用 Flutter 开发的开源多平台直播聚合播放器，支持虎牙、斗鱼、哔哩哔哩、抖音、快手等平台的直播与弹幕，并内置公开的 IPTV 直播源。支持关注、标签、历史与弹幕屏蔽词，配置可导入导出，并可通过房间服务、局域网或 WebDAV 同步。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/icon.webp",
       "tintColor": "#24A7EB",
-      "size": 35414735,
+      "size": 31996317,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/SimpleLive/images/category.webp",
@@ -330658,6 +331029,17 @@
       ]
     },
     {
+      "name": "SimplySing",
+      "bundleIdentifier": "com.joytunes.Sing",
+      "developerName": "",
+      "version": "3.2.6",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/SimplySing_3.2.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.joytunes.Sing.png",
+      "size": 120446123
+    },
+    {
       "name": "Simpsons Hit & Run",
       "bundleIdentifier": "com.c4rlox.simpsons.ios",
       "developerName": "creeper4004",
@@ -331080,6 +331462,27 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "SixPackAbsAbsWorkout (Hacked)",
+      "bundleIdentifier": "com.abishkking.sixpack",
+      "developerName": "NabzClan",
+      "version": "1.49.0",
+      "versionDate": "2026-11-29T10:25:07-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/261/app_265_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout SixPackAbsAbsWorkout\n\nWant to lose belly fat and get toned, defined abs? Too busy for the gym? Six Pack makes your workout journey simple and effective. No equipment needed. Sculpt six pack abs with this workout planner and see real progress in just 30 days. Explore various workouts for all levels and body parts—work out at home or anywhere, anytime. Just a few minutes a day to build the six pack you've always dreamed of!\n\nWorkout Plan with Different Levels\n\nBeginner, Intermediate and Advanced Abs Workout - these 3 levels of workout plans help you lose belly fat and build abdominal muscles step by step. Whether you are a beginner or a pro, you can find workouts that are suitable for you. Different exercises are prepared every day to keep it fresh and exciting.\n\n30 Days of Workout Routines\n\nAmazing results will be achieved earlier once you set a clear goal. 6 Pack Abs - Abs Workout helps you set exercise goals by providing systematic and scientific 30-day workout routines. Exercise intensity increases gradually, so you can easily make exercising a daily habit.\n\nYour Personal Trainer at Home\n\nIs hiring a personal trainer too expensive? Have no time to go to the gym? 6 Pack Abs - Abs Workout is your personal trainer at home. Based on the high-intensity circuit training principle, these workouts are as effective as gym workouts.\n\nAnimations and Video Guides\n\n6 Pack Abs - Abs Workout has been scientifically proven to help strengthen all your abdominal muscles. With animations and video guides, you can make sure you perform each exercise safely and effectively.\n\nFeatures\n\n*Sync data to Apple Health\n\n*No surprise and hidden charges\n\n*30-day workout routines for six pack abs and a stronger body\n\n*Amazing training for weight management and muscle building\n\n*Exercise intensity increases step by step\n\n*Customize your workout reminders\n\n*Records training progress automatically\n\n*Suitable for everyone, beginners, pro, men, women, teens and seniors\n\nSubscription Terms and Details\n\n- Get unlimited access to all features for USD $9.99/month, USD $39.99/year.\n\n- The payment will be charged to your iTunes account at confirmation of purchase.\n\n- The subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period.\n\n- Subscription may be managed and auto-renewal may be turned off by going to Account Settings after purchase.\n\n- The account will be charged for renewal within 24 hours prior to the end of the current period.\n\n- Any unused portion of a free trial period will be forfeited when the user purchases a subscription to that publication.\n\nPrivacy Policy: https://sixpack.leaphealth.fitness/privacypolicy.html\n\nTerms of Use: https://sixpack.leaphealth.fitness/terms.html",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965906_9644.webp",
+      "tintColor": "#2ecc71",
+      "size": 201787414,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959659063512416.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659067231984.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659077445571.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659076976017.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659071261242.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659076246331.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659072612321.webp"
       ]
     },
     {
@@ -368431,6 +368834,26 @@
       ]
     },
     {
+      "name": "StretchingExercises (Hacked)",
+      "bundleIdentifier": "com.abishkking.stretching",
+      "developerName": "NabzClan",
+      "version": "1.1.19",
+      "versionDate": "2026-11-29T10:18:52-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/248/app_252_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: In-App Purchases Unlocked\n\nAbout StretchingExercises\n\nWanna reduce muscle tension and relieve pain?\n\nWanna enhance flexibility and range of motion?\n\nStretching is essential to your daily life, even if you're not planning to exercise. ACSM suggest people stretch at least 2-3 times each week for a healthy life. Scientifically proven that regular stretching helps reduce muscle stiffness, release pain, improve flexibility and relieve stress.\n\nWhy stretch?\n\nAvoid injury\n\nIncreasing flexibility and range of motion in your joints is important for workout and running. Stretching before exercise is highly recommended because it can reduce muscle and joint tension, prevent cramps and avoid the risk of any injuries. It also helps fast recovery and reduces muscle soreness after exercise.\n\nRelieve pain\n\nStretching is widely used in back pain treatment. Research shows stretching improves the blood circulation of muscles and joints, which can help healing and releasing pain. It's a natural but essential way to treat pain and decrease fatigue and stress.\n\nIncrease flexibility\n\nStretching maintains body flexibility. It develops and maintains mobility and muscle strength. As muscles and joints weaken as we age, stretching is also important for the elderly.\n\nStretching Exercises Provides:\n\nDaily routines\n\n- Morning warm up exercises\n\n- Sleepy time stretching\n\nFor runners\n\n- Pre-run warm up\n\n- Post-run cool down\n\nFor exercise\n\n- Warm up exercise before workout\n\n- Stretching after workout\n\nFor flexibility & pain relief\n\n- Upper body stretching\n\n- Lower body stretching\n\n- Full body stretching\n\n- Lower back stretching\n\n......\n\nFeatures\n\n- Stretching exercises cover all muscle groups and are suitable for all people, men, women, young and old\n\n- Create your own stretching exercises routines by replacing exercise, adjusting exercise order, etc\n\n- Voice coach with detailed animation and video demonstrations \n\n- No locked features\n\n- No equipment needed, training at home or anywhere anytime\n\n- Workout reminder helps you make stretching a daily habit\n\n- Track your calories burned\n\n- Records training progress automatically\n\n- The chart tracks your weight trends\n\n- Dynamic stretching, stretching exercises for flexibility, flexibility training, warm up exercises, stretching routines, flexibility training, Stretch for runners\n\n- On \"Settings\" page, turn on the \"Apple Health\" switch to sync the information of your height, weight, calories to Apple Health\n\nSubscription Terms and Details\n\n- Get unlimited access to all features for USD $4.99/month, USD $19.99/year. \n\n- The payment will be charged to your iTunes account at confirmation of purchase.\n\n- The subscription automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period.\n\n- Subscription may be managed and auto-renewal may be turned off by going to Account Settings after purchase.\n\n- The account will be charged for renewal within 24 hours prior to the end of the current period.\n\n- Any unused portion of a free trial period will be forfeited when the user purchases a subscription to that publication.\n\nPrivacy Policy: https://leap.app/privacypolicy.html\n\nTerms of Use: http://pay.mobihealthplus.com/app/stretch.html",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965531_5028.webp",
+      "tintColor": "#2ecc71",
+      "size": 98346393,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959655317906867.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655312236113.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655314541896.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655316784472.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655312622271.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655318977115.webp"
+      ]
+    },
+    {
       "name": "Stronger (Hacked)",
       "bundleIdentifier": "com.strongermobileapp.stronger",
       "developerName": "NabzClan",
@@ -374206,6 +374629,24 @@
       "size": 83886080
     },
     {
+      "name": "SYLink",
+      "bundleIdentifier": "fr.sylink.app",
+      "developerName": "SYLink",
+      "version": "1.4.3",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://st76471.ispot.cc/ipa/SYLink_v1.4.3_%5BDELvEK%5D.ipa",
+      "localizedDescription": "•Opt for safety in utter serenity, SYLink offers a defense system tailored to your needs & specifications •A simple, safe, effective & durable solution thanks to the dedicated SYLink Box for your personal computing",
+      "iconURL": "https://delvek.net/img/sylink.png",
+      "tintColor": "0,255,0",
+      "size": 39852000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/sylink1.png",
+        "https://delvek.net/img/!/sylink2.png",
+        "https://delvek.net/img/!/sylink3.png",
+        "https://delvek.net/img/!/sylink4.png"
+      ]
+    },
+    {
       "name": "SymbiosSettings",
       "bundleIdentifier": "in.kloster.SymbiosSettings",
       "developerName": "etlami",
@@ -376598,6 +377039,24 @@
       "iconURL": "https://raw.githubusercontent.com/uxp70/raw-file-website/main/uploads/IMG_3956.jpeg",
       "tintColor": "007AFF",
       "size": 190835851
+    },
+    {
+      "name": "Teevy",
+      "bundleIdentifier": "com.buzzle.teevy",
+      "developerName": "Teevy",
+      "version": "1.2.4",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://st76471.ispot.cc/ipa/Teevy_v1.2.4_%5BDELvEK%5D.ipa",
+      "localizedDescription": "「✓𝐏𝐀𝐈𝐃 𝐀𝐏𝐏」•Premium Unlocked •Does your TV take ages to start, lag in the menus & greet you with a home screen full of ads? •Teevy gets it back in shape from your iPhone/iPad in a few minutes, no tech skills needed",
+      "iconURL": "https://delvek.net/img/teevy.png",
+      "tintColor": "0,255,0",
+      "size": 20956000,
+      "screenshotURLs": [
+        "https://delvek.net/img/!/teevy1.png",
+        "https://delvek.net/img/!/teevy2.png",
+        "https://delvek.net/img/!/teevy3.png",
+        "https://delvek.net/img/!/teevy4.png"
+      ]
     },
     {
       "name": "TEL++ Pro",
@@ -391686,6 +392145,27 @@
       ]
     },
     {
+      "name": "ToonMe (Hacked)",
+      "bundleIdentifier": "com.informelab.toonme",
+      "developerName": "NabzClan",
+      "version": "0.11.33",
+      "versionDate": "2026-11-29T10:26:35-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/264/app_268_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout ToonMe\n\nTurning photos to cartoons has just become a possible mission for anyone. Special AI-driven algorithm in ToonMe instantly generates awesome portraits of a hand-drawn quality making it a go-to app for all non-artists out there. Just take or upload a selfie and get ready to meet your cartoon self.\n\nBy the way, have you heard of the #ToonMe challenge? It's a trend that has been taking over Instagram for quite a while. Even though it was initially aimed mainly at digital artists, with the ToonMe app you can join the initiative even if you don't have any drawing skills. A variety of styles the app has inside will definitely help you to stand out.\n\nDigital cartoons have never been closer to you, so what are you waiting for?\n\n===========================\n\nToonMe PRO subscription options:\n\n===========================\n\nToonMe PRO monthly\n\nToonMe PRO annually\n\nYour ToonMe PRO subscription will automatically renew 24-hours prior to the end of each term (month or year correspondingly) and your card will be charged through your iTunes account. You can turn off auto-renewal at any time in your iTunes account settings, but refunds will not be provided for any unused period of the term.\n\nToonMe Terms of Use: https://pho.to/terms\n\nToonMe Privacy Policy: https://pho.to/privacy",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965994_8990.webp",
+      "tintColor": "#2ecc71",
+      "size": 142407950,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959659948959046.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659947014038.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659953999638.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659951203506.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659954366174.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659959877795.webp",
+        "https://appstore.sidelix.vip/screenshots/17959659952692400.webp"
+      ]
+    },
+    {
       "name": "ToonMe Pro – ToonMe++",
       "bundleIdentifier": "me.ipalibrary.toonmeprotoonme",
       "developerName": "Informe Laboratories",
@@ -393633,6 +394113,27 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "Trace (Hacked)",
+      "bundleIdentifier": "com.morpholioapps.trace",
+      "developerName": "NabzClan",
+      "version": "6.87",
+      "versionDate": "2026-11-29T10:19:38-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/250/app_254_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout Trace\n\nSKETCH, DESIGN, CREATE \n\nTrace is the ALL-IN-ONE design & architecture app. Awarded “Best App,” Trace is a truly unique drawing tool that allows you to easily develop ideas in layers, communicate via drawing markup, and work fluidly through ALL phases of the design process. Ideal for architects, interior designers, landscape architects, industrial designers, urban planners, lighting designers, engineers, or members of any creative culture, Trace lets you create intelligent sketches & drawings to meet all of your design needs. Draw on top of images, PDFs, maps, photos, drawing sets, 3D models, background templates, and more TO SCALE using exceptional designer tools, brushes and pens. Bring new life to your design process and transform your workflow with the ease, flexibility and the magic of digital hand sketching.\n\n______________\n\nTHINGS YOU CAN DO:\n\nDESIGN\n\n• Develop ideas, options & concepts\n\n• Sketch buildings & objects\n\n• Layout home, office & landscape renovations \n\nMARKUP\n\n• Drawing sets & PDFs\n\n• Construction site photos\n\n• Presentations, renderings or images\n\nDRAW\n\n• Floor plans, sections & elevations to scale\n\n• Site plans & landscaping \n\n• Illustrations & presentation images\n\nWORK\n\n• Make & export drawing sets\n\n• Scale & measure drawings or images\n\n• Organize by project\n\n______________\n\nFREE FEATURES INCLUDE: \n\n-Up to 5 Projects\n\n-Basic Pens & Brushes\n\n-Layers\n\n-Layer Manager\n\n-Scale Pen\n\n-Paper Unbound\n\n-Export Images, PDFs or Sets \n\n-Sketch Recording\n\n-Instant Scale\n\n-Scale Ruler\n\n-Color Palette Maker\n\nPLUS SUBSCRIPTION FEATURES\n\nAlso Includes\n\n-All Basic Features\n\n-Full Pens & Brushes\n\n-Up to 20 Projects\n\n-Magic Lasso\n\n-Super Ruler\n\n-Scale Triangle\n\n-Scale Protractor\n\n-Stencils\n\n-PDF Markup and Manager\n\nPRO SUBSCRIPTION FEATURES \n\nAlso Includes\n\n-All Basic & Plus Features\n\n-Unlimited Projects \n\n-Folders\n\n-Perspective Tools\n\n-Maps to Scale\n\n-Smart Fill\n\n-AR Perspective Finder\n\n-AR SketchWalk\n\n-Sketch Over 3D Models\n\n-PSD Export\n\n______________\n\n SUBSCRIPTION INFO:\n\nOne subscription gives you access to both your iPhone and iPad.\n\nWork like a PRO. Morpholio Trace subscription plans are available in the following options:\n\n•TracePlus\n\n•TracePro\n\nAll payments are controlled and managed by Apple. If you are offered and activate a free trial, your Apple ID account will be charged only at the end of your free trial period for the subscription unless canceled at least one day before the end of the free trial period. Your Subscription will automatically renew and your Apple ID account will be charged unless your Subscription is cancelled at least 24-hours before the renewal date. No commitment. You can cancel your free trial as well as manage or cancel your Subscriptions at any time by going to your Apple ID account in the Apple Settings app.\n\nPrivacy policy: http://www.morpholioapps.com/privacy/\n\nTerms of use: http://www.morpholioapps.com/terms/\n\n______________\n\nJOIN US: \n\nWe would be thrilled to have Morpholio Trace be a part of your creative process. We hope you enjoy Trace and if there are any specific ways it could be improved for your use, please send us your feedback at https://www.morpholioapps.com/support/",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965578_4080.webp",
+      "tintColor": "#2ecc71",
+      "size": 389779300,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959655789374430.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655788080605.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655784116548.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655786266284.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655787706880.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655788298360.webp",
+        "https://appstore.sidelix.vip/screenshots/17959655786587354.webp"
       ]
     },
     {
@@ -400334,6 +400835,18 @@
       ]
     },
     {
+      "name": "TU Test",
+      "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
+      "developerName": "MXFia19",
+      "version": "1.7.67",
+      "versionDate": "2026-11-29T17:23:18Z",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-437/TwitchUnblock.ipa",
+      "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account.\n• Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
+      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.test.png",
+      "tintColor": "#9b5ab8",
+      "size": 4954387
+    },
+    {
       "name": "TubePod",
       "bundleIdentifier": "com.byteapp.tubepod",
       "developerName": "",
@@ -403776,18 +404289,6 @@
       "iconURL": "https://pub-dd800571175348b6a2745b3396360028.r2.dev/App%20Icons/TwitchUnblock%20Icons/icon_Normal.png",
       "tintColor": "#9146FF",
       "size": 4735400
-    },
-    {
-      "name": "TwitchUnblock",
-      "bundleIdentifier": "com.mxfia19.TwitchUnblock",
-      "developerName": "MXFia19",
-      "version": "1.7.2",
-      "versionDate": "2026-11-25T15:31:39Z",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/nightly-428/TwitchUnblock.ipa",
-      "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account.\n• Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.png",
-      "tintColor": "#9b5ab8",
-      "size": 4898614
     },
     {
       "name": "Twitter",
@@ -413305,6 +413806,17 @@
       ]
     },
     {
+      "name": "VDIT",
+      "bundleIdentifier": "me.imgbase.videoday",
+      "developerName": "",
+      "version": "5.0.0",
+      "versionDate": "2026-11-29",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-11-2026/VDIT_5.0.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
+      "size": 235556417
+    },
+    {
       "name": "VDIT (Hacked)",
       "bundleIdentifier": "me.imgbase.videoday",
       "developerName": "NabzClan",
@@ -414974,13 +415486,13 @@
       "name": "VeneraNext",
       "bundleIdentifier": "com.github.cyrilpeng.veneranext",
       "developerName": "CyrilPeng",
-      "version": "1.18.5",
-      "versionDate": "2026-11-25T04:24:33Z",
-      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.5/VeneraNext-ios-1.18.5%2B254.ipa",
+      "version": "1.18.6",
+      "versionDate": "2026-11-29T15:55:36Z",
+      "downloadURL": "https://github.com/CyrilPeng/Venera-Next/releases/download/v1.18.6/VeneraNext-ios-1.18.6%2B255.ipa",
       "localizedDescription": "基于 Flutter 的跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源与第三方网络漫画源，支持 Android、iOS、Windows、Linux、macOS 平台。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/icon.webp",
       "tintColor": "#2090E0",
-      "size": 21685908,
+      "size": 21983825,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Venera-Next/images/explorer.webp",
@@ -416310,6 +416822,25 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "VideoCompress (Hacked)",
+      "bundleIdentifier": "com.photoclean.videocompress",
+      "developerName": "NabzClan",
+      "version": "3.5",
+      "versionDate": "2026-11-29T10:24:37-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/260/app_264_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout VideoCompress\n\nVideo compressor can compress video to save disk space. Shrink your videos to free up space.\n\n- Set compression ratio, Compress video easily.\n\n- Advanced Mode: Customize resolution, bitrate, frame rate. \n\n- Reduce video file size with minimal loss of quality.\n\n- Compress videos in batches, compress multiple videos in one step.\n\n- Split the video into multiple short videos for easy sending and sharing.\n\n- Easily clean up album videos to free up storage space.\n\n- Compress photos, Trim Video, Crop Video\n\nContact us:junjie_ruan@163.com",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965876_6605.webp",
+      "tintColor": "#2ecc71",
+      "size": 17993858,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959658775974260.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658777761721.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658775174798.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658779226301.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658771342200.webp"
       ]
     },
     {
@@ -431007,7 +431538,7 @@
       "localizedDescription": "Waypage:\n\nSave a web page to your phone and read it with no connection: on a plane, in a tunnel, anywhere. The text is kept whole, pictures keep a small preview with a link to the full size, and videos keep a thumbnail that plays when you're back online. Every clip links back to the original.\n\nPlain HTML, CSS and JS with no build step and no dependencies. The same files run in a browser (the web copy on GitHub Pages) and, wrapped by Capacitor, as the Android and iOS apps.\n\nEach section below shows the computer (left) and the phone (right).\n\nLibrary:\n\n• Continue reading at the top, then Collections, then Clips.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.danielnoam.waypage.png",
       "tintColor": "#467099",
-      "size": 22663733,
+      "size": 22668108,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/danielnoam/waypage@main/docs/shots/library-phone.jpg",
         "https://cdn.jsdelivr.net/gh/danielnoam/waypage@main/docs/shots/sidebar-phone.jpg",
@@ -433181,6 +433712,27 @@
         "https://ipa.thuthuatjb.com/view/img/repo-view.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-2.png",
         "https://ipa.thuthuatjb.com/view/img/repo-view-3.png"
+      ]
+    },
+    {
+      "name": "WebSSH (Hacked)",
+      "bundleIdentifier": "com.itimeteo.webssh",
+      "developerName": "NabzClan",
+      "version": "31.5",
+      "versionDate": "2026-11-29T10:24:26-05:00",
+      "downloadURL": "https://appstore.sidelix.vip/repos/download/259/app_263_nabzclan_sidelix.ipa",
+      "localizedDescription": "Hack feature: Subscription Unlocked\n\nAbout WebSSH\n\nWhether you're on the go or at your desk, WebSSH keeps you connected — anytime, anywhere! ٩(^‿^)۶\n\nWebSSH is a professional SSH, Mosh, SFTP, Telnet, Serial and Port Forwarding client for iPhone, iPad and Mac, with a built-in Proxmox client and a complete sysadmin toolbox. Built since 2012 for developers, system administrators and IT professionals who need reliable, secure remote access wherever they are.\n\nCONNECT WITH CONFIDENCE\n\nAuthenticate with passwords, two-factor challenge, or keys (RSA, DSA, ED25519, PuTTY). Jump through bastion hosts, keep an alternative address per host for when you are inside or outside your network, and let known hosts protect you from surprises. Full terminal emulation (XTERM-256COLOR, XTERM, VT100) with WebGL rendering, split panes, inline images, buffer search, session recording and custom profiles — themes, fonts, colors and keyboard shortcuts tailored to your workflow.\n\nNEW IN 33: ONE COMMAND, EVERY HOST\n\nRun a command or a snippet on several hosts at once and watch the results come back side by side. The Terminal State Bar now shows more about the machine you are on, snippets get keyboard shortcuts on Mac, and the keyboard accessory keys can carry your own icons.\n\nMANAGE FILES REMOTELY\n\nThe integrated SFTP and SCP client lets you browse directories, create, rename, upload and download files — and edit text files directly within the app. WebSSH can also open .txt files from anywhere on your device.\n\nMORE THAN SSH\n\nMosh keeps your session alive through network changes, sleep and flaky connections — switch from Wi-Fi to cellular and pick up right where you left off. Telnet supports direct and interactive authentication, including the CP437 character set for BBS servers. Serial connections support full configuration (baud rate, parity, stop bits, flow control).\n\nTUNNEL ANYTHING\n\nLocal and dynamic port forwarding, VPN over SSH to route your device's traffic through a server, port knocking and Wake-on-LAN to reach machines that are not listening yet.\n\nPROXMOX AT YOUR FINGERTIPS\n\nConnect to one or more Proxmox servers and clusters, monitor your nodes at a glance (CPU, memory, storage), and manage your VMs and LXC containers — start, stop, reboot and migrate them right from your iPhone, iPad or Mac.\n\nSNIPPETS THAT WORK FOR YOU\n\nSave the commands you type every day, add dynamic variables, sync them from a GitHub Gist and fire them with a shortcut.\n\nBUILT-IN SYSADMIN TOOLKIT\n\nQuick diagnostics without leaving the app: Ping, Traceroute, DNS Lookup with propagation check, Whois, network scanner, Certificate Checker, Postmaster for SMTP and DMARC audits, HTTP Forge for crafted requests, Hex Viewer, Baker for data transformations, Code Forge for QR codes, Subnet Calculator, Cron generator, Password Generator and end-to-end encrypted Secret Share. The mashREPL local shell (ls, grep, curl, ping, tar and more) works even without internet access.\n\nPRIVACY. PERIOD.\n\nNo account. No analytics. No ads. Your connections stay on your device, and iCloud sync only runs when you turn it on.\n\nWHY WEBSSH?\n\nMost SSH clients are either too basic or too bloated. WebSSH hits the sweet spot: professional-grade features, a clean mobi...",
+      "iconURL": "https://appstore.sidelix.vip/images/1795965866_4752.webp",
+      "tintColor": "#2ecc71",
+      "size": 88695509,
+      "screenshotURLs": [
+        "https://appstore.sidelix.vip/screenshots/17959658669086870.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658669853560.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658669563874.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658663939248.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658661549311.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658664671948.webp",
+        "https://appstore.sidelix.vip/screenshots/17959658666477755.webp"
       ]
     },
     {
@@ -441220,13 +441772,13 @@
       "name": "WrapPin",
       "bundleIdentifier": "com.suversal.wrappin",
       "developerName": "suversal",
-      "version": "1.0.27",
-      "versionDate": "2026-11-26T14:45:47Z",
-      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.27/WrapPin-Standard-1.0.27-build106-unsigned.ipa",
+      "version": "1.0.28",
+      "versionDate": "2026-11-29T14:42:45Z",
+      "downloadURL": "https://github.com/suversal/WrapPin/releases/download/v1.0.28/WrapPin-Standard-1.0.28-build107-unsigned.ipa",
       "localizedDescription": "WrapPin 是 Sean Howarth 原项目 Roam Control 的非官方社区中文分支，可通过设备配对在 iPhone 上选择固定位置、模拟步行或驾车路线，并在停止时恢复真实位置。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/icon.webp",
       "tintColor": "#1060F0",
-      "size": 7254821,
+      "size": 7290189,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/fixed-location.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WrapPin/images/walking-active.webp",
@@ -454209,11 +454761,11 @@
     }
   ],
   "_build": {
-    "generatedAt": "2026-11-29T07:23:51.036349Z",
+    "generatedAt": "2026-11-29T20:29:39.892570Z",
     "sourceCount": 108,
     "successfulSources": 105,
     "failedSources": 3,
-    "appCount": 32589,
+    "appCount": 32620,
     "loaded": [
       {
         "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -454338,12 +454890,12 @@
       {
         "url": "https://appstore.sidelix.vip/repos/altstore.php",
         "name": "Sidelix App Store",
-        "apps": 239
+        "apps": 258
       },
       {
         "url": "https://delvek.net/repo.json",
         "name": "DELvEK.NET",
-        "apps": 4407
+        "apps": 4411
       },
       {
         "url": "https://ios-repo.geode-sdk.org/altsource/main.json",
@@ -454653,7 +455205,7 @@
       {
         "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
         "name": "Altmaker by RipeStore",
-        "apps": 406
+        "apps": 407
       },
       {
         "url": "https://carmelosammarco.github.io/AltstoreSource/Sicilian4ever.json",
@@ -454708,7 +455260,7 @@
       {
         "url": "https://repository.apptesters.org",
         "name": "AppTesters IPA Repo",
-        "apps": 32
+        "apps": 39
       },
       {
         "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
