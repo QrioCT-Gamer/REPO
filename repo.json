@@ -1,7 +1,7 @@
 {
   "name": "ShrubLibrary — Unified Repository",
   "identifier": "com.qrioctgamer.shrublibrary.unified",
-  "subtitle": "Unified sideloading repository — 31,300 app builds",
+  "subtitle": "Unified sideloading repository — 31,322 app builds",
   "website": "https://shrublibrary.pages.dev/",
   "sourceURL": "https://qrioct-gamer.github.io/REPO/repo.json",
   "apps": [
@@ -24,7 +24,7 @@
       "versionDate": "2026-07-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kNsPMt5-FzNnlYL6DwUHUGlu_wyrkuJO&export=download&confirm=t",
       "localizedDescription": "12.3 Neofreebird X themed BHTwitter 6.0.3 theacrat build with working replies and posting natively from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/12.3_Neofreebird_X_themed_BHTwitter_6.0.3_theacrat_build_with_working_replies_and_posting_natively_1784255525711256561.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/12.3_Neofreebird_X_themed_BHTwitter_6.0.3_theacrat_build_with_working_replies_and_posting_natively_1784255525711256561.webp?v=1797500248.0",
       "size": 0
     },
     {
@@ -1278,6 +1278,17 @@
       "size": 50311096
     },
     {
+      "name": "30DayFitness",
+      "bundleIdentifier": "com.vigorapps.30DayFitness",
+      "developerName": "",
+      "version": "6.29.25",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/30DayFitness_6.29.25_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.vigorapps.30DayFitness.png",
+      "size": 52012195
+    },
+    {
       "name": "3105",
       "bundleIdentifier": "com.apple.mobile.MobileHouzeArrest",
       "developerName": "3105",
@@ -2087,13 +2098,13 @@
       "name": "Absorb",
       "bundleIdentifier": "com.barnabas.absorb",
       "developerName": "pounat",
-      "version": "1.14.0",
-      "versionDate": "2026-11-19T16:57:31Z",
-      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.14.0/absorb-1.14.0-308.ipa",
+      "version": "1.15.1",
+      "versionDate": "2026-12-17T13:52:50Z",
+      "downloadURL": "https://github.com/pounat/absorb/releases/download/v1.15.1-318/absorb-1.15.1-318-pre.ipa",
       "localizedDescription": "Absorb:\n\nAn audiobook and ebook app for Audiobookshelf and BookOrbit servers. Listen, read, or do both at once with read along.\n\nIt runs on Android, iPhone and iPad, Windows, Wear OS, Android TV, in the car, and in a browser.\n\nA note on AI: Absorb is developed by a human with AI assistance (mostly Claude Code) helping write, refactor, and review code. It's not \"vibe coded\" or auto-generated, every change is reviewed, tested, and shipped intentionally. That said, I'm all in on AI as a development tool. It massively speeds up the work and lets a solo developer ship features and fixes at a pace that wouldn't be possible otherwise. I'm sharing this openly so you know what's behind the app.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.barnabas.absorb.png",
-      "tintColor": "#3cc1b6",
-      "size": 48228182,
+      "tintColor": "#31bdb0",
+      "size": 50603440,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/pounat/absorb@main/screenshots/absorbing.png",
         "https://cdn.jsdelivr.net/gh/pounat/absorb@main/screenshots/home.png",
@@ -15632,7 +15643,7 @@
       "versionDate": "2025-11-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1MkYgihT-R2HiRIsvMzExF3hihId2PWrH&export=download&confirm=t",
       "localizedDescription": "Aloha 7.12 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Aloha_1758404093.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Aloha_1758404093.webp?v=1797500248.0",
       "size": 259323330
     },
     {
@@ -20386,7 +20397,7 @@
       "versionDate": "2025-12-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1rk19jkdbwTR8dsKDd7b00zhDX5J4o21p&export=download&confirm=t",
       "localizedDescription": "Apollo 1.15.11 Custom API 1.3.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Apollo_1.5.11_Custom_API_1.3.0_1767045804.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Apollo_1.5.11_Custom_API_1.3.0_1767045804.webp?v=1797500248.0",
       "size": 119537664
     },
     {
@@ -20397,7 +20408,7 @@
       "versionDate": "2025-12-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1UiPMVa1z8gB29P7S90joqJYUQ7k33kIh&export=download&confirm=t",
       "localizedDescription": "Apollo 1.15.11 Custom API 1.3.0 Glass from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Apollo_1.5.11_Custom_API_1.3.0_Glass_1767045833.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Apollo_1.5.11_Custom_API_1.3.0_Glass_1767045833.webp?v=1797500248.0",
       "size": 119537664
     },
     {
@@ -20818,13 +20829,13 @@
       "name": "APP",
       "bundleIdentifier": "com.pxx917144686.App",
       "developerName": "pxx917144686",
-      "version": "3.2.0",
-      "versionDate": "2026-12-16T19:19:13Z",
-      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.0/APP_3.2.0.ipa",
+      "version": "3.2.1",
+      "versionDate": "2026-12-17T12:59:40Z",
+      "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.2.1/APP_3.2.1.ipa",
       "localizedDescription": "面向 iOS 的应用下载与签名管理工具，可浏览和下载 App Store 与 TestFlight 应用、管理 IPA 文件，并使用证书签名和安装应用。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
       "tintColor": "#50B080",
-      "size": 75200140,
+      "size": 75207197,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/images/2.webp",
@@ -20927,7 +20938,7 @@
       "versionDate": "2025-10-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1q2gyUPwTGu5KPT3VRMqXiMAdXtEE5o_s&export=download&confirm=t",
       "localizedDescription": "CieCake7.2.2 - Remove \"Certificate Error\" Popup & Fix Crashes - Download Paid Apps/Games/Apple Arcade - Turn on jailbrea...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/app_app_2_1756144173.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/app_app_2_1756144173.webp?v=1797500248.0",
       "size": 94371840
     },
     {
@@ -21134,7 +21145,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14Sprsqzt-YZ3qI1yJwRtR8nnMDuT5CIB&export=download&confirm=t",
       "localizedDescription": "Appgroupcheck from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/app_app_3_1756145368.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/app_app_3_1756145368.webp?v=1797500248.0",
       "size": 47185920
     },
     {
@@ -24189,7 +24200,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1hhfZbEt0fUc2JyhtHCtqTAit5X_yrCM8&export=download&confirm=t",
       "localizedDescription": "AudioEditor 5.69 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/AudioEditor_5.69_Pro__1758833170.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/AudioEditor_5.69_Pro__1758833170.webp?v=1797500248.0",
       "size": 60135833
     },
     {
@@ -31045,7 +31056,7 @@
       "versionDate": "2026-11-04",
       "downloadURL": "https://drive.proton.me/urls/VF9PCJ9588#lEd0A2q8o2hS",
       "localizedDescription": "BCD 0.1.630 run windows games on ios from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/BCD_0.1.622_run_windows_games_on_ios_1793213515378667301.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/BCD_0.1.622_run_windows_games_on_ios_1793213515378667301.webp?v=1797500248.0",
       "size": 194720563
     },
     {
@@ -35267,7 +35278,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Tu-bs4AW8KBCAkjowlr8GhTFIi9fSHGm&export=download&confirm=t",
       "localizedDescription": "Bend Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Bend_1758661639.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Bend_1758661639.webp?v=1797500248.0",
       "size": 157076684
     },
     {
@@ -36059,13 +36070,13 @@
       "name": "Better Mi Fitness Sync",
       "bundleIdentifier": "com.bettermifitness.sync",
       "developerName": "ilyasaftr",
-      "version": "1.2.0",
-      "versionDate": "2026-12-17T04:28:06Z",
-      "downloadURL": "https://github.com/ilyasaftr/better-mi-fitness-sync/releases/download/v1.2.0/BetterMiFitnessSync.ipa",
+      "version": "1.3.0",
+      "versionDate": "2026-12-17T16:41:37Z",
+      "downloadURL": "https://github.com/ilyasaftr/better-mi-fitness-sync/releases/download/v1.3.0/BetterMiFitnessSync-1.3.0.ipa",
       "localizedDescription": "Sync your Mi Fitness data to Health Connect (Android) or Apple Health (iOS): steps, heart rate, sleep, workouts, and more.\n\n🤖 Install on Android:\n\n• Install it (allow Install unknown apps if asked).\n• Open the app, grant Health Connect access, sign in with your Mi account, then sync.\n\nNeeds Health Connect (or the built-in version on newer phones).\n\n🍎 Install on iOS:\n\n• Re-sign and install on your iPhone. You need a certificate with HealthKit enabled, since Apple Health sync is the core feature of the app. A free Apple ID cannot use HealthKit.\n\n• Paid Apple Developer account: enable HealthKit for the app ID in the Apple Developer portal, then sign and install the IPA with your own certificate using AltStore, SideStore, or Xcode. Signing lasts one year.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.bettermifitness.sync.png",
       "tintColor": "#d6643c",
-      "size": 4564269
+      "size": 5133292
     },
     {
       "name": "BetterAttend",
@@ -37912,12 +37923,12 @@
       "bundleIdentifier": "dev.bilisail.bilisail",
       "developerName": "CKopoer",
       "version": "1.3.3",
-      "versionDate": "2026-12-13T17:02:43Z",
-      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B3/BiliSail-1.3.3%2B3-ios-arm64-unsigned.ipa",
+      "versionDate": "2026-12-17T14:51:11Z",
+      "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B7/BiliSail-1.3.3%2B7-ios-arm64-unsigned.ipa",
       "localizedDescription": "支持视频、影视、直播和课程播放，提供多标签浏览、弹幕、云端观看历史、本地续播，以及下载队列和离线播放。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
       "tintColor": "#F06080",
-      "size": 48758536,
+      "size": 48892563,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/images/2.webp"
@@ -38184,13 +38195,13 @@
       "name": "Bird Chaser",
       "bundleIdentifier": "com.wyatthoutz.birding",
       "developerName": "WyattHoutz",
-      "version": "2.41.0",
-      "versionDate": "2026-12-17T02:54:12Z",
-      "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.41.0/BirdChaser-unsigned.ipa",
+      "version": "2.42.0",
+      "versionDate": "2026-12-17T15:43:56Z",
+      "downloadURL": "https://github.com/WyattHoutz/birding-app/releases/download/v2.42.0/BirdChaser-unsigned.ipa",
       "localizedDescription": "Bird Chaser (iOS):\n\nA self-contained iPhone app for personal eBird target tracking, built with Capacitor. It is a native app you sideload onto your own device — no App Store, no paid Apple Developer account.\n\n🐍 Looking for the Python pipeline, the backlog, or the release runbook? They live in the sibling repository birding (private).\n\nTwo repositories, and why:\n\nThe project is split in two, and you can land in either one. Here is the map.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.wyatthoutz.birding.png",
       "tintColor": "#7cadd2",
-      "size": 143700489
+      "size": 143704592
     },
     {
       "name": "Bitchat",
@@ -38240,7 +38251,7 @@
       "versionDate": "2026-02-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1w4k4U2rhH408wHDPVHUhkrWGTGjWFpRT&export=download&confirm=t",
       "localizedDescription": "Bitchat latest from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Bitchat_latest_1772057135.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Bitchat_latest_1772057135.webp?v=1797500248.0",
       "size": 10485760
     },
     {
@@ -39807,6 +39818,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.plants.png",
       "size": 246121138
+    },
+    {
+      "name": "Blossom",
+      "bundleIdentifier": "com.apalonapps.plants",
+      "developerName": "",
+      "version": "2.62.31",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Blossom_2.62.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.plants.png",
+      "size": 249020179
     },
     {
       "name": "BlueWake",
@@ -43271,6 +43293,17 @@
       "size": 103407452
     },
     {
+      "name": "Boostcamp",
+      "bundleIdentifier": "com.bpmhealth.boostfitness",
+      "developerName": "",
+      "version": "273",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Boostcamp_273_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.bpmhealth.boostfitness.png",
+      "size": 103548344
+    },
+    {
       "name": "BoostcampPro",
       "bundleIdentifier": "com.bpmhealth.boostfitness",
       "developerName": "iOS Tutorials + App Cracks",
@@ -45395,12 +45428,12 @@
       "bundleIdentifier": "com.brownbear.app",
       "developerName": "DudeAint",
       "version": "0.1.0",
-      "versionDate": "2026-12-15T03:14:28Z",
+      "versionDate": "2026-12-17T14:00:53Z",
       "downloadURL": "https://github.com/DudeAint/brownbear/releases/download/nightly/BrownBear-nightly.ipa",
       "localizedDescription": "The first iOS browser to bring ScriptCat-class power to userscripts — background execution, @crontab scheduling, and a sandboxed GM API — and run real Chrome Web Store extensions, all wrapped in a Chromium-inspired interface.\n\niOS has never had a true power userscript runtime. Safari extensions like Userscripts and Stay brought Greasemonkey-style injection to mobile, and Gear Browser proved a dedicated userscript browser can ship on the App Store. But none of them deliver the one thing ScriptCat gives desktop users:\n\nScripts that keep working in the background — on a schedule — without a tab open.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.brownbear.app.png",
       "tintColor": "#3b82f6",
-      "size": 7484767
+      "size": 7484762
     },
     {
       "name": "Browser",
@@ -51015,6 +51048,17 @@
       "size": 49973417
     },
     {
+      "name": "Caliber",
+      "bundleIdentifier": "com.caliberfitness.app",
+      "developerName": "",
+      "version": "5.19.0",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Caliber_5.19.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.caliberfitness.app.png",
+      "size": 50165779
+    },
+    {
       "name": "calimoto",
       "bundleIdentifier": "com.calimoto.calimoto",
       "developerName": "",
@@ -53286,7 +53330,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1X_gb5uo7E-I188eppez0K7uOa072-Tvp&export=download&confirm=t",
       "localizedDescription": "Calory Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Calory_1758662948.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Calory_1758662948.webp?v=1797500248.0",
       "size": 411115192
     },
     {
@@ -57722,7 +57766,7 @@
       "versionDate": "2026-02-26",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1q0IzzHAmNY5hNZe6yyesfWnvBnDTspq-&export=download&confirm=t",
       "localizedDescription": "Captions 13.7.0 Pro Moe Patched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Captions_12.33.2_Pro_Moe_Patched_1757022116.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Captions_12.33.2_Pro_Moe_Patched_1757022116.webp?v=1797500248.0",
       "size": 499164119
     },
     {
@@ -59180,7 +59224,7 @@
       "versionDate": "2026-03-26",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Ik0i3j-apPlTITfnMMyA0CmEfjbKOqrE&export=download&confirm=t",
       "localizedDescription": "requires the use of a custom entitlement file from your cert. so get your mobile provision, name it \"entitlements.text\" ...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Carrot_6.3.1_Pro_Moe_1758405429.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Carrot_6.3.1_Pro_Moe_1758405429.webp?v=1797500248.0",
       "size": 440318033
     },
     {
@@ -61605,7 +61649,7 @@
       "versionDate": "2025-10-08",
       "downloadURL": "https://drive.usercontent.google.com/download?id=11zDjIfwcbrqUfVp_YqvUmPhb2EV8U28m&export=download&confirm=t",
       "localizedDescription": "login to activate subscription",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/ChatOn_AI_-_Chat_Bot_Assistant_1759872875.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/ChatOn_AI_-_Chat_Bot_Assistant_1759872875.webp?v=1797500248.0",
       "size": 248994856
     },
     {
@@ -61964,7 +62008,7 @@
       "versionDate": "2026-05-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1NkeSYkHbv6BA5d-H-DuGn39Cdr26lNUn&export=download&confirm=t",
       "localizedDescription": "Cider Remote 3.1.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Cider_Remote_3.1.1_1779735003584273573.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Cider_Remote_3.1.1_1779735003584273573.webp?v=1797500248.0",
       "size": 7444889
     },
     {
@@ -62816,7 +62860,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=189x_GHfyi38JkNBp1C_RMTi4Mf3KHcd8&export=download&confirm=t",
       "localizedDescription": "Clarity Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Clarity_1758661543.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Clarity_1758661543.webp?v=1797500248.0",
       "size": 35861299
     },
     {
@@ -67965,7 +68009,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1UXo6fi3q0B8IVYvmrmH8HhyrYqmBib2R&export=download&confirm=t",
       "localizedDescription": "Coconote 2.15 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Coconote_2.15_Pro_Moe_1758833504.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Coconote_2.15_Pro_Moe_1758833504.webp?v=1797500248.0",
       "size": 79125544
     },
     {
@@ -68360,7 +68404,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=18LY21IPkM9qpU1s4_vJVSn0Kvs__DK9L&export=download&confirm=t",
       "localizedDescription": "CodeSnack IDE from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/CodeSnack_IDE_1758660570.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/CodeSnack_IDE_1758660570.webp?v=1797500248.0",
       "size": 62537072
     },
     {
@@ -69048,6 +69092,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiby.wtcoin.png",
       "size": 58638144
+    },
+    {
+      "name": "CoinID",
+      "bundleIdentifier": "com.aiby.wtcoin",
+      "developerName": "",
+      "version": "1.31",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/CoinID_1.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.aiby.wtcoin.png",
+      "size": 64367758
     },
     {
       "name": "CoinMaster",
@@ -70946,6 +71001,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
       "size": 122013655
+    },
+    {
+      "name": "ColoringBookforMe",
+      "bundleIdentifier": "com.apalonapps.clrbook",
+      "developerName": "",
+      "version": "4.50.30",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/ColoringBookforMe_4.50.30_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.apalonapps.clrbook.png",
+      "size": 124683705
     },
     {
       "name": "ColorPop",
@@ -84845,7 +84911,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=13c21Qo6Ho3thoX5nmbPHYfzSovYaYVtQ&export=download&confirm=t",
       "localizedDescription": "Discord 353.0 Raincord 10.0 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Discord_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Discord_xlarge.webp?v=1797500248.0",
       "size": 104018739
     },
     {
@@ -90349,6 +90415,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
       "size": 52026702
+    },
+    {
+      "name": "Drafts",
+      "bundleIdentifier": "com.agiletortoise.Drafts5",
+      "developerName": "",
+      "version": "56.0.1",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Drafts_56.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.agiletortoise.Drafts5.png",
+      "size": 52026627
     },
     {
       "name": "DragonCity",
@@ -101419,7 +101496,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1eWOWPIoli8UgulOuWxdc56MUc6o_lwGB&export=download&confirm=t",
       "localizedDescription": "Elevate Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Elevate_1758661797.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Elevate_1758661797.webp?v=1797500248.0",
       "size": 537269370
     },
     {
@@ -105222,6 +105299,17 @@
       "size": 200523309
     },
     {
+      "name": "EPIK",
+      "bundleIdentifier": "com.snowcorp.epik",
+      "developerName": "",
+      "version": "7.6.1",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/EPIK_7.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.epik.png",
+      "size": 200515916
+    },
+    {
       "name": "EPiK - Photo&Video Editor",
       "bundleIdentifier": "com.snowcorp.epik",
       "developerName": "EPiKPhoto&VideoEditor",
@@ -105452,7 +105540,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1K24CMwkoMBNyIHNqFjPRaA3Md_pISGWX&export=download&confirm=t",
       "localizedDescription": "Epik 6.3.10 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/EPIK_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/EPIK_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -105710,7 +105798,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1VI6A9I1pCAT5tk7MGlEP9iF8JzAY6XgN&export=download&confirm=t",
       "localizedDescription": "eSign from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/eSign_1756494924.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/eSign_1756494924.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -108428,7 +108516,7 @@
       "versionDate": "2026-01-22",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1s_IHbcs4KfIDLn1S4I5U7AoFg8svDXL_&export=download&confirm=t",
       "localizedDescription": "Facebook 545 Glow 1.3.1 is an iOS release entry for Facebook on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Facebook_539_Glow_1.3.1_1762922824.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Facebook_539_Glow_1.3.1_1762922824.webp?v=1797500248.0",
       "size": 407214489
     },
     {
@@ -108439,7 +108527,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1S9OnLNrXrbdxvlyzGfSB8ikzDgS9ZGt8&export=download&confirm=t",
       "localizedDescription": "Facebook 587.0.0 Moe iQ 1.2 and Nexus from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Facebook_581.0.0_Moe_iQ_1.2_and_Nexus_1790798616728206189.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Facebook_581.0.0_Moe_iQ_1.2_and_Nexus_1790798616728206189.webp?v=1797500248.0",
       "size": 257739980
     },
     {
@@ -108450,7 +108538,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1StCITUO2rxxGnMKUN75RSq1nc-SSGRUP&export=download&confirm=t",
       "localizedDescription": "Facebook Messenger 526 pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Facebook_Messenger_526_pro__1758759820.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Facebook_Messenger_526_pro__1758759820.webp?v=1797500248.0",
       "size": 407214489
     },
     {
@@ -113249,7 +113337,7 @@
       "versionDate": "2026-05-05",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1FuEIu-DhyN34bOtaDIzeK_exLSbcaQtV&export=download&confirm=t",
       "localizedDescription": "Facetune 26.9 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Facetune_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Facetune_xlarge.webp?v=1797500248.0",
       "size": 308176486
     },
     {
@@ -114118,7 +114206,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Csc8KfvBJ4-ehw23XS6Ynn8NPBq045_M&export=download&confirm=t",
       "localizedDescription": "Feather from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Feather_icon.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Feather_icon.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -116052,6 +116140,17 @@
       "size": 147305157
     },
     {
+      "name": "FilmicPro",
+      "bundleIdentifier": "com.cinegenix.filmic.pro",
+      "developerName": "",
+      "version": "7.5.36",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/FilmicPro_7.5.36_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.cinegenix.filmic.pro.png",
+      "size": 146704280
+    },
+    {
       "name": "Filmigo Pro – Filmigo++",
       "bundleIdentifier": "me.ipalibrary.filmigoprofilmigo",
       "developerName": "VIDEOSHOW PTE. LTD.",
@@ -116411,7 +116510,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Vwhy4ZKMTZy4tOo83EB7YwfY6_miTY6A&export=download&confirm=t",
       "localizedDescription": "filza developer works with worse query ios 27-27.3 beta 1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/filza_developer_works_with_worse_query_ios_27-27.3_beta_1_1794433252080352939.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/filza_developer_works_with_worse_query_ios_27-27.3_beta_1_1794433252080352939.webp?v=1797500248.0",
       "size": 127821414
     },
     {
@@ -119043,7 +119142,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1V571P0Piv-CNm-67aY1QmIzxdy_NGp1g&export=download&confirm=t",
       "localizedDescription": "Fitbod from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Fitbod_1758660817.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Fitbod_1758660817.webp?v=1797500248.0",
       "size": 224971980
     },
     {
@@ -122525,6 +122624,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
       "size": 123519528
+    },
+    {
+      "name": "Fitia",
+      "bundleIdentifier": "com.ulisesolave.Fitia",
+      "developerName": "",
+      "version": "25.5",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Fitia_25.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ulisesolave.Fitia.png",
+      "size": 124003891
     },
     {
       "name": "Fitmeter Bike - GPS Cycling",
@@ -127084,7 +127194,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14RAR3CkXGMz7KNfYsFkFN5in9SFV0pKK&export=download&confirm=t",
       "localizedDescription": "Flightradargold 10.16 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Flightradar24_1758662098.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Flightradar24_1758662098.webp?v=1797500248.0",
       "size": 348074803
     },
     {
@@ -128535,7 +128645,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1wAkPTGIJlBA-u7XXiFS0v0DA4UVZSnvE&export=download&confirm=t",
       "localizedDescription": "flipclock from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/flipclock_1758662892.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/flipclock_1758662892.webp?v=1797500248.0",
       "size": 77301022
     },
     {
@@ -130352,7 +130462,7 @@
       "versionDate": "2025-10-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1ihaFnBL9MbtNMHsnBxldFuOsfLHXW6e8&export=download&confirm=t",
       "localizedDescription": "Focus from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Focus_1760726513.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Focus_1760726513.webp?v=1797500248.0",
       "size": 85018542
     },
     {
@@ -132874,7 +132984,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1CzRT-Hb0yW3OSId2egq95y8zivDu37Yi&export=download&confirm=t",
       "localizedDescription": "FreeYourMusic from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/FreeYourMusic_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/FreeYourMusic_xlarge.webp?v=1797500248.0",
       "size": 188743680
     },
     {
@@ -134661,7 +134771,7 @@
       "versionDate": "2025-09-04",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1FHoa6UkdGw3n71Aovm6sfhOTmfNr-vhB&export=download&confirm=t",
       "localizedDescription": "Fusion 0.1.0 Build 123 (Latest from testflight)(Thank you YGB)",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Fusionapp101_1757012955.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Fusionapp101_1757012955.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -134672,7 +134782,7 @@
       "versionDate": "2026-02-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1YSt30OpBm7V9WLNAGUq2d6WSLlriNm80&export=download&confirm=t",
       "localizedDescription": "Fusion 1.0 appstore edition from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Fusion_1.0_appstore_edition_1772057507.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Fusion_1.0_appstore_edition_1772057507.webp?v=1797500248.0",
       "size": 20971520
     },
     {
@@ -135841,13 +135951,13 @@
       "name": "gen1recomp++",
       "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
       "developerName": "bryanthaboi",
-      "version": "0.4.16",
-      "versionDate": "2026-12-16T18:21:28Z",
-      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.16/gen1recomp%2B%2B-0.4.16-ios.ipa",
+      "version": "0.4.17",
+      "versionDate": "2026-12-17T18:29:11Z",
+      "downloadURL": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.17/gen1recomp%2B%2B-0.4.17-ios.ipa",
       "localizedDescription": "G1R Deluxe aka Gen1Recomp:\n\nA native LÖVE2D recreation of Poke Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire, and Emerald. The engine and map behavior are hand-written Lua; game data and graphics are decoded from a ROM supplied by the player.\n\nAnd before you say, \"that's not a recomp\", you're wrong. Recomp is an acronym. Reverse Engineering Causes Obsessive Mental Problems.\n\nClick Here for the AI Use Disclosure!\n\nWhat this is:\n\nG1R Deluxe aka Gen1Recomp is a native LÖVE2D recreation of Pokemon Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire, and Emerald. The engine and map behavior are hand-written Lua, ported from the pret disassemblies & C. Game data, graphics, and audio programs are decoded on first launch from a ROM you supply.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.theboisclub.gen1recompplusplus.png",
       "tintColor": "#86742c",
-      "size": 44829675,
+      "size": 44830326,
       "screenshotURLs": [
         "https://img.youtube.com/vi/Q87iK8u_52o/maxresdefault.jpg"
       ]
@@ -137209,6 +137319,22 @@
       "size": 2449921
     },
     {
+      "name": "Getipa",
+      "bundleIdentifier": "com.sngx.getipa",
+      "developerName": "公众号少年歌行pro",
+      "version": "1.3.3",
+      "versionDate": "2026-12-17T16:28:16Z",
+      "downloadURL": "https://github.com/sngxpro3/Getipa/releases/download/v1.3.3/Getipa-unsigned.ipa",
+      "localizedDescription": "Getipa 是一款轻量版 iOS IPA 商店客户端，可浏览与搜索 GitHub Release 中的 IPA 项目，并支持本地下载和更新监控。下载链接可一键转入 LCSign，由用户自己的证书完成签名与安装。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
+      "tintColor": "#7030E0",
+      "size": 2082516,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store1.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/images/store2.webp"
+      ]
+    },
+    {
       "name": "GetMoji - Ai Emoji Generator",
       "bundleIdentifier": "tinyleo.com.aiemoji",
       "developerName": "GetMoji",
@@ -138402,7 +138528,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14JXoW6howPNoxZCpkIqT8dxttLOYwdyU&export=download&confirm=t",
       "localizedDescription": "GlowUp 3.3.1 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/GlowUp_3.3.1_Pro__1758833320.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/GlowUp_3.3.1_Pro__1758833320.webp?v=1797500248.0",
       "size": 263014318
     },
     {
@@ -138497,7 +138623,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1mgppw9AFnO12iYvfPY4itOPBSC4Glt_j&export=download&confirm=t",
       "localizedDescription": "Goblin Tools from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Goblin%20Tools_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Goblin%20Tools_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -138727,7 +138853,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=10QVFOzPV8gvmhICUX87krs1JTRV3OiND&export=download&confirm=t",
       "localizedDescription": "Goodnotes Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Goodnotes_1758661510.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Goodnotes_1758661510.webp?v=1797500248.0",
       "size": 699893022
     },
     {
@@ -139048,7 +139174,7 @@
       "versionDate": "2026-02-26",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Lco61uazFDX3derpxETuc7suc1Yf1lTI&export=download&confirm=t",
       "localizedDescription": "Google News Adfree 5.115 Mainstream legacy media is an iOS release entry for Google News on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/GoogleNews_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/GoogleNews_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -139150,7 +139276,7 @@
       "versionDate": "2026-09-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1VY3bVa_E6m6aFqzis0qCe3h4e5dcG_2n&export=download&confirm=t",
       "localizedDescription": "GooglePhotos 7.92.0 GotoHP Unlimited storage mod from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/GooglePhotos_7.92.0_GotoHP_Unlimited_storage_mod_1789619977243607149.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/GooglePhotos_7.92.0_GotoHP_Unlimited_storage_mod_1789619977243607149.webp?v=1797500248.0",
       "size": 183920230
     },
     {
@@ -142375,7 +142501,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1EINDP7yOubuxB-Q620EUtjmW2FIr0Uye&export=download&confirm=t",
       "localizedDescription": "GTA 5 Port iOS v1.6.3 Moe patched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/GTA_5_Port_iOS_v1.6.3_Moe_patched_1794433252080212738.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/GTA_5_Port_iOS_v1.6.3_Moe_patched_1794433252080212738.webp?v=1797500248.0",
       "size": 159173836
     },
     {
@@ -143808,16 +143934,17 @@
     {
       "name": "Hackers",
       "bundleIdentifier": "com.weiranzhang.Hackers",
-      "developerName": "weiran",
+      "developerName": "Weiran Zhang",
       "version": "5.6.4",
       "versionDate": "2026-12-02T12:19:12Z",
       "downloadURL": "https://github.com/weiran/Hackers/releases/download/v5.6.4%2B175/Hackers.ipa",
-      "localizedDescription": "Hackers:\n\nHackers is an open-source Hacker News client for iPhone and iPad, built with SwiftUI.\n\nIt focuses on fast feed browsing, readable comment threads, voting, bookmarks, search, Dynamic Type, VoiceOver, dark mode, and a native iOS/iPadOS experience. Version 5 is a SwiftUI rebuild with a modular Swift Package layout.\n\nDownload on the App Store Join the TestFlight beta.\n\nFeatures:\n\n• Browse Top, New, Best, Ask, Show, Jobs, and Active stories.\n• Read nested comments with collapse/expand controls.\n• Open stories in the in-app browser with comments available alongside the page.\n• Vote on posts and comments when signed in.\n• Save bookmarks and search Hacker News content.\n• Use the share extension to open Hacker News links in Hackers.\n• Supports Dynamic Type, VoiceOver, dark mode, and high-contrast-friendly styling.",
-      "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.weiranzhang.Hackers.png",
-      "tintColor": "#b05185",
+      "localizedDescription": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/icon.webp",
+      "tintColor": "#1C1C1E",
       "size": 11420255,
       "screenshotURLs": [
-        "https://github.com/user-attachments/assets/378e848f-6ef8-4238-972e-95e6c8f93869"
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/main.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Hackers/images/comment.webp"
       ]
     },
     {
@@ -144309,7 +144436,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=19_aobjMxeGff6gLpKviqT4p0DdcZ-Ckv&export=download&confirm=t",
       "localizedDescription": "Happy Scale Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Happy_Scale_1758661699.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Happy_Scale_1758661699.webp?v=1797500248.0",
       "size": 376721899
     },
     {
@@ -147458,7 +147585,7 @@
       "versionDate": "2026-11-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1G47HIbnnb6hApLKRYWz0mbFB4Xr8ekkj&export=download&confirm=t",
       "localizedDescription": "Henge 0.3.0 Run MacOS on iPhone Natively from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Henge_0.1_Run_MacOS_on_iPhone_Natively_1793982835388407932.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Henge_0.1_Run_MacOS_on_iPhone_Natively_1793982835388407932.webp?v=1797500248.0",
       "size": 9542041
     },
     {
@@ -147484,7 +147611,7 @@
       "versionDate": "2026-11-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1JkOj4XyNR7I0rZ7mNaSR9jdRakZ3x2gm&export=download&confirm=t",
       "localizedDescription": "HermesEnablerMoe Patched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/HermesEnablerMoe_Patched_1794444839444489582.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/HermesEnablerMoe_Patched_1794444839444489582.webp?v=1797500248.0",
       "size": 224256
     },
     {
@@ -149143,7 +149270,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1ZWjGiE9pkOMOuTE2hNLYAO-RJNZ-pL3I&export=download&confirm=t",
       "localizedDescription": "Hevy Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Hevy_1758660600.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Hevy_1758660600.webp?v=1797500248.0",
       "size": 229197742
     },
     {
@@ -153644,7 +153771,7 @@
       "versionDate": "2026-11-03",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1FWxOZWAX6D1haJOb41L0gbjh8tD0_Hfh&export=download&confirm=t",
       "localizedDescription": "Hydra 4.5.0 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Hydra_1758406303.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Hydra_1758406303.webp?v=1797500248.0",
       "size": 34603008
     },
     {
@@ -155784,7 +155911,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1g1EOQuVvVaxvr8MpyMUprgozZhu_etQV&export=download&confirm=t",
       "localizedDescription": "ImagineArt from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/ImagineArt_1758662979.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/ImagineArt_1758662979.webp?v=1797500248.0",
       "size": 167489044
     },
     {
@@ -156011,7 +156138,7 @@
       "versionDate": "2025-12-09",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kbH4_bQZpEqB0b85ycPM5pvHskkx47Uv&export=download&confirm=t",
       "localizedDescription": "iME 12.2.2 TGEXtra 1.7 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/iMe_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/iMe_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -156231,7 +156358,7 @@
       "versionDate": "2025-10-07",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1PX410l1Q683AEU9k6kUw4U_O7BXBet2a&export=download&confirm=t",
       "localizedDescription": "Imgur 2025.09.02 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Imgur_Funny_Memes__GIF_Maker_1759872608.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Imgur_Funny_Memes__GIF_Maker_1759872608.webp?v=1797500248.0",
       "size": 164102144
     },
     {
@@ -159072,7 +159199,7 @@
       "versionDate": "2026-04-10",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1cjeMp52an4b8wUOXRQHtXQxbfgPTVQsJ&export=download&confirm=t",
       "localizedDescription": "Infuse 8.4.2 Plus 2.5 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Infuse_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Infuse_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -159083,7 +159210,7 @@
       "versionDate": "2026-08-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1_zlwkGtWBfeSQh20b3D0HnfXanNAbzSP&export=download&confirm=t",
       "localizedDescription": "Infuse 8.5.1 Moe Plus 2.6 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Infuse_8.5.1_Moe_Plus_2.6_1786463206584833893.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Infuse_8.5.1_Moe_Plus_2.6_1786463206584833893.webp?v=1797500248.0",
       "size": 104543027
     },
     {
@@ -159094,7 +159221,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1vH65yXVSgXm9dzR8Kv5fV6fZrkqTBj5J&export=download&confirm=t",
       "localizedDescription": "Infuse 8.5.10 2.6 Moe Plus from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Infuse_8.4.3_Moe_Plus_1776873809811426502.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Infuse_8.4.3_Moe_Plus_1776873809811426502.webp?v=1797500248.0",
       "size": 103389593
     },
     {
@@ -159608,7 +159735,7 @@
       "versionDate": "2025-12-07",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1vNGJ9RX4pDj1UeFkj63y14uA6AFrw6Go&export=download&confirm=t",
       "localizedDescription": "InjectionIPA is a non-App-Store iOS utility release on Moe's App Hub with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/InjectionIPA_1765065594.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/InjectionIPA_1765065594.webp?v=1797500248.0",
       "size": 4194304
     },
     {
@@ -164511,7 +164638,7 @@
       "versionDate": "2026-08-18",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1gadG48Tb0GXVGkNr2-OOvj59Km5ovRFv&export=download&confirm=t",
       "localizedDescription": "Instagram 443.0.0 NYX 1.6.4 B2 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_411.1_NYX_1.6.0B3_Cracked_1767805749.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_411.1_NYX_1.6.0B3_Cracked_1767805749.webp?v=1797500248.0",
       "size": 324639129
     },
     {
@@ -164522,7 +164649,7 @@
       "versionDate": "2026-08-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Crs_dpYMfggRnQIk_SlU5hXCMIVSetFW&export=download&confirm=t",
       "localizedDescription": "Instagram 443.0.0 Regram 6.0 OLED 1.5 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_414_Regram_2.5_OLED_1.3_Moe_incase_other_415_version_crashes__1770262907.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_414_Regram_2.5_OLED_1.3_Moe_incase_other_415_version_crashes__1770262907.webp?v=1797500248.0",
       "size": 334181171
     },
     {
@@ -164533,7 +164660,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=15286X0sSatmOxP37yMsfNneAoZfzuwDA&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 AC 1.5 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_1756965043.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_1756965043.webp?v=1797500248.0",
       "size": 367630745
     },
     {
@@ -164544,7 +164671,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1WMpdEHQ2xz-Q7v0-kHpDZJKOh6Eb7Zw4&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 BH 1.2 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_1756965161.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_1756965161.webp?v=1797500248.0",
       "size": 367840460
     },
     {
@@ -164555,7 +164682,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=16aB4PBqGegIlz_e48E-6hVxTk2me21MP&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 DL 2.5 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_410.1_DL_2.5_Cracked_1767395377.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_410.1_DL_2.5_Cracked_1767395377.webp?v=1797500248.0",
       "size": 368050176
     },
     {
@@ -164566,7 +164693,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1J07Ysnnitrkjb7Im0nIy4cnQsWvmuyQ7&export=download&confirm=t",
       "localizedDescription": "instagram 455.0.0 IGFormat 2.7 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_1756965340.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_1756965340.webp?v=1797500248.0",
       "size": 378011648
     },
     {
@@ -164577,7 +164704,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1i4vvS-ROuqz626TA83uZStzbdP_qtPVm&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 INK Plus 5.4 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_396.0_inkKillerPlus2.4.80__1756969260.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_396.0_inkKillerPlus2.4.80__1756969260.webp?v=1797500248.0",
       "size": 368784179
     },
     {
@@ -164588,7 +164715,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1v3SKRHSpGV7qRU8SoVKeL6DDB7WLttBc&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 LRD 2.19 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_410.1_LRD2.19_Cracked_1767395338.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_410.1_LRD2.19_Cracked_1767395338.webp?v=1797500248.0",
       "size": 372244480
     },
     {
@@ -164599,7 +164726,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1_2gHaeiDQ6dJgLpA17y-dc7mPc6HWpLk&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Hold the Reels button or use a three-finger gesture to open Moe Multi. A fresh install is recomm...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_400.1_Moe_Multi_3.1.0_1759883095.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_400.1_Moe_Multi_3.1.0_1759883095.webp?v=1797500248.0",
       "size": 480667238
     },
     {
@@ -164610,7 +164737,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1FwrbDN2WuFK5D9tj_SABWyapArZWxzzk&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 Moe NYX 1.7.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_443.0.0_Moe_NYX_1.7.0_1787252663416352110.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_443.0.0_Moe_NYX_1.7.0_1787252663416352110.webp?v=1797500248.0",
       "size": 399822028
     },
     {
@@ -164621,7 +164748,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=13GjSkgejtTF66SQbN9LrkWfNqwf8we4j&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 Moe Regram 7.0.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_442.0.0_Moe_Regram_5.2.1_OLED_1.5_1786468182058071782.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_442.0.0_Moe_Regram_5.2.1_OLED_1.5_1786468182058071782.webp?v=1797500248.0",
       "size": 384407961
     },
     {
@@ -164632,7 +164759,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=17Y1nMfMpAUYnq-ULPotcSUiZXpRNW5vB&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 Moe Rocket Cracked 4.3.3 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_396_Rocket_3.8.36_1756968833.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_396_Rocket_3.8.36_1756968833.webp?v=1797500248.0",
       "size": 368364748
     },
     {
@@ -164643,7 +164770,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Mqef0qy51Na7ZPNuZWigqEA63kQxsh3h&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 Moe RyukGram 1.5.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_426.0.0_Moe_RyukGram_1.2.1_OLED_1776985098051592662.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_426.0.0_Moe_RyukGram_1.2.1_OLED_1776985098051592662.webp?v=1797500248.0",
       "size": 395732582
     },
     {
@@ -164654,7 +164781,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Wfy9uHCu9FT5g7iZgr4WXHCnlPQcbkNi&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 Moe Sparkle 1.6.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_445.0.0_Moe_Sparkle_1.3.0_1788294069667699485.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_445.0.0_Moe_Sparkle_1.3.0_1788294069667699485.webp?v=1797500248.0",
       "size": 386609971
     },
     {
@@ -164665,7 +164792,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1uCgW4RivKUMIUycaeADA9i4tS8doQxfs&export=download&confirm=t",
       "localizedDescription": "instagram 455.0.0 NYX 1.7.2 Beta from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/instagram_396.0_NYX_1.6.0_Beta_3_1756967686.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/instagram_396.0_NYX_1.6.0_Beta_3_1756967686.webp?v=1797500248.0",
       "size": 400241459
     },
     {
@@ -164676,7 +164803,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Q8X67kYSwF9vuoIJ-p_o0_OPOseeqVRU&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 SC 1.1.1 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_399_SC_0.80_Moe_Patched__1758659552.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_399_SC_0.80_Moe_Patched__1758659552.webp?v=1797500248.0",
       "size": 367735603
     },
     {
@@ -164687,7 +164814,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1_AewLAeGWqdwXqHzG1sjHLEJkDcyobt6&export=download&confirm=t",
       "localizedDescription": "Instagram 455.0.0 Theta 5.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_396_Theta_3.1_1756967109.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Instagram_396_Theta_3.1_1756967109.webp?v=1797500248.0",
       "size": 387973120
     },
     {
@@ -167868,7 +167995,7 @@
       "versionDate": "2025-09-01",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1aDbgYm3kIz-aCzNBd6eb70To9biKSp5_&export=download&confirm=t",
       "localizedDescription": "Intentchat TGEXTRA is a non-App-Store iOS release on Moe's App Hub with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Lingogram_TGEXTRA_1756710278.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Lingogram_TGEXTRA_1756710278.webp?v=1797500248.0",
       "size": 423865876
     },
     {
@@ -169640,7 +169767,7 @@
       "versionDate": "2025-10-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1L9zkui_fJWUjFK0zAVz_tnpU2SqJgBsf&export=download&confirm=t",
       "localizedDescription": "IPSW Go 1.4.7 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/IPSW_Go_1.4.7_1760733061.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/IPSW_Go_1.4.7_1760733061.webp?v=1797500248.0",
       "size": 47007662
     },
     {
@@ -169669,7 +169796,7 @@
       "versionDate": "2025-12-04",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1CvTjVH4SE6hUk8A03RKDJhgIpNVwvppl&export=download&confirm=t",
       "localizedDescription": "IPTV Experts 9.1.3 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/IPTV_Experts_9.1.2_Pro_Moe_1764736160.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/IPTV_Experts_9.1.2_Pro_Moe_1764736160.webp?v=1797500248.0",
       "size": 36700160
     },
     {
@@ -172168,7 +172295,7 @@
       "versionDate": "2025-12-26",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1L2peGOplH9YNBAnodhKXxC8-CYyrLxEo&export=download&confirm=t",
       "localizedDescription": "Sign with custom entitlements file in esign if you have issues",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Istb1.29.3Promoepatched_1766436441.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Istb1.29.3Promoepatched_1766436441.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -172630,7 +172757,7 @@
       "versionDate": "2025-12-18",
       "downloadURL": "https://drive.usercontent.google.com/download?id=183GiEh0fUtkGFd9CadJjTjS7LfJ57sGU&export=download&confirm=t",
       "localizedDescription": "Review the Itorrent 2.1.1-1 release details, including version 2.1.1-1, file size 80 MB, download options, and any source or App Store reference shown on this page.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Itorrent_1756494959.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Itorrent_1756494959.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -174424,13 +174551,13 @@
       "name": "Jellume",
       "bundleIdentifier": "app.altriayu.jellume",
       "developerName": "Altria",
-      "version": "1.23.0",
-      "versionDate": "2026-12-16T17:30:10Z",
-      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.23.0%2B131-gd27e13a8f0e5/Jellume-1.23.0-ios-unsigned.ipa",
+      "version": "1.25.2",
+      "versionDate": "2026-12-17T13:29:21Z",
+      "downloadURL": "https://github.com/eater-altria/Jellume/releases/download/direct-v1.25.2%2B141-ga5e20df3b204/Jellume-1.25.2-ios-unsigned.ipa",
       "localizedDescription": "Jellume 是免费的 iOS 和 Android 客户端，用 Flutter 开发，通过 media_kit / mpv 播放。使用前请准备自己的 Jellyfin 或 Emby 服务器和账号。",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/icon.webp",
       "tintColor": "#D0E0F0",
-      "size": 22365599,
+      "size": 22515473,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jellume/images/servers.webp",
@@ -174949,6 +175076,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
       "size": 59235777
+    },
+    {
+      "name": "JSCodePad",
+      "bundleIdentifier": "com.markodevcic.js-code-pad",
+      "developerName": "",
+      "version": "1.11.5",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/JSCodePad_1.11.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.markodevcic.js-code-pad.png",
+      "size": 59779204
     },
     {
       "name": "JSitor - JS, HTML & CSS Editor",
@@ -175725,7 +175863,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1I56H_pNOQC_eW1btP_TndH9Zmf4VSthx&export=download&confirm=t",
       "localizedDescription": "Keka from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Keka_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Keka_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -176297,7 +176435,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1IGs76Fd9WL4SPEY8v74f7uS6WQ9ULdjH&export=download&confirm=t",
       "localizedDescription": "Keychain Clean from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Keychain_Clean_1756494896.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Keychain_Clean_1756494896.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -176872,7 +177010,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Jg2kx3Ep_pZ1lUrc72CBWRTzWHyvpoN1&export=download&confirm=t",
       "localizedDescription": "KickUnblock 1.0 adfree kick from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/KickUnblock_1.0_adfree_kick_1794433252079657535.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/KickUnblock_1.0_adfree_kick_1794433252079657535.webp?v=1797500248.0",
       "size": 4089446
     },
     {
@@ -176939,13 +177077,13 @@
       "name": "Kikoto",
       "bundleIdentifier": "com.yexca.kikoto",
       "developerName": "yexca",
-      "version": "0.12.1",
-      "versionDate": "2026-12-15T04:53:04Z",
-      "downloadURL": "https://github.com/yexca/kikoto/releases/download/v0.12.1/kikoto-0.12.1-unsigned.ipa",
-      "localizedDescription": "Kikoto keeps one entry per work, keyed by its DLsite product code, whether its files sit in a local folder, on another disk, in the cache, or on a remote source. It runs on your own server and opens in any browser and in the Android and iOS apps.\n\nKikoto is self-hosted software only and provides no service or content. It is designed solely for DLsite works you have purchased yourself; see the Disclaimer.\n\nFeatures:\n\n• Library: one data directory or a storage pool per disk, search by title, circle, voice actor, tag, or staff, and Manage files to gather a work's scattered copies into one folder.\n\n• Playback: one player with progress kept in step across devices, server-side conversion for formats the browser cannot play, and a listening calendar and reports in Insights.",
+      "version": "0.13.0",
+      "versionDate": "2026-12-17T14:13:07Z",
+      "downloadURL": "https://github.com/yexca/kikoto/releases/download/v0.13.0/kikoto-0.13.0-unsigned.ipa",
+      "localizedDescription": "Kikoto keeps one entry per work, keyed by its DLsite product code, whether its files sit in a local folder, on another disk, in the cache, or on a remote source. It runs on your own server and opens in any browser and in the Android and iOS apps.\n\nKikoto is self-hosted software only and provides no service or content. It is designed solely for DLsite works you have purchased yourself; see the Disclaimer.\n\nFeatures:\n\n• Library: one data directory or a storage pool per disk, search by title, circle, voice actor, tag, or staff, and Manage files to gather a work's scattered copies into one folder.\n\n• Lyrics: LRC, SRT, WebVTT, and ASS per track and language, speech transcription, and AI translation of lyrics, titles, tags, and file names; Kikoto Helper runs both locally.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.yexca.kikoto.png",
       "tintColor": "#db9a9d",
-      "size": 5686023,
+      "size": 5974394,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/yexca/kikoto@main/docs/assets/kikoto-readme-showcase.webp"
       ]
@@ -179271,6 +179409,17 @@
       "size": 99630111
     },
     {
+      "name": "Koloro",
+      "bundleIdentifier": "org.skydomain.foodcamera",
+      "developerName": "",
+      "version": "4.6.0",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Koloro_4.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/org.skydomain.foodcamera.png",
+      "size": 104722944
+    },
+    {
       "name": "Koloro VIP – Koloro++",
       "bundleIdentifier": "me.ipalibrary.kolorovipkoloro",
       "developerName": "BingYan Cai",
@@ -180903,7 +181052,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1rM7oTRFL4TjjUA0l7PK-NYggq4-shKEQ&export=download&confirm=t",
       "localizedDescription": "Ksignlatest",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Ksign_1756494976.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Ksign_1756494976.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -187041,7 +187190,7 @@
       "versionDate": "2025-10-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1GZ9QoQlJpCUMcAqYQ5I4pumC2hrk1_-l&export=download&confirm=t",
       "localizedDescription": "Lightroom 11.00 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Lightroom_1758406854.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Lightroom_1758406854.webp?v=1797500248.0",
       "size": 337599528
     },
     {
@@ -189200,7 +189349,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1A-FNJEpjgZpvTe8ayL29QmmYVbJjVTNi&export=download&confirm=t",
       "localizedDescription": "LingoDeer Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/LingoDeer_1758661839.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/LingoDeer_1758661839.webp?v=1797500248.0",
       "size": 212640727
     },
     {
@@ -189211,7 +189360,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1IRdPClno_UBfomFglCLlSCiv319I-F1P&export=download&confirm=t",
       "localizedDescription": "Lingokids from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Lingokids_1758662311.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Lingokids_1758662311.webp?v=1797500248.0",
       "size": 197876776
     },
     {
@@ -190041,7 +190190,7 @@
       "versionDate": "2026-02-27",
       "downloadURL": "https://drive.usercontent.google.com/download?id=10tu3yqeRr8VDEb2JYTde31BLHM0yl0uo&export=download&confirm=t",
       "localizedDescription": "Litter Beta Run Codex on Phone Natively from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Litter_Beta_Run_Codex_on_Phone_Natively__1772164553.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Litter_Beta_Run_Codex_on_Phone_Natively__1772164553.webp?v=1797500248.0",
       "size": 31457280
     },
     {
@@ -190623,7 +190772,7 @@
       "versionDate": "2025-09-22",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1PMRz1ZHsxUPdaHfnhPUrSagfiqtT1xSP&export=download&confirm=t",
       "localizedDescription": "LiveContainer is a non-App-Store iOS utility release on Moe's App Hub with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/LiveContainer_1758516302.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/LiveContainer_1758516302.webp?v=1797500248.0",
       "size": 143508111
     },
     {
@@ -193273,6 +193422,17 @@
       "size": 112153083
     },
     {
+      "name": "Locket",
+      "bundleIdentifier": "com.locket.Locket",
+      "developerName": "",
+      "version": "2.77.3",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Locket_2.77.3_Gold_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Gold",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.locket.Locket.png",
+      "size": 112059315
+    },
+    {
       "name": "Locket (Gold)",
       "bundleIdentifier": "com.locket.Locket",
       "developerName": "Locket Widget",
@@ -195203,7 +195363,7 @@
       "versionDate": "2025-10-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=17cES1RQWoYAn4uJLA2vHPXlP4vMacsYE&export=download&confirm=t",
       "localizedDescription": "LumaFusion 5.3.3 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/LumaFusion_1761765886.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/LumaFusion_1761765886.webp?v=1797500248.0",
       "size": 245492613
     },
     {
@@ -198410,6 +198570,17 @@
       "size": 68290516
     },
     {
+      "name": "Lyfta",
+      "bundleIdentifier": "com.lyftaios",
+      "developerName": "",
+      "version": "1.176",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Lyfta_1.176_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.lyftaios.png",
+      "size": 90098001
+    },
+    {
       "name": "Lyfta (Hacked)",
       "bundleIdentifier": "com.lyftaios",
       "developerName": "NabzClan",
@@ -199354,7 +199525,7 @@
       "versionDate": "2026-11-04",
       "downloadURL": "https://drive.proton.me/urls/1WC0YBNPWR#GguBYGvUuuAm",
       "localizedDescription": "Madeira 0.2.0 latest Moe Patched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Madeira_0.1.3_Moe_Patched_1791168265896624388.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Madeira_0.1.3_Moe_Patched_1791168265896624388.webp?v=1797500248.0",
       "size": 195664281
     },
     {
@@ -200224,7 +200395,7 @@
       "versionDate": "2026-04-27",
       "downloadURL": "https://drive.usercontent.google.com/download?id=11wJ3_FErTsbFCJ_1AOEpJOlruEdpVdIy&export=download&confirm=t",
       "localizedDescription": "Another Login Fix for X Twitter but Supports Multiple Accounts 9.67 NFB read description for iOS, listed on Moe's App Hu...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Another_Login_Fix_for_X_but_Supports_Multiple_Accounts_9.67_NFB_read_description_1769715272.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Another_Login_Fix_for_X_but_Supports_Multiple_Accounts_9.67_NFB_read_description_1769715272.webp?v=1797500248.0",
       "size": 104857600
     },
     {
@@ -200659,7 +200830,7 @@
       "versionDate": "2026-04-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1aM-fc4icGGi7yVThkncMHN_8RHTet0xT&export=download&confirm=t",
       "localizedDescription": "Manic Emu 1.9.1 JIT FP Fix is an iOS release entry for Manic EMU - Game Emulator on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Manicemu_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Manicemu_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -203491,7 +203662,7 @@
       "versionDate": "2025-12-31",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1cwck_frqNw-RuAls2J7WYNhahxk4d8kt&export=download&confirm=t",
       "localizedDescription": "Review the MeloNX 2.2 JIT Enabled release details, including version 2.2, file size 80 MB, download options, and any source or App Store reference shown on this page.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MeloNX_1756494992.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MeloNX_1756494992.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -211175,13 +211346,13 @@
       "name": "MiruShin",
       "bundleIdentifier": "com.emp0ry.mirushin",
       "developerName": "emp0ry",
-      "version": "3.2.2",
-      "versionDate": "2026-12-16T19:50:11Z",
-      "downloadURL": "https://github.com/emp0ry/MiruShin/releases/download/v3.2.2/MiruShin-ios-v3.2.2.ipa",
+      "version": "3.3.1",
+      "versionDate": "2026-12-17T19:03:27Z",
+      "downloadURL": "https://github.com/emp0ry/MiruShin/releases/download/v3.3.1/MiruShin-ios-v3.3.1.ipa",
       "localizedDescription": "Modern Flutter media app for discovery, AniList tracking, addons, and smooth desktop and mobile playback",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.emp0ry.mirushin.png",
       "tintColor": "#9d56cc",
-      "size": 58849533,
+      "size": 59057999,
       "screenshotURLs": [
         "https://mirushin.emp0ry.com/assets/imgs/mobile_detail.png?v=3.0.0",
         "https://mirushin.emp0ry.com/assets/imgs/mobile_player.png"
@@ -213210,7 +213381,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1tOkgJWRpShgxahQlB2rz5YhgaRZ5XnrL&export=download&confirm=t",
       "localizedDescription": "MoeSports2.2.ipa",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MoeSports_1756496131.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MoeSports_1756496131.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -216683,13 +216854,13 @@
       "name": "Moonfin",
       "bundleIdentifier": "org.moonfin.app",
       "developerName": "Moonfin-Client",
-      "version": "3.1.1",
-      "versionDate": "2026-11-19T17:41:03Z",
-      "downloadURL": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.1.1/Moonfin_iOS_v3.1.1.ipa",
+      "version": "3.2.0",
+      "versionDate": "2026-12-17T19:45:42Z",
+      "downloadURL": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_iOS_v3.2.0.ipa",
       "localizedDescription": "← Back to main Moonfin project.\n\nMoonfin is a media client for Jellyfin, Emby, Plex and Silo servers, built with Flutter. One shared codebase powers phones and tablets, Windows, macOS, and Linux, Android TV, Fire TV, and Apple TV, and the browser. It's made for people who want a modern, customizable experience on every screen they own.\n\nSilo:\n\nSign-in with a password or a code, Home, libraries, search, favorites, watched state, ratings, collections, playback, skip intro and credits, trickplay, household profiles with their PINs, and downloads with offline progress sync all work.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/org.moonfin.app.png",
       "tintColor": "#4c7cc6",
-      "size": 67328352,
+      "size": 73230892,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/Moonfin-Client/Moonfin-Core@main/assets/images/phone/1-home.png",
         "https://cdn.jsdelivr.net/gh/Moonfin-Client/Moonfin-Core@main/assets/images/phone/2-playback.png",
@@ -220423,7 +220594,7 @@
       "versionDate": "2026-02-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1GwdwHcpFlfbFt9yCCT7hXqe-76d9QD45&export=download&confirm=t",
       "localizedDescription": "Review the MovieBox Pro 15.5 release details, including version 15.5, file size 80 MB, download options, and any source or App Store reference shown on this page.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MovieBox_Pro_1756495712.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MovieBox_Pro_1756495712.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -220609,7 +220780,7 @@
       "versionDate": "2026-11-03",
       "downloadURL": "https://drive.usercontent.google.com/download?id=13TmVSwqx1NpAwbC0mRv-BYjc4LHUuN0J&export=download&confirm=t",
       "localizedDescription": "MovieBoxPro 16.3 Moe just patch Patched",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MovieBoxPro_15.6_Moe_1779293726385497186.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MovieBoxPro_15.6_Moe_1779293726385497186.webp?v=1797500248.0",
       "size": 45193625
     },
     {
@@ -220834,7 +221005,7 @@
       "versionDate": "2026-06-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1MDdU9gJeD2dhdMErcDIA7wTJ24_T-_rx&export=download&confirm=t",
       "localizedDescription": "MSGPlusX V1.1 MoePatched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MSGPlusX_V1.1_MoePatched_1781213528326020815.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MSGPlusX_V1.1_MoePatched_1781213528326020815.webp?v=1797500248.0",
       "size": 109471334
     },
     {
@@ -222074,7 +222245,7 @@
       "versionDate": "2025-12-07",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1WqevJ6jyi9ReOPYhq8e5D8buvQ_3H6N6&export=download&confirm=t",
       "localizedDescription": "MUTube Adfree Youtube for Apple TV is an iOS release entry for YouTube on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MUTube_Adfree_Youtube_for_Apple_TV_1765146640.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/MUTube_Adfree_Youtube_for_Apple_TV_1765146640.webp?v=1797500248.0",
       "size": 20971520
     },
     {
@@ -226023,7 +226194,7 @@
       "versionDate": "2026-10-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1j65L5irxkiWfBxm_CR49j8JlECJvuwAh&export=download&confirm=t",
       "localizedDescription": "hold down ask a question under settings for the lead settings",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Nagram_12.9.2.2_Moe_Lead_1.4.4_1790796772215408024.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Nagram_12.9.2.2_Moe_Lead_1.4.4_1790796772215408024.webp?v=1797500248.0",
       "size": 140509184
     },
     {
@@ -226426,7 +226597,7 @@
       "versionDate": "2026-10-27",
       "downloadURL": "https://drive.usercontent.google.com/download?id=18Rw2ZzgbBUm1fn3zZxNDRS88_7qIBexI&export=download&confirm=t",
       "localizedDescription": "Narwhal 2026.8 Pro Moe needs cert for pro to work from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Narwhal_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Narwhal_xlarge.webp?v=1797500248.0",
       "size": 18559795
     },
     {
@@ -227026,13 +227197,13 @@
       "name": "NeoFreeBird",
       "bundleIdentifier": "com.atebits.Tweetie2",
       "developerName": "NeoFreeBird",
-      "version": "12.51",
-      "versionDate": "2026-12-10T22:04:15Z",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.4.2/NeoFreeBird-sideloaded-Twitter_7.4.2_12.51.ipa",
+      "version": "12.53",
+      "versionDate": "2026-12-17T18:54:31Z",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
       "localizedDescription": "NeoFreeBird is a modified Twitter app with classic branding reverts, BHTwitter, and other quality-of-life modifications. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/icon.webp",
       "tintColor": "#1DA1F2",
-      "size": 295337284,
+      "size": 307178053,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline1.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/NeoFreeBird/images/timeline3.webp",
@@ -230666,7 +230837,7 @@
       "versionDate": "2026-02-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1IOJ-V-5oyf6E9nsYXXlHzaoDKaQCKYkc&export=download&confirm=t",
       "localizedDescription": "hold down on ask a question to open tgmenu",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Nicegram_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Nicegram_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -235499,7 +235670,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1BxS95CgF8K5nzLweKhQShgjObqVipo3U&export=download&confirm=t",
       "localizedDescription": "Noteshelf 3 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Noteshelf_3_1758662865.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Noteshelf_3_1758662865.webp?v=1797500248.0",
       "size": 398458880
     },
     {
@@ -237511,6 +237682,17 @@
       "size": 87612524
     },
     {
+      "name": "NutriCoach",
+      "bundleIdentifier": "nutrition.coach",
+      "developerName": "",
+      "version": "2.10.1",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/NutriCoach_2.10.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/nutrition.coach.png",
+      "size": 87650010
+    },
+    {
       "name": "Nuvio",
       "bundleIdentifier": "com.nuvio.media",
       "developerName": "NuvioMedia",
@@ -237569,7 +237751,7 @@
       "versionDate": "2026-11-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=10q8MkDTmXeZxNk16nQqtX9kAVCNLozHz&export=download&confirm=t",
       "localizedDescription": "nuvio 0.6.12 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Nuvio_0.5.4_Moe_Patched_1790613385057390169.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Nuvio_0.5.4_Moe_Patched_1790613385057390169.webp?v=1797500248.0",
       "size": 76546048
     },
     {
@@ -238225,16 +238407,16 @@
       "size": 13056961
     },
     {
-      "name": "Offdesk Dev",
+      "name": "Offdesk",
       "bundleIdentifier": "dev.offdesk.ios",
       "developerName": "zalify",
-      "version": "0.50.4",
-      "versionDate": "2026-12-16T07:47:46Z",
-      "downloadURL": "https://github.com/zalify/ODK/releases/download/v0.50.4/offdesk-0.50.4.ipa",
-      "localizedDescription": "ODK (Offdesk) – vibe code from your phone on the terminal you left at home.",
+      "version": "0.51.0",
+      "versionDate": "2026-12-17T11:43:43Z",
+      "downloadURL": "https://github.com/zalify/Offdesk/releases/download/v0.51.0/offdesk-0.51.0.ipa",
+      "localizedDescription": "Offdesk – vibe code from your phone on the terminal you left at home.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/dev.offdesk.ios.png",
       "tintColor": "#3b82f6",
-      "size": 9718026
+      "size": 10448075
     },
     {
       "name": "Office Design 3D",
@@ -238348,7 +238530,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=199q7gwmzhnBNWF_JP7egM3Ou7MRwHbRU&export=download&confirm=t",
       "localizedDescription": "Offline Music 3.6.9 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Offline_Music_3.6.9_Pro_1758833410.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Offline_Music_3.6.9_Pro_1758833410.webp?v=1797500248.0",
       "size": 107059609
     },
     {
@@ -239804,7 +239986,7 @@
       "versionDate": "2025-12-07",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Dx9-Rammx3cN_HVSLWA9MolaWBjxXg9v&export=download&confirm=t",
       "localizedDescription": "OldOS is a non-App-Store iOS release entry on Moe's App Hub with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/OldOS_1765068916.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/OldOS_1765068916.webp?v=1797500248.0",
       "size": 113246208
     },
     {
@@ -240837,7 +241019,7 @@
       "versionDate": "2025-10-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1h7LZ-3vrupbtEdFT78XSVAkZ53s5FGay&export=download&confirm=t",
       "localizedDescription": "Omni 1.2 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Omni_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Omni_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -240946,7 +241128,7 @@
       "versionDate": "2025-11-03",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1rhyHBpFr4FJQ1j1uIvzsVTgq9chDcJkI&export=download&confirm=t",
       "localizedDescription": "One4Wall 3.2.03 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/One4Wall_3.2.03_Pro_Moe_1762195646.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/One4Wall_3.2.03_Pro_Moe_1762195646.webp?v=1797500248.0",
       "size": 89128960
     },
     {
@@ -241488,13 +241670,13 @@
       "name": "Opaline",
       "bundleIdentifier": "com.verback.YTLite",
       "developerName": "verback2308",
-      "version": "1.12.0",
-      "versionDate": "2026-09-10T02:02:27Z",
-      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.12.0/Opaline_1.12.0.ipa",
+      "version": "1.13.0",
+      "versionDate": "2026-12-17T15:44:58Z",
+      "downloadURL": "https://github.com/verback2308/Opaline/releases/download/1.13.0/Opaline_1.13.0.ipa",
       "localizedDescription": "A lightweight YouTube client with SponsorBlock, Return YouTube Dislike, and up to 1080p playback. No ads, no tracking, no dependencies.",
       "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/icon.webp",
       "tintColor": "#FF0000",
-      "size": 6685919,
+      "size": 6760457,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/home.webp",
         "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Opaline/images/player.webp",
@@ -244957,6 +245139,17 @@
       "localizedDescription": "Injected with Pro",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
       "size": 237658104
+    },
+    {
+      "name": "Overdrop",
+      "bundleIdentifier": "com.weather.overdrop",
+      "developerName": "",
+      "version": "2.6.0",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Pro",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+      "size": 237709804
     },
     {
       "name": "OVF Editor",
@@ -248608,7 +248801,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=15x90TvjZ2s8NmMwsU0UiXiHadStKL9Ww&export=download&confirm=t",
       "localizedDescription": "PDF Expert 7.26.4 Moe Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Pdfexpert_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Pdfexpert_xlarge.webp?v=1797500248.0",
       "size": 188114534
     },
     {
@@ -251911,7 +252104,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1E_pfcygExoFFZ_DK4kpD5kfjeoFc4k_9&export=download&confirm=t",
       "localizedDescription": "Pedometer from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Pedometer_1758662993.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Pedometer_1758662993.webp?v=1797500248.0",
       "size": 115165102
     },
     {
@@ -253989,7 +254182,7 @@
       "versionDate": "2025-11-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1ZEKUfdNx0fXcz32sZqbEnIfOsACr15Aq&export=download&confirm=t",
       "localizedDescription": "Phocus 3.0.7 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Phocus_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Phocus_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -255814,7 +256007,7 @@
       "versionDate": "2026-02-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1TpjunnYoIVszExrEYmulpg1U8YEkExfB&export=download&confirm=t",
       "localizedDescription": "Photoleap 2.120 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Photoleap_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Photoleap_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -258733,7 +258926,7 @@
       "versionDate": "2026-08-10",
       "downloadURL": "https://drive.usercontent.google.com/download?id=191qG0YhgLB-fqBpeALjc37WT2zkEhM6B&export=download&confirm=t",
       "localizedDescription": "Photoroom 2026.33.01 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Photoroom_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Photoroom_xlarge.webp?v=1797500248.0",
       "size": 252182528
     },
     {
@@ -262917,7 +263110,7 @@
       "versionDate": "2026-08-10",
       "downloadURL": "https://drive.usercontent.google.com/download?id=18N6OS2sMh0iV5fHM04OCqZS7MOS9uc3m&export=download&confirm=t",
       "localizedDescription": "Picsart Pro 30.5.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/PicsArt_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/PicsArt_xlarge.webp?v=1797500248.0",
       "size": 113141350
     },
     {
@@ -266111,6 +266304,24 @@
         "https://delvek.net/img/!/pikalabs2.png",
         "https://delvek.net/img/!/pikalabs3.png",
         "https://delvek.net/img/!/pikalabs4.png"
+      ]
+    },
+    {
+      "name": "Pikapika",
+      "bundleIdentifier": "opensource.pikapika",
+      "developerName": "ComicSparks",
+      "version": "1.8.31",
+      "versionDate": "2026-12-14T20:47:41Z",
+      "downloadURL": "https://github.com/ComicSparks/pikapika/releases/download/v1.8.31/pikapika-v1.8.31-ios_nosign-flutter_3.38.4.ipa",
+      "localizedDescription": "An easy-to-use, ad-free client for browsing Bika (哔咔) comics on Windows, macOS, Linux, Android, and iOS. It supports downloads, offline reading, and transferring downloads between devices.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/icon.webp",
+      "tintColor": "#F080A0",
+      "size": 22234580,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/categories_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/comic_list.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/download_list_screen.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pikapika/images/reader.webp"
       ]
     },
     {
@@ -270479,7 +270690,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kjpE-kd6UTpyp8P2jHKFNSz_3swp-0Ul&export=download&confirm=t",
       "localizedDescription": "Plane Finder from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Plane_Finder_1758660789.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Plane_Finder_1758660789.webp?v=1797500248.0",
       "size": 332094504
     },
     {
@@ -272494,7 +272705,7 @@
       "versionDate": "2026-11-04",
       "downloadURL": "https://drive.proton.me/urls/RJKRKYYFF4#zJZAacqg2xsm",
       "localizedDescription": "Playport 0.5.0 Moe Just Patch from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Playport_0.5.0_Moe_Just_Patch_1793817157140466407.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Playport_0.5.0_Moe_Just_Patch_1793817157140466407.webp?v=1797500248.0",
       "size": 423100416
     },
     {
@@ -272730,7 +272941,7 @@
       "versionDate": "2025-10-07",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1FJvu3v9LV4aTu7nUM6zvBRQlMfJK4isj&export=download&confirm=t",
       "localizedDescription": "PocketMath 1.10.4 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/PocketMath_-_AI_Math_Solver_1759872513.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/PocketMath_-_AI_Math_Solver_1759872513.webp?v=1797500248.0",
       "size": 50887393
     },
     {
@@ -273501,7 +273712,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1a4TAos90gJ5Nc2fYOav-_Q4SMiwz3Rfa&export=download&confirm=t",
       "localizedDescription": "Polarr from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Polarr_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Polarr_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -274501,7 +274712,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Tc5LsCj5gPESqYqORIBGeUvNO9oTi5I5&export=download&confirm=t",
       "localizedDescription": "Postbox from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Postbox_1756497031.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Postbox_1756497031.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -276086,7 +276297,7 @@
       "versionDate": "2026-01-18",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Cf1MEajVKJ6kYfdlK65htUW__m-ZuMF4&export=download&confirm=t",
       "localizedDescription": "Premade OLD Font Twitter Example Json is a non-App-Store resource entry on Moe's App Hub with file size and setup details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Premade_OLD_Font_Twitter_Example_Json_or_just_read_the_BLOG_For_DIY_1768769212.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Premade_OLD_Font_Twitter_Example_Json_or_just_read_the_BLOG_For_DIY_1768769212.webp?v=1797500248.0",
       "size": 1048576
     },
     {
@@ -277933,7 +278144,7 @@
       "versionDate": "2025-10-18",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1X4lSEylwqgKGA2BlvohxNDASCoTKgctX&export=download&confirm=t",
       "localizedDescription": "Pro Camera 26.0.2 IAP Unlocked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Pro_Camera_26.0.2_IAP_Unlocked_1760825142.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Pro_Camera_26.0.2_IAP_Unlocked_1760825142.webp?v=1797500248.0",
       "size": 99614720
     },
     {
@@ -279596,6 +279807,17 @@
       "size": 271117548
     },
     {
+      "name": "ProCCD",
+      "bundleIdentifier": "com.yengshine.proccd",
+      "developerName": "",
+      "version": "7.4",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/ProCCD_7.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.yengshine.proccd.png",
+      "size": 306437191
+    },
+    {
       "name": "ProCCD VIP – ProCCD++",
       "bundleIdentifier": "me.ipalibrary.proccdvipproccd",
       "developerName": "秉妍 蔡",
@@ -281043,7 +281265,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1gxDPoPkg3umDL5P9AF5qoHRzv6lMhytS&export=download&confirm=t",
       "localizedDescription": "Smart uploaded app: Proshotv9.5.6Promoepatched",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Proshotv9.5.6Promoepatched_1756496394.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Proshotv9.5.6Promoepatched_1756496394.webp?v=1797500248.0",
       "size": 8954839
     },
     {
@@ -287381,13 +287603,13 @@
       "name": "ReadiLeaf",
       "bundleIdentifier": "io.github.possiblypengu.readileaf",
       "developerName": "PossiblyPengu",
-      "version": "2.20.523",
-      "versionDate": "2026-12-17T03:11:36Z",
-      "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.523/ReadiLeaf.ipa",
+      "version": "2.20.538",
+      "versionDate": "2026-12-17T16:31:45Z",
+      "downloadURL": "https://github.com/PossiblyPengu/ReadiLeaf/releases/download/v2.20.538/ReadiLeaf.ipa",
       "localizedDescription": "ReadiLeaf:\n\nAn e-reader and audiobook player for iOS, linked to BookMaster. Everything runs on the device — books, covers, positions and the library live in the app.\n\nThe iOS app:\n\nA native SwiftUI app (iOS 17+) built on the Readium toolkit. The Xcode project is at the top of this repository.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.possiblypengu.readileaf.png",
-      "tintColor": "#218431",
-      "size": 32121500
+      "tintColor": "#307d28",
+      "size": 32088918
     },
     {
       "name": "Ready",
@@ -287600,7 +287822,7 @@
       "versionDate": "2026-02-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=16ymDsKbUvIR_TGhpl1DfSUM481Eplq-A&export=download&confirm=t",
       "localizedDescription": "Red Dead Redemption 2 Kamo Hacks is a non-App-Store release entry on Moe's App Hub with version, file size, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Red_Dead_Redemption_2_Kamo_Hacks__1772060639.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Red_Dead_Redemption_2_Kamo_Hacks__1772060639.webp?v=1797500248.0",
       "size": 2469606195
     },
     {
@@ -287664,7 +287886,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14H61VqfQp6UMJsEtSQPp8O-prIkMTjY2&export=download&confirm=t",
       "localizedDescription": "Hold down with 3 fingers to open moemod menu",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Moes_Reddit_2026.03.0__1769231115.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Moes_Reddit_2026.03.0__1769231115.webp?v=1797500248.0",
       "size": 151414374
     },
     {
@@ -290096,7 +290318,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Ye09zpU_GTn6EZxfVVjnqpJJu9MAQT9-&export=download&confirm=t",
       "localizedDescription": "Regitela 1.0.0 Moe Just Patch from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Regitela_1.0.0_Moe_Just_Patch_1794433252080534900.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Regitela_1.0.0_Moe_Just_Patch_1794433252080534900.webp?v=1797500248.0",
       "size": 3670016
     },
     {
@@ -290721,7 +290943,7 @@
       "versionDate": "2026-04-02",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1WYO9dxpVocffaQNKHuPHOjlUtRkdB9VG&export=download&confirm=t",
       "localizedDescription": "Remodex 1.3 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Remodex_1.3_Pro_1775161343511666914.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Remodex_1.3_Pro_1775161343511666914.webp?v=1797500248.0",
       "size": 0
     },
     {
@@ -290732,7 +290954,7 @@
       "versionDate": "2026-05-19",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1c5MTNRDEtjhaw6XYF2IqQcYdHDinQgrB&export=download&confirm=t",
       "localizedDescription": "Remodex 1.6 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Remodex_1.6_1779210586510278348.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Remodex_1.6_1779210586510278348.webp?v=1797500248.0",
       "size": 37014732
     },
     {
@@ -291305,7 +291527,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=15kzin-8fQE1J9Io6rrCh8yapTUe6hWDF&export=download&confirm=t",
       "localizedDescription": "Renovate AI from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Renovate_AI_1758663007.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Renovate_AI_1758663007.webp?v=1797500248.0",
       "size": 125829120
     },
     {
@@ -294537,13 +294759,13 @@
       "name": "Reticulum",
       "bundleIdentifier": "io.github.thatsfguy.reticulum.ios",
       "developerName": "thatSFguy",
-      "version": "1.0.121",
-      "versionDate": "2026-12-15",
-      "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.121/Reticulum-iOS-1.0.121-unsigned.ipa",
+      "version": "1.0.124",
+      "versionDate": "2026-12-17",
+      "downloadURL": "https://github.com/thatSFguy/reticulum-mobile-app/releases/download/ios-v1.0.124/Reticulum-iOS-1.0.124-unsigned.ipa",
       "localizedDescription": "Native iOS client for the Reticulum mesh network — end-to-end encrypted LXMF messaging over LoRa radio or the internet, NomadNet page browsing, and Reticulum Relay Chat rooms. No servers, no accounts, no phone number, no tracking.\n\nThis is an unsigned build: AltStore / SideStore re-signs it locally with your free Apple ID before installing.",
       "iconURL": "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/fastlane/metadata/android/en-US/images/icon.png",
       "tintColor": "5eb0ff",
-      "size": 4097342,
+      "size": 4131353,
       "screenshotURLs": [
         "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/messages.jpeg",
         "https://raw.githubusercontent.com/thatSFguy/reticulum-mobile-app/master/iosApp/screenshots/nomad%20browser.png",
@@ -301895,7 +302117,7 @@
       "versionDate": "2026-02-26",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1UlsisRN-nc-OF-Z_HIgyQ5Oui10azZSS&export=download&confirm=t",
       "localizedDescription": "Satella Elite 2026 is a non-App-Store utility release on Moe's App Hub with version, file size, and usage details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Satella_Elite_2026_Hold_with_2_fingers_to_open_Menu_1772074753.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Satella_Elite_2026_Hold_with_2_fingers_to_open_Menu_1772074753.webp?v=1797500248.0",
       "size": 1048576
     },
     {
@@ -308169,13 +308391,13 @@
       "name": "SealSkin",
       "bundleIdentifier": "io.linuxserver.sealskinisolation",
       "developerName": "selkies-project",
-      "version": "310c351",
-      "versionDate": "2026-12-17T05:25:36Z",
-      "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/310c351/sealskin-v0.5.3.ipa",
-      "localizedDescription": "SealSkin runs desktop applications in isolated containers on a server you control and streams them to any browser or phone. A browser extension turns every link, file, download, and text selection into something you open remotely instead of locally, so nothing from the web ever runs on the device in front of you. With nothing installed, the server's own web app does the same from any browser. It is built on Selkies and the LinuxServer.io application images.\n\nRead the documentation or visit sealskin.app.\n\nClients:\n\ncarries the extension zips, the APK, the IPA, and the server wheel.\n\nServer:\n\nThe server ships as the.",
+      "version": "454e997",
+      "versionDate": "2026-12-17T15:56:48Z",
+      "downloadURL": "https://github.com/selkies-project/sealskin/releases/download/454e997/sealskin-v0.5.3.ipa",
+      "localizedDescription": "SealSkin runs desktop applications in isolated containers on a server you control and streams them to any browser or phone. A browser extension turns every link, file, download, and text selection into something you open remotely instead of locally, so nothing from the web ever runs on the device in front of you. With nothing installed, the server's own web app does the same from any browser. It is built on Selkies and the LinuxServer.io application images.\n\nRead the documentation or visit sealskin.app.\n\nClients:\n\ncarries the extension zips, the APK, the IPA, and the server as a static executable for Linux on x86_64 and ARM64.\n\nServer:\n\nThe server ships as the.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.linuxserver.sealskinisolation.png",
       "tintColor": "#a64b99",
-      "size": 1770421
+      "size": 1770432
     },
     {
       "name": "Seanime",
@@ -308448,6 +308670,26 @@
       ]
     },
     {
+      "name": "ServerBox",
+      "bundleIdentifier": "com.lollipopkit.toolbox",
+      "developerName": "lollipopkit",
+      "version": "1.0.2129",
+      "versionDate": "2026-12-16T15:39:08Z",
+      "downloadURL": "https://github.com/lollipopkit/ServerBox/releases/download/v1.0.2129/ServerBox_v1.0.2129_NoSign.ipa",
+      "localizedDescription": "A cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It brings live metrics, SSH/Mosh terminals, file management, containers, virtualization, remote desktop, and an AI Agent together in one app.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/icon.webp",
+      "tintColor": "#E06060",
+      "size": 63395874,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/agent.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/container.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/files.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/home.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/remote-desktop.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ServerBox/images/terminal.webp"
+      ]
+    },
+    {
       "name": "Session",
       "bundleIdentifier": "com.loki-project.loki-messenger",
       "developerName": "session-foundation",
@@ -308554,7 +308796,7 @@
       "versionDate": "2025-10-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1TrovqTMih6gVFFR-ZfsnL-8AaTt3UGyz&export=download&confirm=t",
       "localizedDescription": "Shadow Rocket 2.2.72 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Shadow_Rocket_2.2.72_Pro_Moe_1759776437.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Shadow_Rocket_2.2.72_Pro_Moe_1759776437.webp?v=1797500248.0",
       "size": 96217333
     },
     {
@@ -310114,7 +310356,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1k0ozqRgFuMqjzeXmmdQbYjP3WZ1xMnAd&export=download&confirm=t",
       "localizedDescription": "Shapr3D from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Shapr3D_1758662225.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Shapr3D_1758662225.webp?v=1797500248.0",
       "size": 681574400
     },
     {
@@ -318852,7 +319094,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1VUPK5t0TBTteC_cCw0teX7VfMlI4EIvq&export=download&confirm=t",
       "localizedDescription": "Six Pack Abs - Abs Workout from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Six_Pack_Abs___Abs_Workout_1758663042.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Six_Pack_Abs___Abs_Workout_1758663042.webp?v=1797500248.0",
       "size": 83644907
     },
     {
@@ -324172,7 +324414,7 @@
       "versionDate": "2026-10-28",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1BE4d6rz14S7H20HU4GCaMe2RjfyvmX2t&export=download&confirm=t",
       "localizedDescription": "SmartTube youtube client for ios Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SmartTube_youtube_client_for_ios_Moe_1793213011260584991.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SmartTube_youtube_client_for_ios_Moe_1793213011260584991.webp?v=1797500248.0",
       "size": 5872025
     },
     {
@@ -328960,7 +329202,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=13pNW4JuESU1bb-bs4TCKNw45BecIc0Kl&export=download&confirm=t",
       "localizedDescription": "SnapEdit from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SnapEdit_1758660876.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SnapEdit_1758660876.webp?v=1797500248.0",
       "size": 218177208
     },
     {
@@ -329038,7 +329280,7 @@
       "versionDate": "2026-10-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14eMXnd86HJEs7-TFsqGCN1UWhUSQCZ-W&export=download&confirm=t",
       "localizedDescription": "Snappier IPTV 5.7.2 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Snappier%20IPTV_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Snappier%20IPTV_xlarge.webp?v=1797500248.0",
       "size": 96678707
     },
     {
@@ -332281,7 +332523,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1qQ_8UhSDBpaSFoaOr0-vF-iccQscMN56&export=download&confirm=t",
       "localizedDescription": "SNOW Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SNOW_Pro_1758660766.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SNOW_Pro_1758660766.webp?v=1797500248.0",
       "size": 254772510
     },
     {
@@ -333320,6 +333562,17 @@
       "localizedDescription": "Injected with Subscription Unlocked",
       "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png",
       "size": 182206025
+    },
+    {
+      "name": "SODA",
+      "bundleIdentifier": "com.snowcorp.soda",
+      "developerName": "",
+      "version": "10.6.0",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/SODA_10.6.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.snowcorp.soda.png",
+      "size": 195454462
     },
     {
       "name": "Sofa",
@@ -335237,7 +335490,7 @@
       "versionDate": "2026-03-19",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1q3GJFeXi82xaa8HLOwtUTiYANBgSKYjj&export=download&confirm=t",
       "localizedDescription": "Soundcloud 8.52.1 Adfree is an iOS release entry for SoundCloud: The Music You Love on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/SoundCloud_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/SoundCloud_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -335248,7 +335501,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1VArN00KSfXrtOFXrAee_NkiDgpk86Mc2&export=download&confirm=t",
       "localizedDescription": "SoundCloud 8.86.0 Nexa vaxmg B5 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SoundCloud_8.64.0_Moe_Nexa_by_VagMG_1781213528326292936.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/SoundCloud_8.64.0_Moe_Nexa_by_VagMG_1781213528326292936.webp?v=1797500248.0",
       "size": 215167795
     },
     {
@@ -335259,7 +335512,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Tkr_Egtlvcq58ITFA8KN0vd9BbgFFGAu&export=download&confirm=t",
       "localizedDescription": "Soundcloud GO Unlocked 8.86.0 Pro VAXMG from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Soundcloud_GO%2B_Unlocked_8.33.0_Pro_1759246108.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Soundcloud_GO%2B_Unlocked_8.33.0_Pro_1759246108.webp?v=1797500248.0",
       "size": 205206323
     },
     {
@@ -337355,7 +337608,7 @@
       "versionDate": "2025-10-18",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1zJkZRDQ6rq-D36abpRbGswDTRxncHhF1&export=download&confirm=t",
       "localizedDescription": "Spatial Camera 1.6.5 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Spatial_Camera_1.6.5_1760825244.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Spatial_Camera_1.6.5_1760825244.webp?v=1797500248.0",
       "size": 251238809
     },
     {
@@ -339426,13 +339679,13 @@
       "name": "Spitify",
       "bundleIdentifier": "com.calebtrueman.spitify",
       "developerName": "calebtrueman",
-      "version": "1.0.26",
-      "versionDate": "2026-10-07T18:32:42Z",
-      "downloadURL": "https://github.com/calebtrueman/spitify/releases/download/v1.0.26/Spitify-1.0.26-unsigned.ipa",
-      "localizedDescription": "Spitify:\n\nMusic, podcasts and audiobooks for Android and iPhone. Play your own files, find online music, stream it, or download it for offline listening. Listen on your phone or through your car’s playback controls. No Spitify account. Recommendations are learned on your device.\n\nAndroid: Kotlin · Jetpack Compose · Media3 | iPhone: SwiftUI · AVFoundation · iOS 17+.\n\niPhone:\n\nCurrent iPhone simulator captures. Player screens use a generated test song; the album page shows an online search result.\n\nAndroid:\n\nScreenshots are from the Galaxy Z Fold8 emulator profile included in this repo, using generated test music.\n\n🎵 Your music, Spotify-style:\n\n• Home with quick picks, generated playlists, Jump back in, Recently added and top artists.",
+      "version": "1.0.27",
+      "versionDate": "2026-12-17T15:38:11Z",
+      "downloadURL": "https://github.com/calebtrueman/spitify/releases/download/v1.0.27/Spitify-1.0.27-unsigned.ipa",
+      "localizedDescription": "Spitify:\n\nMusic, podcasts and audiobooks for Android and iPhone. Play your own music files, podcasts and audiobooks. Listen on your phone or through your car’s playback controls. No Spitify account. Recommendations are learned on your device.\n\nAndroid: Kotlin · Jetpack Compose · Media3 | iPhone: SwiftUI · AVFoundation · iOS 17+.\n\niPhone:\n\nCurrent iPhone simulator captures. Player screens use a generated test song; the album page shows an online search result.\n\nAndroid:\n\nScreenshots are from the Galaxy Z Fold8 emulator profile included in this repo, using generated test music.\n\n🎵 Your music, Spotify-style:\n\n• Home with quick picks, generated playlists, Jump back in, Recently added and top artists.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.calebtrueman.spitify.png",
       "tintColor": "#38c560",
-      "size": 120692065,
+      "size": 120355519,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/calebtrueman/spitify@main/docs/screenshots/ios-album.png",
         "https://cdn.jsdelivr.net/gh/calebtrueman/spitify@main/docs/screenshots/ios-player.png",
@@ -342129,7 +342382,7 @@
       "versionDate": "2026-10-08",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Aoovz67FwnM_D03CVbXPeKHeUEQQv-90&export=download&confirm=t",
       "localizedDescription": "Spotify 9.1.90 Moe Vitrine 1.0 B 7 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Spotify_9.1.90_Moe_Vitrine_1.0_B_7_1791483606669148527.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Spotify_9.1.90_Moe_Vitrine_1.0_B_7_1791483606669148527.webp?v=1797500248.0",
       "size": 145122918
     },
     {
@@ -342140,7 +342393,7 @@
       "versionDate": "2026-11-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14cEOgWHVxzIleTH9eZRq_hg2FfbkY62X&export=download&confirm=t",
       "localizedDescription": "Spotify 9.2.0 Liquid Glass Edition Vitrine 1.0B16 and Pixie download from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Spotify_9.1.82_Liquid_Glass_Edition_Moe_Eevee_Revived_by_jaydenjcp_Pro_and_also_spoti.pw_1789672811250693444.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Spotify_9.1.82_Liquid_Glass_Edition_Moe_Eevee_Revived_by_jaydenjcp_Pro_and_also_spoti.pw_1789672811250693444.webp?v=1797500248.0",
       "size": 152358092
     },
     {
@@ -342151,7 +342404,7 @@
       "versionDate": "2026-11-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Ygk0UlxUeXY1FDFNNpUxmDQI4qfPG26x&export=download&confirm=t",
       "localizedDescription": "Spotify 9.2.0 Moe Eevee Revived by jaydenjcp Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Spotify_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Spotify_xlarge.webp?v=1797500248.0",
       "size": 158439833
     },
     {
@@ -347792,7 +348045,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1N2d_mIRF8aQoWSkLLQFRKnB_8VZ9__Uo&export=download&confirm=t",
       "localizedDescription": "Stik Debug 2.2.2 is a non-App-Store debug release on Moe's App Hub with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/StikDebug_1758407170.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/StikDebug_1758407170.webp?v=1797500248.0",
       "size": 40317747
     },
     {
@@ -349414,7 +349667,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1AtgWFHJtydIysBl836Q9rQOn-pZANjLo&export=download&confirm=t",
       "localizedDescription": "Stndrd Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Stndrd_Pro_1758661122.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Stndrd_Pro_1758661122.webp?v=1797500248.0",
       "size": 187233730
     },
     {
@@ -350503,7 +350756,7 @@
       "versionDate": "2026-11-03",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1J81Hw_aV-F8AL9V2rtVlvQGFQJ744UBS&export=download&confirm=t",
       "localizedDescription": "Stremio 2.1.1 Beta 25 Latest possible ipa from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Stremio_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Stremio_xlarge.webp?v=1797500248.0",
       "size": 90596966
     },
     {
@@ -350549,21 +350802,6 @@
       "size": 77175193,
       "screenshotURLs": [
         "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.6/Stremio-2.0.6-0.png"
-      ]
-    },
-    {
-      "name": "Stremio-2.0.7",
-      "bundleIdentifier": "com.stremio.pal",
-      "developerName": "Stremio-2.0.7 x CyPwn",
-      "version": "2.0.7",
-      "versionDate": "2026-08-28",
-      "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
-      "localizedDescription": "",
-      "iconURL": "https://ipa.cypwn.xyz/serve/icons/Stremio-2.0.7.png",
-      "tintColor": "FFC300",
-      "size": 79974891,
-      "screenshotURLs": [
-        "https://ipa.cypwn.xyz/serve/screenshots/Stremio-2.0.7/Stremio-2.0.7-0.png"
       ]
     },
     {
@@ -354584,7 +354822,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1v_kPAwGuE-UTbmNw0Yxt2-Vf59z6ZqzB&export=download&confirm=t",
       "localizedDescription": "superagent from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/superagent_1758662904.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/superagent_1758662904.webp?v=1797500248.0",
       "size": 64309166
     },
     {
@@ -355776,7 +356014,7 @@
       "versionDate": "2025-11-28",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1_RpFqQUF2mRAGaasDg2UG808s95jfAVw&export=download&confirm=t",
       "localizedDescription": "Swiftgram Crack Files 1.1-7 sourced from (https://jailrepo.initnil.com/) is an iOS release entry for Swiftgram: Telegram mod client on Moe's App Hub, with version, file size, icon,...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_Crack_Files_sourced_from__1763748503.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_Crack_Files_sourced_from__1763748503.webp?v=1797500248.0",
       "size": 153165496
     },
     {
@@ -355787,7 +356025,7 @@
       "versionDate": "2026-09-28",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1vffoLFPsq9-eHrsILQHTskgRqkklW6JI&export=download&confirm=t",
       "localizedDescription": "hold down ask a question to open tgmenu",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_12.1.1_TG_Extra_1.5_Liquid_Glass_Beta_1760679599.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_12.1.1_TG_Extra_1.5_Liquid_Glass_Beta_1760679599.webp?v=1797500248.0",
       "size": 87765811
     },
     {
@@ -355798,7 +356036,7 @@
       "versionDate": "2026-10-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1rY4-c1v9TOvczakZ4GBi8EoB4pCTuGlc&export=download&confirm=t",
       "localizedDescription": "hold down \"ask a question\" under settings",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_12.3_TG_Extra_1.7.1_Cracked_Latest_Alternate_patch_1768418940.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_12.3_TG_Extra_1.7.1_Cracked_Latest_Alternate_patch_1768418940.webp?v=1797500248.0",
       "size": 90596966
     },
     {
@@ -355809,7 +356047,7 @@
       "versionDate": "2026-11-03",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1-yke4pxrTb4hrCea1pnRTGaKEUkfgQoJ&export=download&confirm=t",
       "localizedDescription": "Hold Down ask a question under swiftgram settings yes includes SG Pro!",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_Pro_12.6.2_With_Lead_1.3.4_Moe_1778444482801089470.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Swiftgram_Pro_12.6.2_With_Lead_1.3.4_Moe_1778444482801089470.webp?v=1797500248.0",
       "size": 90492108
     },
     {
@@ -357769,7 +358007,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1tFKdth_pTe6wG2LyYKsbXBIo5Fn4jiiD&export=download&confirm=t",
       "localizedDescription": "Syfer from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Syfer_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Syfer_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -357851,13 +358089,13 @@
       "name": "Synkplay",
       "bundleIdentifier": "com.yuroyami.syncplay.iosApp",
       "developerName": "yuroyami",
-      "version": "0.27.0",
-      "versionDate": "2026-11-24T06:35:35Z",
-      "downloadURL": "https://github.com/yuroyami/syncplay-mobile/releases/download/v0.27.0/synkplay-0.27.0-ios.ipa",
+      "version": "0.28.0",
+      "versionDate": "2026-12-17T18:03:32Z",
+      "downloadURL": "https://github.com/yuroyami/syncplay-mobile/releases/download/v0.28.0/synkplay-0.28.0-ios.ipa",
       "localizedDescription": "📱 Syncplay Mobile (now Synkplay) is a Syncplay client app for Android and iOS. Watch stuff in sync with your friends. Compatible with the official Syncplay for PC. Fully written in Kotlin and Compose multiplatform.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.yuroyami.syncplay.iosApp.png",
       "tintColor": "#bc68cd",
-      "size": 88719408
+      "size": 93165725
     },
     {
       "name": "System Status Pro - HW Monitor",
@@ -363266,7 +363504,7 @@
       "versionDate": "2026-10-22",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Zc0wD9pqJX6gkYcWiVFlwnWlM7UwiRPU&export=download&confirm=t",
       "localizedDescription": "Textastic 10.9.10 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Textastic_1757227391.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Textastic_1757227391.webp?v=1797500248.0",
       "size": 12897484
     },
     {
@@ -363350,7 +363588,7 @@
       "versionDate": "2025-09-22",
       "downloadURL": "https://drive.usercontent.google.com/download?id=12Mgs7jBpqVnIYscgSB61OgPL_qUUl6Nt&export=download&confirm=t",
       "localizedDescription": "TFLinks is a non-App-Store iOS utility release on Moe's App Hub with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TFLinks_1758516385.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TFLinks_1758516385.webp?v=1797500248.0",
       "size": 111998402
     },
     {
@@ -364741,7 +364979,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=15n0-wMjsI7_N-8ag1r9EGIFXTSrRX-VM&export=download&confirm=t",
       "localizedDescription": "Theostipsv1.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Theostipsv1.0_1756497003.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Theostipsv1.0_1756497003.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -368328,7 +368566,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kaZZk9ECrlp3LTgVqHobgLFFqhiD2mTk&export=download&confirm=t",
       "localizedDescription": "Threads 455.0 Moe ThreadsPulse 1.24.3 New Tweak from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Threads_455.0_Moe_ThreadsPulse_1.24.3_New_Tweak_1794433252080673181.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Threads_455.0_Moe_ThreadsPulse_1.24.3_New_Tweak_1794433252080673181.webp?v=1797500248.0",
       "size": 123207680
     },
     {
@@ -368339,7 +368577,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1vo-RYIJfW_lpCUl7HCLWMX_NJMhVLcwx&export=download&confirm=t",
       "localizedDescription": "Threads Saver 455.0.0 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Threads_1758661682.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Threads_1758661682.webp?v=1797500248.0",
       "size": 123102822
     },
     {
@@ -368397,7 +368635,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1LmJt8_XIKoNsJwHp4-YXzDqeALYYFP4A&export=download&confirm=t",
       "localizedDescription": "Thunder Vpn 10 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Thunder_Vpn_10_1756496852.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Thunder_Vpn_10_1756496852.webp?v=1797500248.0",
       "size": 57671680
     },
     {
@@ -371930,7 +372168,7 @@
       "versionDate": "2026-01-27",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1uIjF1yQ0sZDv7F_AwBlGnS6t9uMAulJW&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Open Moe Multi by holding the Profile button or name, tapping the battery icon in Profile, or us...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.3.0_MoeMulti_3.3.0_with_working_RX_flags_1764534729.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.3.0_MoeMulti_3.3.0_with_working_RX_flags_1764534729.webp?v=1797500248.0",
       "size": 398458880
     },
     {
@@ -371941,7 +372179,7 @@
       "versionDate": "2025-11-30",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1KTHmQVF77phDpXaLXP4qNa7u_qBSQOgj&export=download&confirm=t",
       "localizedDescription": "Tiktok 41.3.0 RX 1.5.4 Last Tiktok Version with Comment Flags Working is an iOS release entry for TikTok - Videos, Shop & LIVE on Moe's App Hub, with version, file size, icon, and ...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.3.0_RX_1.4.5_Last_Tiktok_Version_with_Comment_Flags_Working_1762895401.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.3.0_RX_1.4.5_Last_Tiktok_Version_with_Comment_Flags_Working_1762895401.webp?v=1797500248.0",
       "size": 398458880
     },
     {
@@ -371952,7 +372190,7 @@
       "versionDate": "2026-02-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1QAoXJ4UMqUIK9O9wV5p-_nimNDFvsXJm&export=download&confirm=t",
       "localizedDescription": "Tiktok 43.8.0 EOS Beta 10 Moe is an iOS release entry for TikTok - Videos, Shop & LIVE on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_EOS_Beta10_Moe_Patched_1757106678.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_EOS_Beta10_Moe_Patched_1757106678.webp?v=1797500248.0",
       "size": 398458880
     },
     {
@@ -371963,7 +372201,7 @@
       "versionDate": "2026-02-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1acmGCxrNask-Lbj2IsHhjspgkqhZ_-59&export=download&confirm=t",
       "localizedDescription": "Tiktok 43.9.0 DL 2.1.4 Moe is an iOS release entry for TikTok - Videos, Shop & LIVE on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_DL2.1.3_Moe_Patched_1757106738.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_DL2.1.3_Moe_Patched_1757106738.webp?v=1797500248.0",
       "size": 398458880
     },
     {
@@ -371974,7 +372212,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1GdAc-RFcm6VZb-nXjKiniSSxNnAWvZeR&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_AC2.1_Moe_Patched_1757106556.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_AC2.1_Moe_Patched_1757106556.webp?v=1797500248.0",
       "size": 530369740
     },
     {
@@ -371985,7 +372223,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Ke7QKWJNq7GmH78hmlCpnNa1YFHNiNHA&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_43.1.0_DL_2.1.4_Cracked_1767499171.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_43.1.0_DL_2.1.4_Cracked_1767499171.webp?v=1797500248.0",
       "size": 529950310
     },
     {
@@ -371996,7 +372234,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=10fO9tCJpEJksUQi9VA0yTrYbERHNvMZE&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_43.4.0_EOS1.0B10_Cracked_1768239458.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_43.4.0_EOS1.0B10_Cracked_1768239458.webp?v=1797500248.0",
       "size": 532152320
     },
     {
@@ -372007,7 +372245,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1RjKvTHTrqaTaabNsPSimk4XeJa3JlP9F&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_43.1.0_LRD_3.12_Cracked_1767499111.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_43.1.0_LRD_3.12_Cracked_1767499111.webp?v=1797500248.0",
       "size": 534039756
     },
     {
@@ -372018,7 +372256,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1OIMiO7YnRH2LHdbll1EEZCW7JqUGwM5M&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_LRD_3.10_Moe_Patched_1757106632.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_LRD_3.10_Moe_Patched_1757106632.webp?v=1797500248.0",
       "size": 533934899
     },
     {
@@ -372029,7 +372267,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=154yOtNnXSSjFQKt730j_FY8-jtFltBK4&export=download&confirm=t",
       "localizedDescription": "TikTok 47.7.0 Moe ASJ 1.4 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.8.0_Moe_ASJ_1.2_1789344467536691967.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.8.0_Moe_ASJ_1.2_1789344467536691967.webp?v=1797500248.0",
       "size": 530264883
     },
     {
@@ -372040,7 +372278,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1PH3479ROz11xL8tY6sJSr6lSSkQJFE3Z&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_BHTTP1.9.3_Moe_Patched_1757106780.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_BHTTP1.9.3_Moe_Patched_1757106780.webp?v=1797500248.0",
       "size": 530264883
     },
     {
@@ -372051,7 +372289,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1OaGMIKyKs7C9TFzsZxovsCVBzLJN46p4&export=download&confirm=t",
       "localizedDescription": "TikTok 47.7.0 Moe GTok 2.5 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.8.0_Moe_GTok_1.9_1789344467536401046.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.8.0_Moe_GTok_1.9_1789344467536401046.webp?v=1797500248.0",
       "size": 536032051
     },
     {
@@ -372062,7 +372300,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1KChEz4cL-9GH4q6AM04Fy7wVJXqp5p9i&export=download&confirm=t",
       "localizedDescription": "TikTok 47.7.0 Moe InfiniTok 0.2 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.5.0_Moe_InfiniTok_0.2_1787343626273291935.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.5.0_Moe_InfiniTok_0.2_1787343626273291935.webp?v=1797500248.0",
       "size": 529635737
     },
     {
@@ -372073,7 +372311,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1WtcQXtpybz1OY8ZTnB8LDn6YA82eSiBj&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.0.0_Moe_RuskTok_1.0_1784003426117604207.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TikTok_46.0.0_Moe_RuskTok_1.0_1784003426117604207.webp?v=1797500248.0",
       "size": 529740595
     },
     {
@@ -372084,7 +372322,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1IRpktYUEf3SMJ2czs1sRx5wUeuhaYZGn&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Hold the Profile button or use a three-finger gesture to open Moe Multi. For login help, see the...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_42.9.0_Multi_3.3.0_Moe_Patched_V2_1765813755.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_42.9.0_Multi_3.3.0_Moe_Patched_V2_1765813755.webp?v=1797500248.0",
       "size": 589299712
     },
     {
@@ -372095,7 +372333,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1GY7YIXlsdAZejpX-FWu57RmUFdj4GYtK&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/TikTok_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/TikTok_xlarge.webp?v=1797500248.0",
       "size": 552389836
     },
     {
@@ -372106,7 +372344,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1tKjQrX4IlisDURSEL47jbZZfAjDxpZUi&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.8.0_SY_1.10_Moe_1759517260.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.8.0_SY_1.10_Moe_1759517260.webp?v=1797500248.0",
       "size": 534039756
     },
     {
@@ -372117,7 +372355,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1-G01CUKpUkTUYryDTQKahtHs-3m4dBdp&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_44.5.0_TTKillerPlus_1.0_initial_release_1775438885894735138.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_44.5.0_TTKillerPlus_1.0_initial_release_1775438885894735138.webp?v=1797500248.0",
       "size": 529530880
     },
     {
@@ -372128,7 +372366,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1cpBWNH4s_Bv5XvK_g4ntr1b3nJG8jrvz&export=download&confirm=t",
       "localizedDescription": "If you dont know how to login read my blog page",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_Vibetok1.2_Moe_Patched_1757106595.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiktok_41.5.0_Vibetok1.2_Moe_Patched_1757106595.webp?v=1797500248.0",
       "size": 529740595
     },
     {
@@ -373672,7 +373910,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=12_He48FGAHmL82u3W27uEiYY9mvPrDpe&export=download&confirm=t",
       "localizedDescription": "Tiny Decisions from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiny_Decisions_1758660927.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tiny_Decisions_1758660927.webp?v=1797500248.0",
       "size": 47185920
     },
     {
@@ -375336,7 +375574,7 @@
       "versionDate": "2026-11-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1O-PR8zIQu16hgWt58g2sU-Td-yze2iyv&export=download&confirm=t",
       "localizedDescription": "TOR Browser 4.0.16 Moe Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tor_1756750985.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Tor_1756750985.webp?v=1797500248.0",
       "size": 140509184
     },
     {
@@ -383545,13 +383783,13 @@
       "name": "TU Test",
       "bundleIdentifier": "com.mxfia19.TwitchUnblock.test",
       "developerName": "MXFia19",
-      "version": "1.7.118",
-      "versionDate": "2026-12-16T15:42:27Z",
-      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-487/TwitchUnblock-Test-1.7.118.ipa",
+      "version": "1.7.119",
+      "versionDate": "2026-12-17T15:04:06Z",
+      "downloadURL": "https://github.com/MXFia19/TwitchUnblock/releases/download/test-488/TwitchUnblock-Test-1.7.119.ipa",
       "localizedDescription": "TwitchUnblock:\n\nWatch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV.\n\nNothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.\n\n📺 Watching:\n\n• No subscription needed: every live and every VOD, at full quality.\n• Fewer ads: the ad segments it recognizes are cut before playback, and during an ad break the live keeps going in 360p through Twitch’s preview stream. Subscribed or on Turbo? No ads at all, through your account.\n• Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.mxfia19.TwitchUnblock.test.png",
       "tintColor": "#9b5ab8",
-      "size": 5444551
+      "size": 5448003
     },
     {
       "name": "TubePod",
@@ -384046,7 +384284,7 @@
       "versionDate": "2025-09-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=17M4eEVGdf_UR-mV_tuxyw2grKNB97StG&export=download&confirm=t",
       "localizedDescription": "TuneInradio 40.1.0 pro is an iOS release entry for TuneIn Radio: Music & Sports on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TuneInradio_40.1.0_pro__1758833360.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/TuneInradio_40.1.0_pro__1758833360.webp?v=1797500248.0",
       "size": 99614720
     },
     {
@@ -384958,7 +385196,7 @@
       "versionDate": "2026-01-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1bvCetmwaSFEN5rzB8cSkACuOlSSt5OEe&export=download&confirm=t",
       "localizedDescription": "hold down on ask turrit under settings to open tgmenu",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Turrit_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Turrit_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -385415,7 +385653,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1h34UxeYnGT6-LK8OkkAmv_9ACbHa791I&export=download&confirm=t",
       "localizedDescription": "Twitch is an iOS release entry for Twitch: Live Streaming on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Twitch_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Twitch_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -385700,7 +385938,7 @@
       "versionDate": "2026-04-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1NHLDkaL4eBURvp3RN2df7TWXk74qfdUZ&export=download&confirm=t",
       "localizedDescription": "hold down with 3 fingers for 4 seconds to open the mod menu",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_27.7_Adfree_Moe_Zerobeef_tweak_1768431327.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_27.7_Adfree_Moe_Zerobeef_tweak_1768431327.webp?v=1797500248.0",
       "size": 157286400
     },
     {
@@ -385711,7 +385949,7 @@
       "versionDate": "2026-04-17",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1mdqTh7fPdw8FQhZKiIQjPBG-h_lz4sJY&export=download&confirm=t",
       "localizedDescription": "Twitch 29.0 Tweach 2.3.1 is an iOS release entry for Twitch: Live Streaming on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_29.0_Tweach_2.3.1_1776407802257220280.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_29.0_Tweach_2.3.1_1776407802257220280.webp?v=1797500248.0",
       "size": 0
     },
     {
@@ -385722,7 +385960,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1wpxlqdsy8zmrj9CGF_qdXkXDvcMk-AlU&export=download&confirm=t",
       "localizedDescription": "for adblock to work, open mod menu, and import the file you download from https://tinyurl.com/3n9sz6mv into the mods set...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_29.1_Moe_TwitchControl_0.0.2_1776873809811974185.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_29.1_Moe_TwitchControl_0.0.2_1776873809811974185.webp?v=1797500248.0",
       "size": 205416038
     },
     {
@@ -385733,7 +385971,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1GWohIoWiGnwKrAXOzqRJhcY61-Ib-dl-&export=download&confirm=t",
       "localizedDescription": "Twitch 32.0 Tweach 2.4.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_29.1_Moe_Tweach_2.3.1_1776873809811834224.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_29.1_Moe_Tweach_2.3.1_1776873809811834224.webp?v=1797500248.0",
       "size": 216950374
     },
     {
@@ -385756,7 +385994,7 @@
       "versionDate": "2026-11-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14QJ4KrnDG10OVXavxVW1Oy26IIb9850Z&export=download&confirm=t",
       "localizedDescription": "Twitch Unblock 1.7.1 new twitch adblock client Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_Unblock_new_twitch_adblock_clientMoe_1791168265896180706.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Twitch_Unblock_new_twitch_adblock_clientMoe_1791168265896180706.webp?v=1797500248.0",
       "size": 5138022
     },
     {
@@ -387582,7 +387820,7 @@
       "versionDate": "2026-08-10",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1R7v3D3HdxnnYpR2f4GI9s1cgMNI8KwRk&export=download&confirm=t",
       "localizedDescription": "UHF IPTV 1.100.0 Adfree Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/UHF_1.79.1_Adfree_Moe_Patched_1764701364.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/UHF_1.79.1_Adfree_Moe_Patched_1764701364.webp?v=1797500248.0",
       "size": 78957772
     },
     {
@@ -391031,7 +391269,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1oyHl1nFWg7-lt578fATUzLKQc0n8rqpU&export=download&confirm=t",
       "localizedDescription": "Unzip5.13 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Unzip_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Unzip_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -395171,6 +395409,17 @@
       "size": 230663360
     },
     {
+      "name": "VDIT",
+      "bundleIdentifier": "me.imgbase.videoday",
+      "developerName": "",
+      "version": "5.1.1",
+      "versionDate": "2026-12-18",
+      "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/VDIT_5.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+      "localizedDescription": "Injected with Subscription Unlocked",
+      "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/me.imgbase.videoday.png",
+      "size": 233949508
+    },
+    {
       "name": "VDIT (Hacked)",
       "bundleIdentifier": "me.imgbase.videoday",
       "developerName": "NabzClan",
@@ -395483,7 +395732,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=18Fg-b8QfkCr0pijw5Dj9c21H4P8GhS4O&export=download&confirm=t",
       "localizedDescription": "IPA uploaded via Smart Upload: VEED Captions",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/VEED_Captions_1758662048.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/VEED_Captions_1758662048.webp?v=1797500248.0",
       "size": 499164119
     },
     {
@@ -397708,7 +397957,7 @@
       "versionDate": "2025-10-07",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kE0vBa_KRV6ajGdPr0tsSz8M7wR8kNPN&export=download&confirm=t",
       "localizedDescription": "Video Lite 6.2 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Video_Lite_1759872554.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Video_Lite_1759872554.webp?v=1797500248.0",
       "size": 77940654
     },
     {
@@ -399113,7 +399362,7 @@
       "versionDate": "2026-02-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=17zl2boMSiUUS43QK-IysZyC5Sp31ulDp&export=download&confirm=t",
       "localizedDescription": "Videoleap 2.81 Pro is an iOS release entry for Videoleap: AI Video Editor on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Videoleap_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Videoleap_xlarge.webp?v=1797500248.0",
       "size": 314572800
     },
     {
@@ -402155,7 +402404,7 @@
       "versionDate": "2025-10-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1wcUyEbf7ji7os9Sd5Jr-y55BbqK5UHkS&export=download&confirm=t",
       "localizedDescription": "Vidi 1.8.2 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Vidi_1.8.2_Pro_Moe_1759776528.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Vidi_1.8.2_Pro_Moe_1759776528.webp?v=1797500248.0",
       "size": 57671680
     },
     {
@@ -402965,7 +403214,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1b2C3kVupvbexAAlTOniYb_JiF2Ep8m8O&export=download&confirm=t",
       "localizedDescription": "Vinegar from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Vinegar_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Vinegar_xlarge.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -406666,7 +406915,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1QZST5yjHajzjvP37Cqz2u-XkAOQyAHcN&export=download&confirm=t",
       "localizedDescription": "Vpn from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Vpn_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Vpn_xlarge.webp?v=1797500248.0",
       "size": 57671680
     },
     {
@@ -406677,7 +406926,7 @@
       "versionDate": "2025-09-20",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1-XMOkenrYwAA3C4IpDl9NwIVui9H9BsQ&export=download&confirm=t",
       "localizedDescription": "Vpn Superx from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/Vpn%20Superx_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/Vpn%20Superx_xlarge.webp?v=1797500248.0",
       "size": 57671680
     },
     {
@@ -406749,7 +406998,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1qyw8nvqWwoblBqhChZoCjKWanhXGK6Vx&export=download&confirm=t",
       "localizedDescription": "Vpnphantom from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Vpnphantom_1756496747.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Vpnphantom_1756496747.webp?v=1797500248.0",
       "size": 57671680
     },
     {
@@ -408776,7 +409025,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1RGwKu9QgVegsOlpiYOftNU_wtfC2cGiZ&export=download&confirm=t",
       "localizedDescription": "VSCO 441.0.1 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/VSCO_1758660331.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/VSCO_1758660331.webp?v=1797500248.0",
       "size": 204472320
     },
     {
@@ -409582,7 +409831,7 @@
       "versionDate": "2026-10-16",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kgxaEK5Zg2V9NfskYmpNbK88PrLa0w58&export=download&confirm=t",
       "localizedDescription": "Wallcraft 3.42 Pro Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Wallcraft_1758656993.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Wallcraft_1758656993.webp?v=1797500248.0",
       "size": 128765132
     },
     {
@@ -409975,7 +410224,7 @@
       "versionDate": "2026-10-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1msTehB8nHubtDKpcr7oMEO0sTrNClmHT&export=download&confirm=t",
       "localizedDescription": "Walli 2.0.21 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Walli_1756964761.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Walli_1756964761.webp?v=1797500248.0",
       "size": 138412032
     },
     {
@@ -410495,7 +410744,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1a33quYbBeN4muJQ6N2DABn2bkod50KRz&export=download&confirm=t",
       "localizedDescription": "Wallpapers Central Pro is an iOS release entry for Wallpapers Central on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Wallpapers_Central_1758660842.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Wallpapers_Central_1758660842.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -412473,13 +412722,13 @@
       "name": "Waypage",
       "bundleIdentifier": "io.github.danielnoam.waypage",
       "developerName": "danielnoam",
-      "version": "1.77.0",
-      "versionDate": "2026-12-12T12:50:35Z",
-      "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.77.0/Waypage.ipa",
+      "version": "1.78.1",
+      "versionDate": "2026-12-17T14:08:50Z",
+      "downloadURL": "https://github.com/danielnoam/waypage/releases/download/app-v1.78.1/Waypage.ipa",
       "localizedDescription": "Waypage:\n\nSave a web page to your phone and read it with no connection: on a plane, in a tunnel, anywhere. The text is kept whole, pictures keep a small preview with a link to the full size, and videos keep a thumbnail that plays when you're back online. Every clip links back to the original.\n\nPlain HTML, CSS and JS with no build step and no dependencies. The same files run in a browser (the web copy on GitHub Pages) and, wrapped by Capacitor, as the Android and iOS apps.\n\nEach section below shows the computer (left) and the phone (right).\n\nLibrary:\n\n• Continue reading at the top, then Collections, then Clips.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/io.github.danielnoam.waypage.png",
       "tintColor": "#467099",
-      "size": 22732939,
+      "size": 22733165,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/danielnoam/waypage@main/docs/shots/library-phone.jpg",
         "https://cdn.jsdelivr.net/gh/danielnoam/waypage@main/docs/shots/sidebar-phone.jpg",
@@ -414781,7 +415030,7 @@
       "versionDate": "2026-10-27",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1J_LqTC_qFQIYlyO1cDhlUERysGC07OKc&export=download&confirm=t",
       "localizedDescription": "Webssh 33.2 Pro from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/WebSSH_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/WebSSH_xlarge.webp?v=1797500248.0",
       "size": 110310195
     },
     {
@@ -417479,7 +417728,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1FhQcBBeiFFncrl2U6oiSZGa-rihLW69Z&export=download&confirm=t",
       "localizedDescription": "Widgetsmith pro is an iOS release entry for Widgetsmith on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Widgetsmith_1758660623.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Widgetsmith_1758660623.webp?v=1797500248.0",
       "size": 89128960
     },
     {
@@ -419245,7 +419494,7 @@
       "versionDate": "2025-09-23",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1ODeeQV2uXtCQSLEkt6RrmhL7lxCxlo_m&export=download&confirm=t",
       "localizedDescription": "Windy Pro is an iOS release entry for Windy.app — Wind, Tides, Radar on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Windy.app_1758662350.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Windy.app_1758662350.webp?v=1797500248.0",
       "size": 152043520
     },
     {
@@ -422572,7 +422821,7 @@
       "versionDate": "2026-11-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1kyV5pgTiNJUlp-qUqw-SJYuu1moeUlj5&export=download&confirm=t",
       "localizedDescription": "WQFilesMoe cache cleaner 0.9.6 patched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/WQFilesMoe_cache_cleaner_patched_1794433252080041977.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/WQFilesMoe_cache_cleaner_patched_1794433252080041977.webp?v=1797500248.0",
       "size": 830464
     },
     {
@@ -424301,13 +424550,13 @@
       "name": "X",
       "bundleIdentifier": "com.atebits.Tweetie2.x",
       "developerName": "NeoFreeBird",
-      "version": "7.3.0",
-      "versionDate": "2026-10-28T18:16:07Z",
-      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.3.0/NeoFreeBird-sideloaded-X_7.3.0_12.38.1.ipa",
+      "version": "6.12.0",
+      "versionDate": "2026-12-17T18:54:31Z",
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa",
       "localizedDescription": "NeoFreeBird:\n\nThe ultimate way to tweak your Twitter/X experience. Open the NeoFreeBird settings by holding the Twitter/X icon at the top of the main feed. See Opening the settings.\n\nOpening the settings:\n\nHold down the Twitter/X icon at the top of the main feed (the home timeline). The NeoFreeBird settings page opens.\n\nThere is no NeoFreeBird entry in Twitter's own Settings and privacy menu, in Privacy and safety, or in the iOS Settings app. If you cannot find the settings, you are most likely looking in the wrong place.\n\nWhich build do I need?:\n\nDEB packages contain only the tweak, not the app, so they cannot change the app icon or name. This is intended behaviour for now. Use an IPA or TIPA build if you want the full NeoFreeBird branding.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.atebits.Tweetie2.x.png",
       "tintColor": "#3b82f6",
-      "size": 273143491,
+      "size": 280242192,
       "screenshotURLs": [
         "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/1.png",
         "https://cdn.jsdelivr.net/gh/NeoFreeBird/app@v7/resources/main/2.png",
@@ -424345,7 +424594,7 @@
       "versionDate": "2026-03-19",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14JO1b7fYsMwnrNTZzdnx1wbRuLFGWlYG&export=download&confirm=t",
       "localizedDescription": "X 11.75 DL 2.1.6 Moe is an iOS release entry for X on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.22_DL_2.1.4_Moe_1758407754.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.22_DL_2.1.4_Moe_1758407754.webp?v=1797500248.0",
       "size": 366917713
     },
     {
@@ -424356,7 +424605,7 @@
       "versionDate": "2026-05-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1VN30fFR0FqoO5XJ7a1WfASJfDP5r31L_&export=download&confirm=t",
       "localizedDescription": "X 11.89 Moe BH 4.4 Spoofed from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.22_BH_4.4_Moe_1758407722.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.22_BH_4.4_Moe_1758407722.webp?v=1797500248.0",
       "size": 198390579
     },
     {
@@ -424367,7 +424616,7 @@
       "versionDate": "2026-05-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1k98MOWHWVP8nfeyk09EbkTuHsDgo8grI&export=download&confirm=t",
       "localizedDescription": "X 11.89 Moe DL 2.1.6 Cracked Spoofed DL Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.54_DL2.1.6_Cracked_1767639400.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.54_DL2.1.6_Cracked_1767639400.webp?v=1797500248.0",
       "size": 195664281
     },
     {
@@ -424378,7 +424627,7 @@
       "versionDate": "2026-05-06",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1BirxYzp_8Y7AU5V9uxlqMYSmbYpAzcNZ&export=download&confirm=t",
       "localizedDescription": "X 11.89 Moe TwiGalaxy 1.13 Spoofed from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_1756969175.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_1756969175.webp?v=1797500248.0",
       "size": 188848537
     },
     {
@@ -424389,7 +424638,7 @@
       "versionDate": "2026-11-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=12kgRY4rrUNTAwM_dByMhOCuJ32Kg4Zga&export=download&confirm=t",
       "localizedDescription": "X 12.43 Moe BH 4.4 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.86_Moe_BH_4.4_NotSpoofed_1777320240649328012.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.86_Moe_BH_4.4_NotSpoofed_1777320240649328012.webp?v=1797500248.0",
       "size": 288987545
     },
     {
@@ -424400,7 +424649,7 @@
       "versionDate": "2026-11-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=186Z93ZVLyZ5308qySnMajGsoFvxX8RSt&export=download&confirm=t",
       "localizedDescription": "X 12.43 Moe DL 2.1.6 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.86_Moe_DL_2.1.6_Cracked_NotSpoofed_1777320240649596853.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.86_Moe_DL_2.1.6_Cracked_NotSpoofed_1777320240649596853.webp?v=1797500248.0",
       "size": 286261248
     },
     {
@@ -424411,7 +424660,7 @@
       "versionDate": "2026-11-14",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1nQZKiNdCIfgZ868ek52rgDSHV-HjlFss&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. enable moes login fix in moemulti menu!",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_12.8_Moe_Multi_7.4_Normal_Liquid_Glass_1784080973683933008.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_12.8_Moe_Multi_7.4_Normal_Liquid_Glass_1784080973683933008.webp?v=1797500248.0",
       "size": 310797926
     },
     {
@@ -424422,7 +424671,7 @@
       "versionDate": "2026-11-14",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1j24VWQ9FMnZ46v2j2khoq9gfKX7bS9A5&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. enable moes login fix in moemulti menu!",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.86_Moe_Multi_7.1_Twitter_Themed_NotSpoofed_1777320240649869255.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_11.86_Moe_Multi_7.1_Twitter_Themed_NotSpoofed_1777320240649869255.webp?v=1797500248.0",
       "size": 322017689
     },
     {
@@ -424433,7 +424682,7 @@
       "versionDate": "2026-11-14",
       "downloadURL": "https://drive.usercontent.google.com/download?id=14eAzrIa89DXuyjUc7DDqswRGOOZX_s5I&export=download&confirm=t",
       "localizedDescription": "On Home tab Hold the Twitter logo on top to open settings! X 12.43 Moe NFB 7.3.1 by @orionblur https://github.com/NeoFre...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_12.43_Moe_NFB_7.3.1_by_orionblur_1794687277182869698.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_12.43_Moe_NFB_7.3.1_by_orionblur_1794687277182869698.webp?v=1797500248.0",
       "size": 296642150
     },
     {
@@ -424444,7 +424693,7 @@
       "versionDate": "2026-11-12",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1y2tYuiPsuX3yMFrKCgFG5vzm6agvahRn&export=download&confirm=t",
       "localizedDescription": "X 12.43 Moe TwiGalaxy 1.14 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_12.8_Moe_TwiGalaxy_1.13_1784080973684412972.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/X_12.8_Moe_TwiGalaxy_1.13_1784080973684412972.webp?v=1797500248.0",
       "size": 279550361
     },
     {
@@ -424455,7 +424704,7 @@
       "versionDate": "2026-01-05",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1ruaxPzZSUckwSJvDuJc2BGrID68ZDLDi&export=download&confirm=t",
       "localizedDescription": "Install this IPA, tap the circle, click enable login, then login like normal, after your logged in you can install a new...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Login_Fix_IPA_For_X_Read_Instructions_1765350182.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Login_Fix_IPA_For_X_Read_Instructions_1765350182.webp?v=1797500248.0",
       "size": 104857600
     },
     {
@@ -424509,12 +424758,12 @@
       "bundleIdentifier": "com.xenios.jp",
       "developerName": "xenios-jp",
       "version": "2.4.0",
-      "versionDate": "2026-12-17T10:10:39Z",
-      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12433/xenios_ios_iphone_ipad.ipa",
+      "versionDate": "2026-12-17T12:40:14Z",
+      "downloadURL": "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12434/xenios_ios_iphone_ipad.ipa",
       "localizedDescription": "XeniOS is an experimental Apple-focused fork of Xenia, currently based on Xenia Edge. It exists as a fast-moving place to develop, test, and ship iOS and macOS work while also carrying platform changes that benefit ARM64 Windows, Linux, and Android. Relevant improvements are intended to flow back upstream over time.\n\nCurrent Focus:\n\n• macOS (Apple Silicon).\n• macOS (Intel).\n\nCurrent published releases focus on iOS and macOS. For Windows or Linux builds, use Xenia Edge or Xenia Canary.",
       "iconURL": "https://cdn.jsdelivr.net/gh/RipeStore/altmaker@main/icons/com.xenios.jp.png",
       "tintColor": "#8c6c30",
-      "size": 46117319,
+      "size": 46116535,
       "screenshotURLs": [
         "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/iphone-library.png",
         "https://github.com/xenios-jp/XeniOS/releases/download/release-v2.4.0-build-12426/minecraft-upright.png"
@@ -424765,7 +425014,7 @@
       "versionDate": "2025-08-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=194rLPeS9KuWEA4J_Bo_P5QD3DZ7X-6lI&export=download&confirm=t",
       "localizedDescription": "Xs from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Xs_1756496702.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Xs_1756496702.webp?v=1797500248.0",
       "size": 83886080
     },
     {
@@ -428947,7 +429196,7 @@
       "versionDate": "2025-11-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1rVZ7Y-DkRfZnUw5VQruFMvOQfEcDUeBe&export=download&confirm=t",
       "localizedDescription": "Youtube 20.10.4 YTPlus 5.2 Beta 4 Cyan Edition is an iOS release entry for YouTube on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.10.4_YTPlus5.2_Beta3_Cyan_Edition_%28super_stable%29_1758409530.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.10.4_YTPlus5.2_Beta3_Cyan_Edition_%28super_stable%29_1758409530.webp?v=1797500248.0",
       "size": 230686720
     },
     {
@@ -428958,7 +429207,7 @@
       "versionDate": "2026-02-25",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1DqaJlMTm6sk6Wz3c6-remt0bafveHGRO&export=download&confirm=t",
       "localizedDescription": "Youtube 21.08.3 LRD 1.13 Moe is an iOS release entry for YouTube on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube20.37.3_Tube_LRD_1.11_Moe_1758409597.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube20.37.3_Tube_LRD_1.11_Moe_1758409597.webp?v=1797500248.0",
       "size": 345495306
     },
     {
@@ -428969,7 +429218,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1qCYBGPVD5mMnLjxpbyVAIPvgNseLhDAQ&export=download&confirm=t",
       "localizedDescription": "Youtube 21.24.3 Moe DLTube 2.16.3 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.50.9_DL2.5_Cracked__1767418206.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.50.9_DL2.5_Cracked__1767418206.webp?v=1797500248.0",
       "size": 136314880
     },
     {
@@ -428980,7 +429229,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1Ayw8-fQ8vz-9K2dr93iURmbBYDRuu1al&export=download&confirm=t",
       "localizedDescription": "YouTube 21.24.3 Moe YouMod 1.3.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.28.3_Moe_YouMod_1.3.0_1784003426117914849.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.28.3_Moe_YouMod_1.3.0_1784003426117914849.webp?v=1797500248.0",
       "size": 136210022
     },
     {
@@ -428991,7 +429240,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1eJQwNMP54U63MhP9QJ4ZUmA6onqTPICd&export=download&confirm=t",
       "localizedDescription": "YouTube 21.24.3 Moe YouPro 0.3 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.28.3_Moe_YouPro_0.3_1784003426118058050.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.28.3_Moe_YouPro_0.3_1784003426118058050.webp?v=1797500248.0",
       "size": 136000307
     },
     {
@@ -429002,7 +429251,7 @@
       "versionDate": "2026-06-29",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1-69ChuwMKZHoMwjkzOIw9MVmyzzxB7Ny&export=download&confirm=t",
       "localizedDescription": "Youtube 21.26.4 DLTube 2.16.4 Moe Patched from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_DLTube_2.16.1_Moe_Patched_1758409515.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_DLTube_2.16.1_Moe_Patched_1758409515.webp?v=1797500248.0",
       "size": 138202316
     },
     {
@@ -429013,7 +429262,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1swKiNiwYwPbCQmjjzSXSFWUT1Wfj3Zvg&export=download&confirm=t",
       "localizedDescription": "YouTube 21.29.03 Moe LRD 1.13 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_LRD_1.13_Cracked_1784606462411881682.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_LRD_1.13_Cracked_1784606462411881682.webp?v=1797500248.0",
       "size": 143445196
     },
     {
@@ -429024,7 +429273,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1RQ8gnGEQErSDApIVhYWk55NIXoK2PlvR&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Use a four-finger hold to open Moe Multi.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_Multi_10.16_Not_as_Stable_as_21.24.3_1784606462412056763.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_Multi_10.16_Not_as_Stable_as_21.24.3_1784606462412056763.webp?v=1797500248.0",
       "size": 216740659
     },
     {
@@ -429035,7 +429284,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1zZuJuLXtqPyWeYoxgglC8K1HskBsm1nM&export=download&confirm=t",
       "localizedDescription": "YouTube 21.29.03 Moe YTK 5.9.7.2 not stable use 21.24 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YTK_5.9.7.2_not_stable_use_21.24_1784606462412528807.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YTK_5.9.7.2_not_stable_use_21.24_1784606462412528807.webp?v=1797500248.0",
       "size": 156447539
     },
     {
@@ -429046,7 +429295,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1vprBg8J-iu-onWSvkbFsINw9kL6f3bRq&export=download&confirm=t",
       "localizedDescription": "YouTube 21.29.03 Moe YTPlus 5.2.1 Free from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YTPlus_5.2.1_Free_1784606462412642007.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YTPlus_5.2.1_Free_1784606462412642007.webp?v=1797500248.0",
       "size": 152043520
     },
     {
@@ -429057,7 +429306,7 @@
       "versionDate": "2026-07-21",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1LTL3eKC0YD8PNVzdHF6c981pWEPH_Uv_&export=download&confirm=t",
       "localizedDescription": "YouTube 21.29.03 Moe YTPlus 5.2.2 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YTPlus_5.2.2_1784606462412751888.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YTPlus_5.2.2_1784606462412751888.webp?v=1797500248.0",
       "size": 149526937
     },
     {
@@ -429068,7 +429317,7 @@
       "versionDate": "2026-08-09",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1GVqj8dsEXxAmvknmoNtWMxqqL8aeHveO&export=download&confirm=t",
       "localizedDescription": "Do not sign with ESign. Use a four-finger hold to open Moe Multi.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_Multi_2.7.5_Moe_Patched_1758409576.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_Multi_2.7.5_Moe_Patched_1758409576.webp?v=1797500248.0",
       "size": 217264947
     },
     {
@@ -429079,7 +429328,7 @@
       "versionDate": "2026-10-13",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1MnX8Sl0Vwtixiv7vDDl-_NinAbQfFT-E&export=download&confirm=t",
       "localizedDescription": "Youtube 21.41.5 Moe SY 2.0 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.39.6_SY_1.9_Moe__1759517364.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.39.6_SY_1.9_Moe__1759517364.webp?v=1797500248.0",
       "size": 169449881
     },
     {
@@ -429090,7 +429339,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1dlE6PA1hV63jXshWQCtGrrpzc8uUSSaS&export=download&confirm=t",
       "localizedDescription": "YouTube 21.45.4 Moe DLTube 2.16.3 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_DLTube_2.16.3_Cracked_1784606462411703001.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_DLTube_2.16.3_Cracked_1784606462411703001.webp?v=1797500248.0",
       "size": 150890086
     },
     {
@@ -429101,7 +429350,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1JeOpvsigJVGSUjC7zrVGh7TZwU8R061c&export=download&confirm=t",
       "localizedDescription": "Youtube 21.45.4 Moe LRD 1.13 Cracked from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.50.9_LRD1.12_Cracked_1767418254.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.50.9_LRD1.12_Cracked_1767418254.webp?v=1797500248.0",
       "size": 154769817
     },
     {
@@ -429112,7 +429361,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1qyneOQbwmRDtElYDe9mJo8bL0Ud6rAI4&export=download&confirm=t",
       "localizedDescription": "Dont sign with esign, To Open Multi settings, use the button under the youtube settings or you can also hold anywhere wi...",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_Multi_2.7.5_Moe_Patched_1758409576.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_Multi_2.7.5_Moe_Patched_1758409576.webp?v=1797500248.0",
       "size": 240857907
     },
     {
@@ -429123,7 +429372,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1xpUTeggitTduxpJxKHbrd3198Ue9FZbU&export=download&confirm=t",
       "localizedDescription": "YouTube 21.45.4 Moe SY 2.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_SY_2.0_1784606462412180844.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_SY_2.0_1784606462412180844.webp?v=1797500248.0",
       "size": 154140672
     },
     {
@@ -429134,7 +429383,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=172NfjSPx3_BA9sR0_o0CrzahhhIQs8ox&export=download&confirm=t",
       "localizedDescription": "YouTube 21.45.4 Moe YouMod 2.0 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YouMod_1.3.0_1784606462412299845.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YouMod_1.3.0_1784606462412299845.webp?v=1797500248.0",
       "size": 150890086
     },
     {
@@ -429145,7 +429394,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1SMIaekHZgd2NjF3YIE8XiIQF-3e2gZVf&export=download&confirm=t",
       "localizedDescription": "YouTube 21.45.4 Moe YouPro 0.3 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YouPro_0.3_1784606462412414766.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.29.03_Moe_YouPro_0.3_1784606462412414766.webp?v=1797500248.0",
       "size": 150575513
     },
     {
@@ -429156,7 +429405,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=19DsPn42qQxEEUkRRtzZcV8cavUHgynuQ&export=download&confirm=t",
       "localizedDescription": "Youtube 21.45.4 Moe YTPlus 5.2.1 Free from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_20.37.3_Beta_3_Cyan_Edition_1758409559.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_20.37.3_Beta_3_Cyan_Edition_1758409559.webp?v=1797500248.0",
       "size": 160956416
     },
     {
@@ -429167,7 +429416,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1QZsgEABxtaMDiw0kUm8WFbv1lMETPq_4&export=download&confirm=t",
       "localizedDescription": "Youtube 21.45.4 Moe YTPlus 6.0 Paid from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_20.37.3_Beta_3_Cyan_Edition_1758409559.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_20.37.3_Beta_3_Cyan_Edition_1758409559.webp?v=1797500248.0",
       "size": 170393600
     },
     {
@@ -429178,7 +429427,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1AGGTNxJLNypzP_NSnY3jUZoWORkhtMqL&export=download&confirm=t",
       "localizedDescription": "YouTube 21.45.4 YTKACE 1.1.7 Moe from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.31.3_YTKACE_0.80_Moe_1786032663726232874.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_21.31.3_YTKACE_0.80_Moe_1786032663726232874.webp?v=1797500248.0",
       "size": 152672665
     },
     {
@@ -429189,7 +429438,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1_TLqLbTXy03LZH6OgBsJ6R_hGjpMKrjV&export=download&confirm=t",
       "localizedDescription": "YouTube 21.45.4 YTKillerPlus 6.8 Stable with Mods from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_YTKillerPlus_3.2.94_Patched_1758409583.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_20.37.3_YTKillerPlus_3.2.94_Patched_1758409583.webp?v=1797500248.0",
       "size": 163997286
     },
     {
@@ -429605,7 +429854,7 @@
       "versionDate": "2026-07-16",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1UGZU6LoUIK3yfxyNj_UGjfM8OLW4f0Pu&export=download&confirm=t",
       "localizedDescription": "YouTube Music 9.26.2 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_Music_9.26.2_1784173597847920916.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/YouTube_Music_9.26.2_1784173597847920916.webp?v=1797500248.0",
       "size": 99509862
     },
     {
@@ -429616,7 +429865,7 @@
       "versionDate": "2026-11-11",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1DFJ_LbYYS29XBFQs_Aa2WqQ-DC0a-pBj&export=download&confirm=t",
       "localizedDescription": "Youtube Music 9.45.2 Ultimate Enhanced 2.4.1 from Moe's App Hub.",
-      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_Music_9.06_Ultimate_Enhanced_2.3.1__1770927442.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/uploads/icons/Youtube_Music_9.06_Ultimate_Enhanced_2.3.1__1770927442.webp?v=1797500248.0",
       "size": 114714214
     },
     {
@@ -432203,7 +432452,7 @@
       "versionDate": "2026-04-10",
       "downloadURL": "https://drive.usercontent.google.com/download?id=1UHCpfIpPNBH132ph5fxNLEj2cFOSYyRU&export=download&confirm=t",
       "localizedDescription": "YTmusic 9.14 Ultimate 2.4.1 is an iOS release entry for YouTube Music on Moe's App Hub, with version, file size, icon, and install details.",
-      "iconURL": "https://moe.mohkg1017.pro/static/icons/YouTube%20Music_xlarge.webp?v=1797454152.0",
+      "iconURL": "https://moe.mohkg1017.pro/static/icons/YouTube%20Music_xlarge.webp?v=1797500248.0",
       "size": 188743680
     },
     {
@@ -433631,6 +433880,23 @@
       ]
     },
     {
+      "name": "小浣熊阅读",
+      "bundleIdentifier": "com.epiboly.legado",
+      "developerName": "Aminark",
+      "version": "0.1.25",
+      "versionDate": "2026-12-15T16:46:16Z",
+      "downloadURL": "https://github.com/Aminark/legado-ios/releases/download/v0.1.25/legado-ios-v0.1.25-build40-unsigned.ipa",
+      "localizedDescription": "一款优先兼容阅读书源的开源 iOS 阅读器，支持书架、搜索、阅读排版、本地 TXT、语音朗读和 RSS。应用不提供书源或在线书库，书源需自行导入。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/icon.webp",
+      "tintColor": "#315C50",
+      "size": 32118834,
+      "screenshotURLs": [
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/bookshelf.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/reader.webp",
+        "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/lagado-ios/images/search.webp"
+      ]
+    },
+    {
       "name": "真果鉴",
       "bundleIdentifier": "com.duanju.duanjuApp",
       "developerName": "",
@@ -433660,11 +433926,11 @@
     }
   ],
   "_build": {
-    "generatedAt": "2026-12-17T12:59:21.773606Z",
+    "generatedAt": "2026-12-17T22:03:01.473216Z",
     "sourceCount": 108,
     "successfulSources": 101,
     "failedSources": 7,
-    "appCount": 31300,
+    "appCount": 31322,
     "loaded": [
       {
         "url": "https://driftywinds.github.io/AltStore/apps.json",
@@ -433674,7 +433940,7 @@
       {
         "url": "https://ipa.cypwn.xyz/cypwn.json",
         "name": "CyPwn IPA Library",
-        "apps": 210
+        "apps": 209
       },
       {
         "url": "https://wuxu1.github.io/wuxu-complete-plus.json",
@@ -433834,7 +434100,7 @@
       {
         "url": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/all-apps.json",
         "name": "AltGallery",
-        "apps": 131
+        "apps": 136
       },
       {
         "url": "https://provenance-emu.com/apps.json",
@@ -434084,7 +434350,7 @@
       {
         "url": "https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json",
         "name": "Altmaker by RipeStore",
-        "apps": 404
+        "apps": 403
       },
       {
         "url": "https://carmelosammarco.github.io/AltstoreSource/Sicilian4ever.json",
@@ -434139,7 +434405,7 @@
       {
         "url": "https://repository.apptesters.org",
         "name": "AppTesters IPA Repo",
-        "apps": 10742
+        "apps": 10761
       },
       {
         "url": "https://iosvizor-source.shrubhub.workers.dev/iosvizor.json",
